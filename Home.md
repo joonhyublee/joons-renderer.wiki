@@ -11,4 +11,4 @@ Code as you normally would in _[Processing](http://processing.org)_, just _ray-t
 * Depth-of-field
 * External file objects
 
-.. and others.
+.. and a lot more.
