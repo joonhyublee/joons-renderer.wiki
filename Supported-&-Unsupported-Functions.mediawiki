@@ -58,6 +58,6 @@
 |-
 |''Ambient Occlusion (Shader)''
 |align="center"|<code>fill()</code>
-|Affected geometry is shaded with ambient occlusion.
+|Affected geometry is shaded using ambient occlusion.
 |}
 ===Unsupported===
