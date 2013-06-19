@@ -1,0 +1,24 @@
+{| class="wikitable"
+!Category
+!Functionality
+!Supported
+|-
+|rowspan="8"|''Image Setting''
+|Resolution
+|align="center"|O
+|-
+|Sampler
+|O
+|-
+|Adaptive AA
+|-
+|Caustics
+|-
+|Trace Depth
+|-
+|AA Samples
+|-
+|Filter
+|-
+|Jitter
+|}
