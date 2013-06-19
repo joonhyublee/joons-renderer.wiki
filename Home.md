@@ -7,11 +7,11 @@
 ## Features
 Code as usual in [Processing](http://processing.org), and simply render it to look realistic. **joons-renderer** reads what's on Processing's display, puts it through [Sunflow](http://sunflow.sourceforge.net/index.php?pg=gall) ray-tracer engine, and returns the exact same view, rendered. It supports:
 * Textures
-* Light sources
+* Light
 * Depth-of-field
-* External file objects
 
-.. and more. Using it can be as simple as:
+.. and more. Using it is as simple as:
 
     fill("mirror");
     sphere(15);
+
