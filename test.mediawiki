@@ -4,13 +4,13 @@
 !Supported
 !Method
 !Detail
-|-style="font-style: italic;"
+|-
 |rowspan="6" align="center"|'''''Image Settings'''''
 |Resolution
 |align="center"|O
 |align="center"|setSizeMultiplier()
 |Set output image size as a multiple of sketch size.
-|-
+|-style="font-style: italic;"
 |Adaptive AA
 |align="center"|O
 |align="center"|setAA()
