@@ -14,7 +14,7 @@
 |Adaptive AA
 |align="center"|O
 |setAA
-|Settings for adaptive anti-aliasing.
+|Set numbers for adaptive anti-aliasing.
 |-
 |Caustics
 |-
