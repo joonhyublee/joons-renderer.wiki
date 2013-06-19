@@ -1,4 +1,3 @@
-## Example
 ![Example](https://lh5.googleusercontent.com/-q5MHc8nmGZ4/UcG1pU1fuzI/AAAAAAAACmg/AgsVujT-zcU/w1000-h375-no/Sample.png)
 
 (1) The original _Processing_ sketch, (2) Glossy texture rendered using *_joons-renderer library_*, (3) Mirrory texture.
