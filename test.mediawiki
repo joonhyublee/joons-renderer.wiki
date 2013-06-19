@@ -5,7 +5,7 @@
 !Method
 !Detail
 |-
-|rowspan="8"|''Image Setting''
+|rowspan="7"|''Image Settings''
 |Resolution
 |align="center"|O
 |align="center"|setSizeMultiplier()
@@ -35,4 +35,6 @@
 |align="center"|X
 |align="center"|N/A
 |align="center"|N/A
+|-
+|rowSpan="4"|Camera
 |}
