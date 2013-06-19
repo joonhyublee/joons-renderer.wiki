@@ -1,5 +1,5 @@
 **joons-renderer** brings Sunflow's ray-tracing to Processing.
-* Installation & getting your first render.
+* Download, installation & first render.
 * Detailed tutorial with examples.
 * List of supported and unsupported functionalities.
 * Example sketches.
