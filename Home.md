@@ -5,7 +5,7 @@
   * For animated examples, [depth-of-field enabled](http://www.youtube.com/watch?v=g9GZM1pmrl4) and [disabled](http://www.youtube.com/watch?v=06qPq-v1zZI).
 
 ## Features
-Code as usual in [Processing](http://processing.org), and simply render it to look realistic. **joons-renderer** reads what's on Processing's display, puts it through [Sunflow](http://sunflow.sourceforge.net/index.php?pg=gall) ray-tracer engine, and returns the exact same view, rendered. It supports:
+Code as usual in [Processing](http://processing.org), and make small additions to your code to render it realistically. **joons-renderer** reads what's on Processing's display, puts it through [Sunflow](http://sunflow.sourceforge.net/index.php?pg=gall) ray-tracer engine, and returns the exact same view, rendered. It supports:
 * Textures
 * Light
 * Depth-of-field
