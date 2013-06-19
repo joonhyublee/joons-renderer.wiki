@@ -8,19 +8,20 @@
 |rowspan="8"|''Image Setting''
 |Resolution
 |align="center"|O
-|setSizeMultiplier()
+|align="center"|setSizeMultiplier()
 |Set output image size as a multiple of sketch size.
 |-
 |Adaptive AA
 |align="center"|O
-|setAA
-|Set numbers for adaptive anti-aliasing.
+|align="center"|setAA()
+|Settings for adaptive anti-aliasing.
 |-
 |Caustics
+|align="center"|O
+|align="center"|setCaustics()
+|Settings for light rays through glass materials.
 |-
 |Trace Depth
-|-
-|AA Samples
 |-
 |Filter
 |-
