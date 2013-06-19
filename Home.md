@@ -4,8 +4,8 @@
 * **[Tutorial] (https://github.com/joonhyublee/joons-renderer/wiki/Tutorial)**
 * **[Supported & Unsupported Functions](https://github.com/joonhyublee/joons-renderer/wiki/Supported%20&%20Unsupported%20Functions)**
 * **[Example Sketches](https://github.com/joonhyublee/joons-renderer/wiki/Example-Sketches)**
-* Works of others using **joons-renderer** on [Tumblr](http://www.tumblr.com/tagged/joonsrenderer), [Flickr](http://www.flickr.com/search/?q=joons%20renderer), [YouTube](http://www.youtube.com/results?search_query=joonsrenderer), and [Vimeo](http://vimeo.com/search?q=joonsrenderer).
-* Animated examples, [depth-of-field enabled](http://www.youtube.com/watch?v=g9GZM1pmrl4) and [disabled](http://www.youtube.com/watch?v=06qPq-v1zZI).
+* Works of others using **joons-renderer** on [Tumblr](http://www.tumblr.com/tagged/joonsrenderer), [Flickr](http://www.flickr.com/search/?q=joons%20renderer), [YouTube](http://www.youtube.com/results?search_query=joonsrenderer), and [Vimeo](http://vimeo.com/search?q=joonsrenderer)
+* Animated examples, [depth-of-field enabled](http://www.youtube.com/watch?v=g9GZM1pmrl4) and [disabled](http://www.youtube.com/watch?v=06qPq-v1zZI)
 
 ### Features
 ![Example](https://lh5.googleusercontent.com/-q5MHc8nmGZ4/UcG1pU1fuzI/AAAAAAAACmg/AgsVujT-zcU/w1000-h375-no/Sample.png)
@@ -31,9 +31,9 @@ The [source is hosted on GitHub](https://github.com/joonhyublee/joons-renderer),
 Joon Hyub Lee, joonhyub.lee@kaist.ac.kr.
 
 ### Reference
-* [Processing](http://processing.org).
-* [Processing Reference](http://processing.org/reference/).
-* [Processing Source](https://github.com/processing/processing).
-* [Sunflow](http://sunflow.sourceforge.net/index.php?pg=gall).
-* [Sunflow Wiki](http://sfwiki.geneome.net/index.php5?title=Main_Page).
-* [A Build of Sunflow 0.07.3 by Monkstone](https://github.com/monkstone/sunflow).
+* [Processing](http://processing.org)
+* [Processing Reference](http://processing.org/reference/)
+* [Processing Source](https://github.com/processing/processing)
+* [Sunflow](http://sunflow.sourceforge.net/index.php?pg=gall)
+* [Sunflow Wiki](http://sfwiki.geneome.net/index.php5?title=Main_Page)
+* [A Build of Sunflow 0.07.3 by Monkstone](https://github.com/monkstone/sunflow)
