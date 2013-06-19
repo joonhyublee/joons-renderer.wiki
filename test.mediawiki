@@ -9,6 +9,7 @@
 |Resolution
 |align="center"|O
 |setSizeMultiplier()
+|Sets rendered image size as a multiple of Processing sketch size.
 |-
 |Adaptive AA
 |-
