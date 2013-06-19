@@ -27,6 +27,9 @@
 |Set diffraction, reflection, refraction of light.
 |-
 |Filter
+|align="center"|X
+|align="center"|-
+|align="center"|-
 |-
 |Jitter
 |}
