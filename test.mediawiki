@@ -21,7 +21,7 @@
 |align="center"|SetTraceDepth()
 |Set diffraction, reflection, refraction of light.
 |-
-|rowSpan="3" align="center"|'''''Camera'''''
+|rowspan="2" align="center"|'''''Camera'''''
 |''Pinhole''
 |align="center"|
 |Default camera used for rendering.
