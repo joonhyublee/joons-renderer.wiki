@@ -15,7 +15,8 @@ Code as usual in [Processing](http://processing.org), and make small additions t
 * _Light_
 * _Depth-of-field_
 
-.. and more. Using it can be as simple as:
+.. and more.  
+Using it can be as simple as:
 
     fill("mirror");
     sphere(15);
