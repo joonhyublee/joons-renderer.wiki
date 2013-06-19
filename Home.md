@@ -16,8 +16,8 @@ The code can be as simple as:
     fill("mirror");
     sphere(15);
 
-**joons-renderer** reads geometry from Processing, puts it through [Sunflow](http://sunflow.sourceforge.net/index.php?pg=gall) ray-tracer engine,  
-and returns the exact same view, rendered. It supports:
+**joons-renderer** reads geometry from Processing, applies [Sunflow](http://sunflow.sourceforge.net/index.php?pg=gall) ray-tracer engine to it,  
+and returns the rendered image from the exact same view. It supports:
 * _Texture_
 * _Light_
 * _Depth-of-field_
