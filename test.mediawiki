@@ -10,12 +10,6 @@
 |align="center"|O
 |setSizeMultiplier()
 |-
-|rowspan="2"|Sampler
-|rowspan="2"|O
-|a
-|-
-|b
-|-
 |Adaptive AA
 |-
 |Caustics
