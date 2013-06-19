@@ -6,10 +6,10 @@
 !Detail
 |-
 |rowspan="6" align="center"|'''''Image Settings'''''
-|'Resolution'
-|align="center"|'O'
-|align="center"|'setSizeMultiplier()'
-|'Set output image size as a multiple of sketch size.'
+|''Resolution''
+|align="center"|''O''
+|align="center"|''setSizeMultiplier()''
+|''Set output image size as a multiple of sketch size.''
 |-
 |Adaptive AA
 |align="center"|O
