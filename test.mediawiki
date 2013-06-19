@@ -28,13 +28,13 @@
 |-
 |''Filter''
 |align="center"|X
-|align="center"|N.A.
-|align="center"|N.A.
+|align="center"| 
+|align="center"| 
 |-
 |''Jitter''
 |align="center"|X
-|align="center"|N.A.
-|align="center"|N.A.
+|align="center"|
+|align="center"|
 |-
 |rowSpan="4"|'''''Camera'''''
 |}
