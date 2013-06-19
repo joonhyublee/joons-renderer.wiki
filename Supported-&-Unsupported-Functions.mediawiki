@@ -5,7 +5,7 @@
 !Method
 !Detail
 |-
-|rowspan="4" align="center"|'''''Image Settings'''''
+|rowspan="4" align="center"|'''''Image Setting'''''
 |''Resolution''
 |align="center"|<code>setSizeMultiplier()</code>
 |Set output image size as a multiple of sketch size.
@@ -30,5 +30,34 @@
 |''Thin Lens''
 |align="center"|<code>setDOF()</code>
 |Camera used when depth of field is enabled.
+|-
+|rowspan="7" align="center"|'''''Shader'''''
+|''Constant''
+|align="center"|<code>fill()</code>
+|Colors subsequent geometry flat without shading.
+|-
+|''Diffuse''
+|align="center"|<code>fill()</code>
+|Matte shading.
+|-
+|''Shiny''
+|align="center"|<code>fill()</code>
+|Glossy shading.
+|-
+|''Mirror''
+|align="center"|<code>fill()</code>
+|Mirror shading.
+|-
+|''Glass''
+|align="center"|<code>fill()</code>
+|Transparent glass material.
+|-
+|''Phong''
+|align="center"|<code>fill()</code>
+|Phong shading.
+|-
+|''Ambient Occlusion (Shader)''
+|align="center"|<code>fill()</code>
+|Affected geometry is shaded with ambient occlusion.
 |}
 ===Unsupported===
