@@ -1,3 +1,4 @@
+===Supported===
 {| class="wikitable"
 !Category
 !Function
