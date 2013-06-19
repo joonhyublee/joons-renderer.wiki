@@ -17,7 +17,7 @@ The code can be as simple as:
     sphere(15);
 
 **joons-renderer** reads geometry from Processing, applies [Sunflow](http://sunflow.sourceforge.net/index.php?pg=gall) ray-tracer engine to it,  
-and returns the rendered image from the exact same view. It supports:
+and returns the rendered image from the exact same viewpoint. It supports:
 * _Texture_
 * _Light_
 * _Depth-of-field_
