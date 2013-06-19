@@ -31,3 +31,4 @@
 |align="center"|<code>setDOF()</code>
 |Camera used when depth of field is enabled.
 |}
+===Unsupported===
