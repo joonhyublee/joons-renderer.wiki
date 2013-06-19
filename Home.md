@@ -15,7 +15,7 @@ Code as usual in [Processing](http://processing.org), and make small additions t
 * _Light_
 * _Depth-of-field_
 
-.. and more.  
+.. and more. Check out list of supported and unsupported functionalities.  
 Using it can be as simple as:
 
     fill("mirror");
