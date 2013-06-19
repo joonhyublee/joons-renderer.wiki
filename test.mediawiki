@@ -1,8 +1,9 @@
 {| class="wikitable"
 !Category
-!Functionality
+!Sunflow Functionality
 !Supported
 !Method
+!Explanation
 |-
 |rowspan="8"|''Image Setting''
 |Resolution
