@@ -1,11 +1,12 @@
-![](https://lh3.googleusercontent.com/-rkpupfWCuro/UaqGNGDfecI/AAAAAAAACcA/yfvtm_8Q_3k/w276-h207-no/capture.png)
+# Example
+![Example](https://lh5.googleusercontent.com/-q5MHc8nmGZ4/UcG1pU1fuzI/AAAAAAAACmg/AgsVujT-zcU/w1000-h375-no/Sample.png)
 
 (1) The original _Processing_ sketch, (2) Glossy texture rendered using *_joons-renderer library_*, (3) Mirrory texture.
 
   * Find works of other people using joons-renderer library on [http://www.flickr.com/search/?q=joons%20renderer Flickr], [http://www.tumblr.com/tagged/joonsrenderer Tumblr],  [http://www.youtube.com/results?search_query=joonsrenderer YouTube], and [http://vimeo.com/search?q=joonsrenderer Vimeo].
   * For animated examples, [http://www.youtube.com/watch?v=g9GZM1pmrl4 depth-of-field enabled] and [http://www.youtube.com/watch?v=06qPq-v1zZI disabled].
 
-=Features=
+# Features
   * Code as you normally would in _[http://processing.org Processing]_, just *_ray-trace the result_* with _[http://sunflow.sourceforge.net/index.php?pg=gall Sunflow]_ renderer.
   * The library reads what's on Processing's output, and returns the exact same view,  *_rendered_*.
   * It supports:
