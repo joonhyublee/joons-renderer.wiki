@@ -27,4 +27,6 @@
 |Default camera used for rendering.
 |-
 |''Thin Lens''
+|align="center"|
+|Camera used when depth of field is enabled.
 |}
