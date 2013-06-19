@@ -28,13 +28,17 @@
 |-
 |''Filter''
 |align="center"|X
-|align="center"| 
-|align="center"| 
+|align="center"|
+|align="center"|
 |-
 |''Jitter''
 |align="center"|X
 |align="center"|
 |align="center"|
 |-
-|rowSpan="4"|'''''Camera'''''
+|rowSpan="4" align="center"|'''''Camera'''''
+|''Pinhole''
+|align="center"|O
+|align="center"|
+|Default camera used for rendering.
 |}
