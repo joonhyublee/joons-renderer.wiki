@@ -19,9 +19,12 @@
 |Caustics
 |align="center"|O
 |align="center"|setCaustics()
-|Settings for light rays through glass materials.
+|Settings for photons moving through glass materials.
 |-
 |Trace Depth
+|align="center"|O
+|align="center"|SetTraceDepth()
+|Set numbers for diffraction, reflection, refraction of light.
 |-
 |Filter
 |-
