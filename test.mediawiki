@@ -28,8 +28,8 @@
 |-
 |Filter
 |align="center"|X
-|align="center"|-
-|align="center"|-
+|align="center"|N/A
+|align="center"|N/A
 |-
 |Jitter
 |}
