@@ -15,4 +15,8 @@ Code as usual in [Processing](http://processing.org), and make small additions t
     fill("mirror");
     sphere(15);
 
-Personally, I don't know why it has taken somebody this long to figure out how to do a realistic render with simple additions to the code.
+## Tutorials
+* Installation & getting your first render.
+* Detailed instructions with examples.
+* List of all supported and unsupported functionalities.
+* Sample sketches.
