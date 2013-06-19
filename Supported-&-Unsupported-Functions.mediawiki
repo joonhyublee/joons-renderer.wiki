@@ -34,7 +34,7 @@
 |rowspan="7" align="center"|'''''Shader'''''
 |''Constant''
 |align="center"|<code>fill()</code>
-|Affected geometry is rendered with flat color without shading.
+|Affected geometry is colored flat without shading.
 |-
 |''Diffuse''
 |align="center"|<code>fill()</code>
