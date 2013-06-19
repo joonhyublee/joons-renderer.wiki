@@ -1,3 +1,9 @@
+* Installation & getting your first render.
+* Detailed instructions with examples.
+* List of all supported and unsupported functionalities.
+* Example sketches.
+
+## Example
 ![Example](https://lh5.googleusercontent.com/-q5MHc8nmGZ4/UcG1pU1fuzI/AAAAAAAACmg/AgsVujT-zcU/w1000-h375-no/Sample.png)
 (1) Original Processing sketch, (2) Rendered using **joons-renderer**.
 
@@ -14,9 +20,3 @@ Code as usual in [Processing](http://processing.org), and make small additions t
 
     fill("mirror");
     sphere(15);
-
-## Tutorials
-* Installation & getting your first render.
-* Detailed instructions with examples.
-* List of all supported and unsupported functionalities.
-* Sample sketches.
