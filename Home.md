@@ -2,7 +2,7 @@
 * Download, installation & first render.
 * Detailed tutorial with examples.
 * Example sketches.
-* [List of supported and unsupported functions](https://github.com/joonhyublee/joons-renderer/wiki/Supported-&-Unsupported-Functions).
+* [List of supported and unsupported functions](Supported-&-Unsupported-Functions).
 * Works of others using **joons-renderer** on [Tumblr](http://www.tumblr.com/tagged/joonsrenderer), [Flickr](http://www.flickr.com/search/?q=joons%20renderer), [YouTube](http://www.youtube.com/results?search_query=joonsrenderer), and [Vimeo](http://vimeo.com/search?q=joonsrenderer).
 * Animated examples, [depth-of-field enabled](http://www.youtube.com/watch?v=g9GZM1pmrl4) and [disabled](http://www.youtube.com/watch?v=06qPq-v1zZI).
 
@@ -22,4 +22,4 @@ and returns the rendered image from the exact same view. It supports:
 * _Light_
 * _Depth-of-field_
 
-.. and more. Check out the full list of supported and unsupported functions.
+.. and more. Check out the [full list of supported and unsupported functions](Supported-&-Unsupported-Functions).
