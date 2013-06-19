@@ -5,7 +5,7 @@
 !Method
 !Detail
 |-
-|rowspan="6"|''Image Settings''
+|rowspan="6"|align="center"|'''''Image Settings'''''
 |Resolution
 |align="center"|O
 |align="center"|setSizeMultiplier()
