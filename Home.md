@@ -10,12 +10,14 @@
 ![Example](https://lh5.googleusercontent.com/-q5MHc8nmGZ4/UcG1pU1fuzI/AAAAAAAACmg/AgsVujT-zcU/w1000-h375-no/Sample.png)
 (1) Original Processing sketch, (2) Rendered using **joons-renderer**.
 
-Code as usual in [Processing](http://processing.org), and make small additions to your code to make a  realistic of it. The code can be as simple as:
+Code as usual in [Processing](http://processing.org), and make small additions to your code to make a  realistic of it.  
+The code can be as simple as:
 
     fill("mirror");
     sphere(15);
 
-**joons-renderer** reads geometry from Processing, puts it through [Sunflow](http://sunflow.sourceforge.net/index.php?pg=gall) ray-tracer engine, and returns the exact same view, rendered. It supports:
+**joons-renderer** reads geometry from Processing, puts it through [Sunflow](http://sunflow.sourceforge.net/index.php?pg=gall) ray-tracer engine,  
+and returns the exact same view, rendered. It supports:
 * _Texture_
 * _Light_
 * _Depth-of-field_
