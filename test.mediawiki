@@ -32,4 +32,7 @@
 |align="center"|N/A
 |-
 |Jitter
+|align="center"|X
+|align="center"|N/A
+|align="center"|N/A
 |}
