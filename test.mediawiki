@@ -36,5 +36,5 @@
 |align="center"|N/A
 |align="center"|N/A
 |-
-|rowSpan="4"|Camera
+|rowSpan="4"|'''''Camera'''''
 |}
