@@ -2,16 +2,17 @@
 (1) Original Processing sketch, (2) Rendered using **joons-renderer**.
 
   * Find works of other people using **joons-renderer** on [Tumblr](http://www.tumblr.com/tagged/joonsrenderer), [Flickr](http://www.flickr.com/search/?q=joons%20renderer), [YouTube](http://www.youtube.com/results?search_query=joonsrenderer), and [Vimeo](http://vimeo.com/search?q=joonsrenderer).
-  * For animated examples, [depth-of-field enabled](http://www.youtube.com/watch?v=g9GZM1pmrl4) and [disabled](http://www.youtube.com/watch?v=06qPq-v1zZI).
+  * For animated examples, check out [depth-of-field enabled](http://www.youtube.com/watch?v=g9GZM1pmrl4) and [disabled](http://www.youtube.com/watch?v=06qPq-v1zZI).
 
 ## Features
 Code as usual in [Processing](http://processing.org), and make small additions to your code to render it realistically. **joons-renderer** reads what's on Processing's display, puts it through [Sunflow](http://sunflow.sourceforge.net/index.php?pg=gall) ray-tracer engine, and returns the exact same view, rendered. It supports:
-* Textures
+* Texture
 * Light
 * Depth-of-field
 
-.. and more. Using it is as simple as:
+.. and more. Using it can be as simple as:
 
     fill("mirror");
     sphere(15);
 
+Personally, I don't know why it has taken somebody this long to figure out how to do a realistic render with simple additions to the code.
