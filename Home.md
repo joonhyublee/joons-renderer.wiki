@@ -1,6 +1,6 @@
 * Installation & getting your first render.
-* Detailed guides with examples.
-* List of all supported and unsupported functionalities.
+* Detailed tutorial with examples.
+* List of supported and unsupported functionalities.
 * Example sketches.
 
 ## Example
