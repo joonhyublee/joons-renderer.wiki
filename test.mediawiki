@@ -10,15 +10,15 @@
 |Set output image size as a multiple of sketch size.
 |-
 |''Adaptive AA''
-|align="center"|setAA()
+|align="center"|<code>setAA()</code>
 |Settings for adaptive anti-aliasing.
 |-
 |''Caustics''
-|align="center"|setCaustics()
+|align="center"|<code>setCaustics()</code>
 |Settings for photons moving through glass materials.
 |-
 |''Trace Depth''
-|align="center"|SetTraceDepth()
+|align="center"|<code>SetTraceDepth()</code>
 |Set diffraction, reflection, refraction of light.
 |-
 |rowspan="2" align="center"|'''''Camera'''''
@@ -27,6 +27,6 @@
 |Default camera used for rendering.
 |-
 |''Thin Lens''
-|align="center"|setDOF()
+|align="center"|<code>setDOF()</code>
 |Camera used when depth of field is enabled.
 |}
