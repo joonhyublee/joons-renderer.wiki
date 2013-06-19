@@ -2,13 +2,21 @@
 !Category
 !Functionality
 !Supported
+!Method
+!Parameters
+!Default Values
 |-
 |rowspan="8"|''Image Setting''
 |Resolution
 |align="center"|O
+|setSizeMultiplier()
+|int sizeMultiplier
 |-
-|Sampler
-|O
+|rowspan="2"|Sampler
+|rowspan="2"|O
+|a
+|-
+|b
 |-
 |Adaptive AA
 |-
