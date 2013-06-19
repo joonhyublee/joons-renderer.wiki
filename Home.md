@@ -1,8 +1,8 @@
 **joons-renderer brings Sunflow's ray-tracing to Processing.**
 * Download, installation & first render.
 * Detailed tutorial with examples.
-* List of supported and unsupported functionalities.
 * Example sketches.
+* List of supported and unsupported functionalities.
 * Works of others using **joons-renderer** on [Tumblr](http://www.tumblr.com/tagged/joonsrenderer), [Flickr](http://www.flickr.com/search/?q=joons%20renderer), [YouTube](http://www.youtube.com/results?search_query=joonsrenderer), and [Vimeo](http://vimeo.com/search?q=joonsrenderer).
 * Animated examples, [depth-of-field enabled](http://www.youtube.com/watch?v=g9GZM1pmrl4) and [disabled](http://www.youtube.com/watch?v=06qPq-v1zZI).
 
