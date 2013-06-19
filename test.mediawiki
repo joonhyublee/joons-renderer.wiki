@@ -3,7 +3,7 @@
 !Sunflow Functionality
 !Supported
 !Method
-!Explanation
+!Detail
 |-
 |rowspan="8"|''Image Setting''
 |Resolution
@@ -12,6 +12,9 @@
 |Sets render image size as a multiple of Processing sketch size.
 |-
 |Adaptive AA
+|align="center"|O
+|setAA
+|Settings for adaptive anti-aliasing.
 |-
 |Caustics
 |-
