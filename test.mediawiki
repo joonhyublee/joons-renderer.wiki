@@ -6,7 +6,7 @@
 |-
 |rowspan="4" align="center"|'''''Image Settings'''''
 |''Resolution''
-|align="center"|setSizeMultiplier()
+|align="center"|<code>setSizeMultiplier()</code>
 |Set output image size as a multiple of sketch size.
 |-
 |''Adaptive AA''
