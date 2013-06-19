@@ -11,9 +11,9 @@
 (1) Original Processing sketch, (2) Rendered using **joons-renderer**.
 
 Code as usual in [Processing](http://processing.org), and make small additions to your code to make it look realistic. **joons-renderer** reads geometry from Processing, puts it through [Sunflow](http://sunflow.sourceforge.net/index.php?pg=gall) ray-tracer engine, and returns the exact same view, rendered. It supports:
-* Texture
-* Light
-* Depth-of-field
+* _Texture_
+* _Light_
+* _Depth-of-field_
 
 .. and more. Using it can be as simple as:
 
