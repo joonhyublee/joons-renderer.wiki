@@ -26,9 +26,10 @@ and returns the rendered image from the exact same viewpoint. It supports:
 .. and more. Check out the [full list of supported & unsupported functions](https://github.com/joonhyublee/joons-renderer/wiki/Supported-&-Unsupported-Functions).
 
 ### License
+joons-renderer written by Joon Hyub Lee, joonhyub.lee@kaist.ac.kr.  
 Use & modify as you want.  
-The [source code is hosted on GitHub](https://github.com/joonhyublee/joons-renderer), and your contribution will be appreciated.  
-Joon Hyub Lee, joonhyub.lee@kaist.ac.kr.
+The [source code is hosted on GitHub](https://github.com/joonhyublee/joons-renderer).  
+Your contribution will be appreciated.
 
 ### Reference
 * [Processing](http://processing.org)
