@@ -28,7 +28,7 @@ and returns the rendered image from the exact same viewpoint. It supports:
 ### License
 joons-renderer written by Joon Hyub Lee, joonhyub.lee@kaist.ac.kr.  
 Use & modify as you want.  
-The [source code is hosted on GitHub](https://github.com/joonhyublee/joons-renderer).  
+The [source code is available](https://github.com/joonhyublee/joons-renderer) on GitHub.  
 Your contribution will be appreciated.
 
 ### Reference
