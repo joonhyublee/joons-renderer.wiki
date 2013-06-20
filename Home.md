@@ -27,7 +27,7 @@ and returns the rendered image from the exact same viewpoint. It supports:
 
 ### License
 Use & modify as you want.  
-The [source is hosted on GitHub](https://github.com/joonhyublee/joons-renderer), and your contribution will be appreciated.  
+The [source code is hosted on GitHub](https://github.com/joonhyublee/joons-renderer), and your contribution will be appreciated.  
 Joon Hyub Lee, joonhyub.lee@kaist.ac.kr.
 
 ### Reference
