@@ -2,6 +2,7 @@
 * [Image Size](#Image Size)
 * [Anti-Aliasing](#Anti-Aliasing)
 * [Depth of Field](#Depth of Field)
+
 ```java
 import joons.JoonsRenderer;
 JoonsRenderer jr;
@@ -52,12 +53,9 @@ _From left to right, **minAA = 0, maxAA = 2, AASamples = 1, 2, 4, 8.**_
 
 If you don't call this method, a pinhole camera will be used as default, for which everything is focused.  
 **focusDepth** is the distance from the camera at which the image will be focused.  
-**lensRadius** determines the blurriness, and can be **..0.1, 0.5, 1, 2, 5, 10..** and so on. Bigger the **lensRadius**, blurrier the image.
+**lensRadius** determines the blurriness, and can be **..0.1, 0.5, 1, 2, 5, 10..** and so on. Bigger the **lensRadius**, blurrier the image.  
+**lensSides** determines the shape of the bokeh, and **lensRotation** rotates the bokeh, in **degrees**. Default shape is circle.
 
 _Left: **lensRadius** of **5**, Right: **10**._  
 ![](https://lh6.googleusercontent.com/-2JL_fHU-B_o/UccnZWY7lAI/AAAAAAAACsM/CU8w66HlyjU/w400-h300-no/DOF1.png)
 ![](https://lh5.googleusercontent.com/-qMO5VOTtKLU/UccnZnxdlVI/AAAAAAAACsQ/BoroRlbiRU8/w400-h300-no/DOF2.png)
-
-**lensSides** determines the shape of the bokeh, and **lensRotation** rotates the bokeh, in **degrees**.
-
-_Left: **lensRadius** of **5**, Right: **10**._  
