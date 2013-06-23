@@ -51,7 +51,7 @@ void draw() {
   box(20);
 
   jr.endRecord(); //Make sure to end record.
-  jr.displayRendered(true); //Display rendered image if rendering completed, and the argument is true.
+  jr.displayRendered(true); //Display rendered image if rendering is completed, and the argument is true.
 }
 
 void keyPressed() {
@@ -164,7 +164,7 @@ void draw() {
   popMatrix();
 
   jr.endRecord(); //Make sure to end record.
-  jr.displayRendered(true); //Display rendered image if rendering completed, and the argument is true.
+  jr.displayRendered(true); //Display rendered image if rendering is completed, and the argument is true.
 }
 
 void keyPressed() {
@@ -260,7 +260,7 @@ void draw() {
   endShape();
 
   jr.endRecord(); //Make sure to end record.
-  jr.displayRendered(true); //Display rendered image if rendering completed, and the argument is true.
+  jr.displayRendered(true); //Display rendered image if rendering is completed, and the argument is true.
 }
 
 void keyPressed() {
@@ -320,7 +320,7 @@ void draw() {
   sphere(5);
 
   jr.endRecord(); //Make sure to end record.
-  jr.displayRendered(true); //Display rendered image if rendering completed, and the argument is true.
+  jr.displayRendered(true); //Display rendered image if rendering is completed, and the argument is true.
 
   if (i < 10) fileName = "00"+i;
   if (i >= 10 && i < 100) fileName = "0"+i;
