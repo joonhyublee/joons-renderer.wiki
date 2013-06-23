@@ -72,6 +72,7 @@ _From left to right, **minAA = 0, maxAA = 2, AASamples = 1, 2, 4, 8.**_
 * `jr.setDOF(float focusDepth, float lensRadius, int lensSides, int lensRotation);`
 
 If you don't call this method, a pinhole camera will be used as default, for which everything is focused.  
+You can call this in draw(), so you can dynamically change your depth of field.  
 **focusDepth** is the distance from the camera at which the image will be focused.  
 **lensRadius** determines the blurriness, and can be **..0.1, 0.5, 1, 2, 5, 10..** and so on. Bigger the **lensRadius**, blurrier the image.  
 **lensSides** determines the shape of the bokeh, and **lensRotation** rotates the bokeh, in **degrees**. Default shape is circle.
