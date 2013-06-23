@@ -29,7 +29,7 @@ and returns the rendered image from the exact same viewpoint. It supports:
 joons-renderer written by Joon Hyub Lee, joonhyub.lee@kaist.ac.kr.  
 Use & modify as you want.  
 The [source code is available](https://github.com/joonhyublee/joons-renderer) on GitHub.  
-Your contribution will be appreciated.
+Your contribution is highly appreciated!
 
 ### Reference
 * [Processing](http://processing.org)
