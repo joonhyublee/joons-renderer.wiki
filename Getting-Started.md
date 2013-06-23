@@ -11,10 +11,10 @@ Coming soon.
 1. Run and press _'R'_ to start rendering. The console displays render progress.
 1. Check out your sketch folder, as it now contains the original and rendered image files.
 
-Before render  
+_Before render_  
 ![Before](https://lh3.googleusercontent.com/-9dIoLmyoXaA/Uca_rJxfWGI/AAAAAAAACnE/ACVNU_heHUg/w800-h600-no/captured.png)
 
-After render  
+_After render_  
 ![After](https://lh3.googleusercontent.com/-HYIzTDxz2Rs/Uca_sGrX7OI/AAAAAAAACnM/wXTVoFpZZtU/w800-h600-no/rendered.png)
 
 ```java
