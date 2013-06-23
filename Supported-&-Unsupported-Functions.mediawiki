@@ -60,7 +60,7 @@
 |align="center"|<code>fill()</code>
 |Affected geometry is shaded with ambient occlusion.
 |-
-|rowspan="3" align="center"| '''''Light'''''
+|rowspan="3" align="center" style="background-color:#ffffcc;" | '''''Light'''''
 |''Area Light''
 |align="center"|<code>fill()</code>
 |Fills positive normal side with light.
@@ -100,7 +100,8 @@
 |Simple Processing 3D vertices. Use with beginShape() & endShape(). Only TRIANGLES and QUADS are supported.
 |}
 ===Unsupported===
-Your contribution for implementing the below functions will be appreciated.
+My selection of unsupported functions that I plan to implement. Refer to [http://sfwiki.geneome.net/index.php5?title=Main_Page Sunflow Wiki] to see what they are.<br>
+Your contribution is highly appreciated!
 
 '''''Shader'''''
 * Textured diffuse
@@ -126,7 +127,7 @@ Your contribution for implementing the below functions will be appreciated.
 * Bump map
 * Normal map
 
-'''''Mode'''''
-* Gray diffuse render mode
-* Primitive render mode
-* Wireframe render mode
+'''''Command Line Flag'''''
+* Gray diffuse render
+* Primitive render
+* Wireframe render
