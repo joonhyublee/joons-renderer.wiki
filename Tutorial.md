@@ -1,4 +1,7 @@
 ## Image Setting
+* [Image Size](#Image Size)
+* [Anti-Aliasing](#Anti-Aliasing)
+* [Depth of Field](#Depth of Field)
 ```java
 import joons.JoonsRenderer;
 JoonsRenderer jr;
@@ -11,10 +14,6 @@ void setup() {
   jr.setDOF(120, 3);
 }
 ```
-* [Image Size](#Image Size)
-* [Anti-Aliasing](#Anti-Aliasing)
-* [Depth of Field](#Depth of Field)
-
 <a name="Image Size"/>
 ### Image Size
 * `jr.setSizeMultiplier(int multiplier);`
