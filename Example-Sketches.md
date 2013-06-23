@@ -314,7 +314,7 @@ void draw() {
   jr.fill("light", 1, 60, 60);
   sphere(5);
 
-  //planet
+  //planet, revolving at +3 degrees per frame.
   translate(r*cos(i*3*2*PI/360f), 0, r*sin(i*3*2*PI/360f));
   jr.fill("mirror");
   sphere(5);
