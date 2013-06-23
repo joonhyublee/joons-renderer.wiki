@@ -203,7 +203,7 @@ void setup() {
   jr = new JoonsRenderer(this);
   jr.setSampler("bucket");
   jr.setSizeMultiplier(1);
-  jr.setAA(0, 2, 4);
+  jr.setAA(0, 2, 4); //setAA(minAA, maxAA, AASamples), increase AASamples to increase blur fidelity.
   jr.setCaustics(20);
   jr.setDOF(130, 3);
 
