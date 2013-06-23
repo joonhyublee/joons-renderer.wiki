@@ -46,8 +46,10 @@ If you don't call this method, a pinhole camera will be used as default, for whi
 **focusDepth** is the distance from the camera at which the image will be focused.  
 **lensRadius** determines the blurriness, and can be **..0.1, 0.5, 1, 2, 5, 10..** and so on. Bigger the **lensRadius**, blurrier the image.
 
-_Left: **lensRadius** of **5**, Right: **10**._
+_Left: **lensRadius** of **5**, Right: **10**._  
 ![](https://lh6.googleusercontent.com/-2JL_fHU-B_o/UccnZWY7lAI/AAAAAAAACsM/CU8w66HlyjU/w400-h300-no/DOF1.png)
 ![](https://lh5.googleusercontent.com/-qMO5VOTtKLU/UccnZnxdlVI/AAAAAAAACsQ/BoroRlbiRU8/w400-h300-no/DOF2.png)
 
 **lensSides** determines the shape of the bokeh, and **lensRotation** rotates the bokeh, in **degrees**.
+
+_Left: **lensRadius** of **5**, Right: **10**._  
