@@ -8,7 +8,7 @@
 
 **v0.99**
 - Updated some constants. (Jun 23, 2013)
-- Internalized image flipping process. Uninversed .PNG file is no longer generated. (Jun 23, 2013)
+- Internalized image flipping process. Uninversed PNG file is no longer generated. (Jun 23, 2013)
 - Library .ZIP formatted following the Processing standard. (Jun 23, 2013)
 
 **v0.98**
