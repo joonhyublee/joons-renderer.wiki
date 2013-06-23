@@ -2,7 +2,9 @@
 Coming soon.  
 
 ### Installation - Manual
-[Download][1] the library, unzip it, copy & paste _'joonsrenderer'_ folder to your Processing's _'libraries'_ folder (located at Documents/Processing/).
+1. [Download][1] the library.
+1. Unzip it.
+1. Copy & paste _'joonsrenderer'_ folder to your Processing's _'libraries'_ folder (located at Documents/Processing/).
 
 [1]: https://github.com/joonhyublee/joons-renderer/wiki/Download
 
