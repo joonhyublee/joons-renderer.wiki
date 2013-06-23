@@ -12,8 +12,8 @@ JoonsRenderer jr;
 void setup() {
   size(800, 600, P3D);
   jr = new JoonsRenderer(this);
-  jr.setSampler("ipr");
   jr.setSizeMultiplier(1);
+  jr.setSampler("ipr");
   jr.setAA(-2, 0);
   jr.setDOF(120, 3);
 }
