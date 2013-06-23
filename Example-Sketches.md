@@ -1,6 +1,7 @@
 * [Basic Example](#Basic Example)
 * [Fill Example](##Fill Example)
 
+<a name="Basic Example"/>
 ## Basic Example
 _Before_  
 ![Basic example before](https://lh3.googleusercontent.com/-9dIoLmyoXaA/Uca_rJxfWGI/AAAAAAAACnE/ACVNU_heHUg/w800-h600-no/captured.png)
@@ -55,6 +56,7 @@ void keyPressed() {
   if (key=='r' || key=='R') jr.render(); //Press 'r' key to start rendering.
 }
 ```
+<a name="Fill Example"/>
 ##Fill Example
 _Before_  
 ![Fill example before](https://lh5.googleusercontent.com/-TZOqvnUHeRA/UcbN8uE7QsI/AAAAAAAACn0/5IN-9FjxD2Q/w712-h534-no/captured.png)
