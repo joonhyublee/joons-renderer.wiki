@@ -102,7 +102,7 @@
 ===Unsupported===
 Your contribution for implementing the below functions will be appreciated.
 
-''Shader''
+'''''Shader'''''
 * Textured diffuse
 * Textured shiny
 * Textured phong
@@ -111,22 +111,22 @@ Your contribution for implementing the below functions will be appreciated.
 * Uber
 * Custom defined shaders
 
-''Light''
+'''''Light'''''
 * Point light ''(substitute for small box & sphere lights?)''
 * Image-based light
 * Sunsky
 
-''Global Illumination''
+'''''Global Illumination'''''
 * Fake ambient occlusion GI
 
-''Primitive''
+'''''Primitive'''''
 * Particles ''(substitute for small & numerous spheres?)''
 
-''Modifier''
+'''''Modifier'''''
 * Bump map
 * Normal map
 
-''Mode''
+'''''Mode'''''
 * Gray diffuse render mode
 * Primitive render mode
 * Wireframe render mode
