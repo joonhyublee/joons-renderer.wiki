@@ -82,7 +82,7 @@
 |align="center"|<code>background()</code>
 |Renders ambient-occlusion GI on top of shaded rendering.
 |-
-|rowspan="4" align="center"| '''''Primitives'''''
+|rowspan="4" align="center"| '''''Primitive'''''
 |''Background''
 |align="center"|<code>background()</code>
 |Renders a constant color as background. Does not emit light & get reflected.
