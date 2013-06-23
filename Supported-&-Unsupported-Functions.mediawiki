@@ -80,7 +80,7 @@
 |-
 |''Ambient Occlusion (GI)''
 |align="center"|<code>background()</code>
-|Ambient-occlusion GI on top of shaded rendering.
+|Renders ambient-occlusion GI on top of shaded rendering.
 |-
 |}
 ===Unsupported===
