@@ -1,4 +1,4 @@
-* [Image Setting](#Image Setting)
+* **[Image Setting](#Image Setting)**
   * [Image Size](#Image Size)
   * [Sampler](#Sampler)
   * [Anti-Aliasing](#Anti-Aliasing)
