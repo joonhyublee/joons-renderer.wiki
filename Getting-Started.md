@@ -32,7 +32,6 @@ float zFar = 10000;
 void setup() {
   size(800, 600, P3D);
   jr = new JoonsRenderer(this);
-  jr.setTraceDepth(2,4,4);
 }
 
 void draw() {
