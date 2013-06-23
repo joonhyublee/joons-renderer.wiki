@@ -267,7 +267,7 @@ void keyPressed() {
 }
 ```
 ## Animation Example
-This example produces 120 still cuts, which you can convert into a 4 second (30 fps) movie using Processing's Movie Maker tool (Processing IDE > Toos > Movie Maker, Processing 2.0 and over).
+This example produces 120 .PNGs, which you can convert into a 4 second (30 fps) movie using Processing's Movie Maker tool (Processing IDE > Toos > Movie Maker, Processing 2.0 and over).
 ```java
 import joons.JoonsRenderer;
 
