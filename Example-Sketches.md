@@ -1,6 +1,7 @@
 * [Basic Example](#Basic Example)
 * [Fill Example](#Fill Example)
-* [Depth-of-Field Example](#Depth-of-Field Example)
+* [Depth of Field Example](#Depth-of-Field Example)
+* [Animation Example](#Animation Example)
 
 <a name="Basic Example"/>
 ## Basic Example
@@ -170,8 +171,8 @@ void keyPressed() {
   if (key=='r' || key=='R') jr.render(); //Press 'r' key to start rendering.
 }
 ```
-<a name="Depth-of-Field Example"/>
-## Depth-of-Field Example
+<a name="Depth of Field Example"/>
+## Depth of Field Example
 _Before_  
 ![DOF before](https://lh6.googleusercontent.com/-WhMal68IAyk/Ucbj_7TrdRI/AAAAAAAACo0/uZAyhRGK7X8/w800-h600-no/captured.png)
 
@@ -266,6 +267,7 @@ void keyPressed() {
   if (key=='r' || key=='R') jr.render(); //Press 'r' key to start rendering.
 }
 ```
+<a name="Animation Example"/>
 ## Animation Example
 This example produces 120 .PNGs, which you can convert into a 4 second (30 fps) movie using Processing's Movie Maker tool (Processing IDE > Toos > Movie Maker, Processing 2.0 and over).
 ```java
