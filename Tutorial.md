@@ -21,3 +21,9 @@ Set the extent of anti-aliasing.
 **minAA** and **maxAA** can be **.. -2, -1, 0, 1, 2 ..** and so on, and **maxAA** must be greater than **minAA**.  
 **minAA** level applies to featureless parts of image, e.g. an area, and **maxAA** level applies to feature parts of image, e.g. an edge.  
 I recommend **(-2, 0)** for rough and **(0, 2)** for high-quality renderings. Higher quality will take more time.
+
+_Left: (-2, 0), Right: (0, 2)_  
+![-2, 0][1]
+![0, 2][2]
+[1]: https://lh6.googleusercontent.com/-jzkzU4Rwb30/Uccab08HcEI/AAAAAAAACqk/dkSHBqyPoBA/w400-h300-no/AA1.png
+[2]: https://lh5.googleusercontent.com/-vNdDg4dDMH8/Uccab444JGI/AAAAAAAACqo/6wZWZrgp0GQ/w400-h300-no/AA2.png
