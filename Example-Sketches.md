@@ -1,4 +1,4 @@
-### Basic Example
+## Basic Example
 ![Basic Exmaple](https://lh3.googleusercontent.com/-HYIzTDxz2Rs/Uca_sGrX7OI/AAAAAAAACnM/wXTVoFpZZtU/w800-h600-no/rendered.png)
 ```java
 import joons.JoonsRenderer;
@@ -48,6 +48,8 @@ void keyPressed() {
   if (key=='r' || key=='R') jr.render(); //Press 'r' key to start rendering.
 }
 ```
+##Fill Example
+![Fill Example](https://lh3.googleusercontent.com/--0HchVqN3Bs/UcbNYVERC1I/AAAAAAAACnk/JucBd7sQFBU/w1167-h875-no/rendered.png)
 ```java
 import joons.JoonsRenderer;
 
@@ -72,7 +74,7 @@ void setup() {
   size(800, 600, P3D);
   jr = new JoonsRenderer(this);
   jr.setSampler("ipr"); //Rendering mode, either "ipr" or "bucket".
-  jr.setSizeMultiplier(1); //Set size of the .PNG file as a multiple of the Processing sketch size.
+  jr.setSizeMultiplier(2); //Set size of the .PNG file as a multiple of the Processing sketch size.
   jr.setAA(-2, 0, 1); //Set anti-aliasing, (min, max, samples). -2 < min, max < 2, samples = 1,2,3,4..
   jr.setCaustics(10); //Set caustics. 1 ~ 100. affects quality of light scattered through glass.
   //jr.setTraceDepth(2,4,4); //Set trace depth, (diffraction, reflection, refraction). Affects glass. (2,4,4) is good.
