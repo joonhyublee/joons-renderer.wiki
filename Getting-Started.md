@@ -7,10 +7,10 @@ Coming soon.
 [1]: https://github.com/joonhyublee/joons-renderer/wiki/Download
 
 ### Basic Example
-* Copy and paste the code below to a new Processing sketch.  
-* Run and press _'R'_ to start rendering.
-* See the console for render progress.
-* Check out your sketch folder, as it now contains the original and rendered image files.
+1. Copy and paste the code below to a new Processing sketch.  
+1. Run and press _'R'_ to start rendering.
+1. See the console for render progress.
+1. Check out your sketch folder, as it now contains the original and rendered image files.
 * Before render  
 ![Before](https://lh3.googleusercontent.com/-9dIoLmyoXaA/Uca_rJxfWGI/AAAAAAAACnE/ACVNU_heHUg/w800-h600-no/captured.png)
 * After render  
