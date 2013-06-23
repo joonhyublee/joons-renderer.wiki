@@ -7,5 +7,5 @@ Coming soon.
 [1]: https://github.com/joonhyublee/joons-renderer/wiki/Download
 
 ### Run
-* Copy and paste the code below to a new Processing sketch.
-* Run and press 'R' to start rendering.
+Copy and paste the code below to a new Processing sketch.  
+Run and press 'R' to start rendering.
