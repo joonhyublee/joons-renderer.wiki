@@ -27,15 +27,17 @@ Sets output image size as a multiple of the sketch size. This determines the siz
 * `jr.setSampler(String sampler);`
 
 Sets the sampler for rendering. **"ipr"** or **"bucket"** can be used. Default sampler is **"bucket"**.  
-With **"ipr"**, you get crisp & pixelated image. You have to use **"bucket"** for anti-aliasing and depth of field.
+With **"ipr"**, you get crisp & pixelated image, which can be desirable sometimes. You need **"bucket"** for anti-aliasing and depth of field.
 
 _Left: **"bucket"**, Right: **"ipr"**._
+![]:(https://lh3.googleusercontent.com/-Wr-uV7VBQUc/UccxuwkOBjI/AAAAAAAACsw/ilj2iAQiqqs/w400-h300-no/sampler2.png)
+![]:(https://lh5.googleusercontent.com/-DXhVsd1qi1w/Uccxuvq9TcI/AAAAAAAACss/7j92w13IWmk/w400-h300-no/Sampler1.png)
 <a name="Anti-Aliasing"/>
 ### Anti-Aliasing
 * `jr.setAA(int minAA, int maxAA);`  
 * `jr.setAA(int minAA, int maxAA, int AASamples);`
 
-Sets the extent of anti-aliasing(AA).  AA is effective only with **"bucket"** sampler.
+Sets the extent of anti-aliasing(AA).  AA is effective only with **"bucket"** sampler.  
 **minAA** and **maxAA** can be **.. -2, -1, 0, 1, 2 ..** and so on, and **maxAA** must be greater than **minAA**.  
 **minAA** level applies to featureless parts of image, e.g. an area, and **maxAA** level applies to feature parts of image, e.g. an edge.  
 I recommend **(-2, 0)** for rough and **(0, 2)** for high-quality renderings. Needless to say, higher quality will take more time.
