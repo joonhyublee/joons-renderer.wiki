@@ -270,6 +270,8 @@ void keyPressed() {
 <a name="Animation Example"/>
 ## Animation Example
 This example produces 120 PNGs, which you can convert into a 4 second (30 fps) movie using Processing's Movie Maker tool (Processing IDE > Tools > Movie Maker, for Processing 2.0 and over).
+
+_Click to go to video._
 [![Animation example](https://lh3.googleusercontent.com/-idknOteJ-XM/UccMJz1HZLI/AAAAAAAACpU/hLNwRV_uyPY/w800-h600-no/000.PNG)](http://vimeo.com/68947771)
 ```java
 import joons.JoonsRenderer;
