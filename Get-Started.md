@@ -46,7 +46,7 @@ void draw() {
   translate(0, 20, 0);
   rotateX(-PI/8);
   rotateY(-PI/8);
-  jr.fill("diffuse", 255, 255, 255);
+  jr.fill("diffuse", 255, 255, 255); //fill("diffuse", R, G, B);
   box(15);
 
   jr.endRecord(); //Make sure to end record.
