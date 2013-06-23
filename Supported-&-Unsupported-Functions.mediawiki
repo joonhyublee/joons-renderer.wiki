@@ -74,9 +74,9 @@
 |Loads a cornell box, a quick & useful lighting condition.
 |-
 |rowspan="2" align="center"| '''''Global Illumination'''''
-|''GI Instant''
+|''Instant GI''
 |align="center"|<code>background()</code>
-|Quick & trouble-free setting for GI.
+|Quick & trouble-free GI.
 |-
 |''Ambient Occl. (GI)''
 |align="center"|<code>background()</code>
@@ -100,10 +100,31 @@
 |Simple Processing 3D vertices. Use with beginShape() & endShape(). Only TRIANGLES and QUADS are supported.
 |}
 ===Unsupported===
-==== Shaders
-*  Diffuse - Textured
-*  Shiny - Textured
-*  Phong - Textured
-*  Ambient Occlusion - Textured
-*  Ward, Ward - Textured
-*  Uber
+''Shader''
+* Textured diffuse
+* Textured shiny
+* Textured phong
+* Textured ambient occlusion
+* Ward & textured ward
+* Uber
+* Custom defined shaders
+
+''Light''
+* Point light
+* Image-based light
+* Sunsky
+
+''Global Illumination''
+* Fake ambient occlusion GI
+
+''Primitive''
+* Particles
+
+''Modifier''
+* Bump map
+* Normal map
+
+''Mode''
+* Gray diffuse render mode
+* Primitive render mode
+* Wireframe render mode
