@@ -267,6 +267,7 @@ void keyPressed() {
 }
 ```
 ## Animation Example
+This example produces 120 still cuts, which you can convert into a 4 second (30 fps) movie using Processing's Movie Maker tool (Processing IDE > Toos > Movie Maker, Processing 2.0 and over).
 ```java
 import joons.JoonsRenderer;
 
@@ -305,12 +306,12 @@ void draw() {
 
   jr.cornellBox(100, 100, 100); //cornellBox(width, height, depth);
   jr.background("gi_ambient_occlusion"); //Global illumination.
-  
+
   //sun
   translate(0, -15, 0);
   jr.fill("light", 1, 60, 60);
   sphere(5);
-  
+
   //planet
   translate(r*cos(i*3*2*PI/360f), 0, r*sin(i*3*2*PI/360f));
   jr.fill("mirror");
@@ -318,13 +319,13 @@ void draw() {
 
   jr.endRecord(); //Make sure to end record.
   jr.displayRendered(true); //Display rendered image if rendering completed, and the argument is true.
-  
-  if(i<10) fileName = "00"+i;
-  if(i>=10 && i<100) fileName = "0"+i;
-  if(i>=100 && i<1000) fileName = ""+i;
+
+  if (i < 10) fileName = "00"+i;
+  if (i >= 10 && i < 100) fileName = "0"+i;
+  if (i >= 100 && i < 1000) fileName = ""+i;
   saveFrame(fileName+".PNG");
-  
+
   i++;
-  if(i==121) exit();  
+  if (i == 120) exit();
 }
 ```
