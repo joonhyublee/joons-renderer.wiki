@@ -206,7 +206,7 @@ void setup() {
   jr.setSizeMultiplier(1);
   jr.setAA(0, 2, 4); //setAA(minAA, maxAA, AASamples), increase AASamples to increase blur fidelity.
   jr.setCaustics(20);
-  jr.setDOF(130, 3);
+  jr.setDOF(130, 3); //setDOF(focusDepth, lensRadius), bigger the lens radius, the blurrier the out-of-focus objects.
 
   for (int i=0; i<200; i++) {
     boxes.add(random(150)-75);
