@@ -85,7 +85,7 @@
 |rowspan="4" align="center"| '''''Primitives'''''
 |''Background''
 |align="center"|<code>background()</code>
-|Renders a constant color as background. Does not emit light & get reflected. I suggest using something like box(100000) with a constant fill for the reflected background.
+|Renders a constant color as background. Does not emit light & get reflected.
 |-
 |''Box''
 |align="center"|<code>box()</code>
