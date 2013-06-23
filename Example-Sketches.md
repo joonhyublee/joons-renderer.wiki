@@ -173,10 +173,10 @@ void keyPressed() {
 <a name="Depth-of-Field Example"/>
 ## Depth-of-Field Example
 _Before_  
-![DOF before](https://lh5.googleusercontent.com/-r-rhG2bmN3I/UcbgtnRzdHI/AAAAAAAACoQ/MWIMWXhFKdk/w800-h600-no/captured.png)
+![DOF before](https://lh6.googleusercontent.com/-WhMal68IAyk/Ucbj_7TrdRI/AAAAAAAACo0/uZAyhRGK7X8/w800-h600-no/captured.png)
 
 _After_  
-![DOF after](https://lh4.googleusercontent.com/-OVSEUa0lH2c/Ucbgt0kZbpI/AAAAAAAACoU/lmxgkIKrF88/w800-h600-no/rendered.png)
+![DOF after](https://lh4.googleusercontent.com/-xhHVTVq6-1E/UcbkAZ5D5SI/AAAAAAAACo8/LGfbYbo3oZU/w800-h600-no/rendered.png)
 ```java
 import joons.JoonsRenderer;
 
