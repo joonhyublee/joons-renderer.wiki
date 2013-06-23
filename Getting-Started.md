@@ -10,6 +10,7 @@ Coming soon.
 * Copy and paste the code below to a new Processing sketch.  
 * Run and press _'R'_ to start rendering.
 * See the console for render progress.
+* Check out your sketch folder, as it now contains the original and rendered image files.
 ```java
 import joons.JoonsRenderer;
 
