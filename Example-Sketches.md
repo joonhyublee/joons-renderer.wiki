@@ -269,7 +269,7 @@ void keyPressed() {
 ```
 <a name="Animation Example"/>
 ## Animation Example
-This example produces 120 .PNGs, which you can convert into a 4 second (30 fps) movie using Processing's Movie Maker tool (Processing IDE > Toos > Movie Maker, Processing 2.0 and over).
+This example produces 120 PNGs, which you can convert into a 4 second (30 fps) movie using Processing's Movie Maker tool (Processing IDE > Toos > Movie Maker, Processing 2.0 and over).
 ```java
 import joons.JoonsRenderer;
 
@@ -290,7 +290,7 @@ float aspect = 4/3f;
 float zNear = 5;
 float zFar = 10000;
 
-int i=0;
+int i = 0;
 float r = 35;
 String fileName;
 
