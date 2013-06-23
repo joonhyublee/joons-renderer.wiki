@@ -8,6 +8,6 @@ _Manual_
 
 ### Run
 * Copy and paste the code below to a new Processing sketch.
-* Run and press 'r' to start rendering.
+* Run and press 'R' to start rendering.
 
 [1]: (https://github.com/joonhyublee/joons-renderer/wiki/Download)
