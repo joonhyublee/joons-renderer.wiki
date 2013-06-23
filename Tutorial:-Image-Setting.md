@@ -17,14 +17,14 @@ void setup() {
 }
 ```
 <a name="Image Size"/>
-### Image Size
+## Image Size
 * `jr.setSizeMultiplier(int multiplier);`
 
 Sets output image size as a multiple of the sketch size. This determines the size of the rendered PNG file in your sketch folder.  
 **multiplier** can be **.. 0.1, 0.5, 1, 2 ..** and so on.
 
 <a name="Sampler"/>
-### Sampler
+## Sampler
 * `jr.setSampler(String sampler);`
 
 Sets the sampler for rendering. **"ipr"** or **"bucket"** can be used. Default sampler is **"bucket"**.  
@@ -35,7 +35,7 @@ _Left: **"ipr"**, Right: **"bucket"**._
 ![](https://lh3.googleusercontent.com/-Wr-uV7VBQUc/UccxuwkOBjI/AAAAAAAACsw/ilj2iAQiqqs/w400-h300-no/sampler2.png)
 
 <a name="Anti-Aliasing"/>
-### Anti-Aliasing
+## Anti-Aliasing
 * `jr.setAA(int minAA, int maxAA);`  
 * `jr.setAA(int minAA, int maxAA, int AASamples);`
 
@@ -58,7 +58,7 @@ _From left to right, **minAA = 0, maxAA = 2, AASamples = 1, 2, 4, 8.**_
 ![](https://lh3.googleusercontent.com/-PRyX46Fs-Ms/Uccg-LWduJI/AAAAAAAACrY/zaqCZL2IelQ/w400-h300-no/AA5.png)
 
 <a name="Depth of Field"/>
-###Depth of Field
+## Depth of Field
 * `jr.setDOF(float focusDepth);`
 * `jr.setDOF(float focusDepth, float lensRadius);`
 * `jr.setDOF(float focusDepth, float lensRadius, int lensSides, int lensRotation);`
