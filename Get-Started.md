@@ -1,9 +1,7 @@
-### Installation
-
-_Processing IDE_  
+### Installation - Processing IDE
 Coming soon.  
 
-_Manual_  
+### Installation - Manual
 [Download][1] the library, unzip it, take the "joons" folder inside it, and copy it to your Processing's 'libraries' folder (located at Documents/Processing/).
 
 ### Run
