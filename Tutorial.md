@@ -29,9 +29,10 @@ Sets output image size as a multiple of the sketch size. This determines the siz
 Sets the sampler for rendering. **"ipr"** or **"bucket"** can be used. Default sampler is **"bucket"**.  
 With **"ipr"**, you get crisp & pixelated image, which can be desirable sometimes. You need **"bucket"** for anti-aliasing and depth of field.
 
-_Left: **"bucket"**, Right: **"ipr"**._
-![]:(https://lh3.googleusercontent.com/-Wr-uV7VBQUc/UccxuwkOBjI/AAAAAAAACsw/ilj2iAQiqqs/w400-h300-no/sampler2.png)
-![]:(https://lh5.googleusercontent.com/-DXhVsd1qi1w/Uccxuvq9TcI/AAAAAAAACss/7j92w13IWmk/w400-h300-no/Sampler1.png)
+_Left: **"bucket"**, Right: **"ipr"**._  
+![](https://lh3.googleusercontent.com/-Wr-uV7VBQUc/UccxuwkOBjI/AAAAAAAACsw/ilj2iAQiqqs/w400-h300-no/sampler2.png)
+![](https://lh5.googleusercontent.com/-DXhVsd1qi1w/Uccxuvq9TcI/AAAAAAAACss/7j92w13IWmk/w400-h300-no/Sampler1.png)
+
 <a name="Anti-Aliasing"/>
 ### Anti-Aliasing
 * `jr.setAA(int minAA, int maxAA);`  
