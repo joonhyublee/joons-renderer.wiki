@@ -59,7 +59,7 @@ void draw() {
   box(20);
 
   jr.endRecord(); //Make sure to end record.
-  jr.displayRendered(true); //Display rendered image if rendering completed, and the argument is true.
+  jr.displayRendered(true); //Display rendered image if rendering is completed, and the argument is true.
 }
 
 void keyPressed() {
