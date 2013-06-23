@@ -112,7 +112,7 @@ Your contribution for implementing the below functions will be appreciated.
 * Custom defined shaders
 
 ''Light''
-* Point light (substitute for small box & sphere lights?)
+* Point light ''(substitute for small box & sphere lights?)''
 * Image-based light
 * Sunsky
 
@@ -120,7 +120,7 @@ Your contribution for implementing the below functions will be appreciated.
 * Fake ambient occlusion GI
 
 ''Primitive''
-* Particles (substitute for small & numerous spheres?)
+* Particles ''(substitute for small & numerous spheres?)''
 
 ''Modifier''
 * Bump map
