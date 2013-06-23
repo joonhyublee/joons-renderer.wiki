@@ -10,5 +10,5 @@ void setup() {
 }
 ```
 ### Image Size
-`jr.setSizeMultiplier(int n);`
+`jr.setSizeMultiplier(int n);`  
 Set output image size as a multiple of sketch size. The multiplier can be 0.1, 0.5, 1, 2 and so on.
