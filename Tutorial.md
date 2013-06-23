@@ -22,12 +22,20 @@ void setup() {
 Sets output image size as a multiple of the sketch size. This determines the size of the rendered PNG file in your sketch folder.  
 **multiplier** can be **.. 0.1, 0.5, 1, 2 ..** and so on.
 
+<a nmae="Sampler"/>
+### Sampler
+* `jr.setSampler(String sampler);`
+
+Sets the sampler for rendering. **"ipr"** or **"bucket"** can be used. Default sampler is **"bucket"**.  
+With **"ipr"**, you get crisp & pixelated image. You have to use **"bucket"** for anti-aliasing and depth of field.
+
+_Left: **"bucket"**, Right: **"ipr"**._
 <a name="Anti-Aliasing"/>
 ### Anti-Aliasing
 * `jr.setAA(int minAA, int maxAA);`  
 * `jr.setAA(int minAA, int maxAA, int AASamples);`
 
-Sets the extent of anti-aliasing.  
+Sets the extent of anti-aliasing(AA).  AA is effective only with **"bucket"** sampler.
 **minAA** and **maxAA** can be **.. -2, -1, 0, 1, 2 ..** and so on, and **maxAA** must be greater than **minAA**.  
 **minAA** level applies to featureless parts of image, e.g. an area, and **maxAA** level applies to feature parts of image, e.g. an edge.  
 I recommend **(-2, 0)** for rough and **(0, 2)** for high-quality renderings. Needless to say, higher quality will take more time.
@@ -36,7 +44,7 @@ _Left: **(-2, 0)**, Right: **(0, 2)**._
 ![](https://lh6.googleusercontent.com/-jzkzU4Rwb30/Uccab08HcEI/AAAAAAAACqk/dkSHBqyPoBA/w400-h300-no/AA1.png)
 ![](https://lh5.googleusercontent.com/-vNdDg4dDMH8/Uccab444JGI/AAAAAAAACqo/6wZWZrgp0GQ/w400-h300-no/AA2.png)
 
-**AASamples** determines the quality of the out-focusing blur, when depth-of-field (DOF) is enabled. It can be **1, 2, 3, 4 ..** and so on.  
+**AASamples** determines the quality of the out-focusing blur, when depth-of-field(DOF) is enabled. It can be **1, 2, 3, 4 ..** and so on.  
 DOF is disabled by default, so use **1** or don't bother setting it, if you're not using DOF.
 
 _From left to right, **minAA = 0, maxAA = 2, AASamples = 1, 2, 4, 8.**_  
