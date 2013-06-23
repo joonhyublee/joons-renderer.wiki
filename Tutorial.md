@@ -29,7 +29,7 @@ _Left: **(-2, 0)**, Right: **(0, 2)**._
 ![](https://lh5.googleusercontent.com/-vNdDg4dDMH8/Uccab444JGI/AAAAAAAACqo/6wZWZrgp0GQ/w400-h300-no/AA2.png)
 
 **AASamples** determines the quality of the out-focusing blur, when depth-of-field (DOF) is enabled. It can be **1, 2, 3, 4 ..** and so on.  
-DOF is disabled by default, so use **1** or don't bother setting it if you're not using DOF.
+DOF is disabled by default, so use **1** or don't bother setting it, if you're not using DOF.
 
 _From left to right, **minAA = 0, maxAA = 2, AASamples = 1, 2, 4, 8.**_  
 ![](https://lh5.googleusercontent.com/-PKmFXfVZivY/Uccg9ppVsyI/AAAAAAAACrU/DM2z5n4Y6mA/w400-h300-no/AA3.png)
@@ -41,3 +41,13 @@ _From left to right, **minAA = 0, maxAA = 2, AASamples = 1, 2, 4, 8.**_
 * `jr.setDOF(float focusDepth);`
 * `jr.setDOF(float focusDepth, float lensRadius);`
 * `jr.setDOF(float focusDepth, float lensRadius, int lensSides, int lensRotation);`
+
+If you don't call this method, a pinhole camera will be used as default, for which everything is focused.  
+**focusDepth** is the distance from the camera at which the image will be focused.  
+**lensRadius** determines the blurriness, and can be **..0.1, 0.5, 1, 2, 5, 10..** and so on. Bigger the **lensRadius**, blurrier the image.
+
+_Left: **lensRadius** of **5**, Right: **10**._
+![](https://lh6.googleusercontent.com/-2JL_fHU-B_o/UccnZWY7lAI/AAAAAAAACsM/CU8w66HlyjU/w400-h300-no/DOF1.png)
+![](https://lh5.googleusercontent.com/-qMO5VOTtKLU/UccnZnxdlVI/AAAAAAAACsQ/BoroRlbiRU8/w400-h300-no/DOF2.png)
+
+**lensSides** determines the shape of the bokeh, and **lensRotation** rotates the bokeh, in **degrees**.
