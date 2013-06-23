@@ -5,10 +5,14 @@
 !Method
 !Detail
 |-
-|rowspan="4" align="center"|'''''Image Setting'''''
+|rowspan="5" align="center"|'''''Image Setting'''''
 |''Resolution''
 |align="center"|<code>setSizeMultiplier()</code>
 |Set output image size as a multiple of sketch size.
+|-
+|''Sampler''
+|align="center"|<code>setSampler()</code>
+|Choose between "ipr" and "bucket" rendering samplers.
 |-
 |''Adaptive AA''
 |align="center"|<code>setAA()</code>
