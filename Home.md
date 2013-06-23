@@ -38,3 +38,5 @@ Your contribution is highly appreciated!
 * [Sunflow](http://sunflow.sourceforge.net/index.php?pg=gall)
 * [Sunflow Wiki](http://sfwiki.geneome.net/index.php5?title=Main_Page)
 * [Monkstone's version of Sunflow 0.07.3](https://github.com/monkstone/sunflow)
+
+[![Bitdeli Badge](https://d2weczhvl823v0.cloudfront.net/joonhyublee/joons-renderer/trend.png)](https://bitdeli.com/free "Bitdeli Badge")
