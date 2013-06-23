@@ -56,7 +56,7 @@
 |align="center"|<code>fill()</code>
 |Phong shading.
 |-
-|''Ambient Occlusion (Shader)''
+|''Ambient Occl. (Shader)''
 |align="center"|<code>fill()</code>
 |Affected geometry is shaded with ambient occlusion.
 |-
@@ -78,7 +78,7 @@
 |align="center"|<code>background()</code>
 |Quick & trouble-free setting for GI.
 |-
-|''Ambient Occlusion (GI)''
+|''Ambient Occl. (GI)''
 |align="center"|<code>background()</code>
 |Renders ambient-occlusion GI on top of shaded rendering.
 |-
