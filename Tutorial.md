@@ -1,5 +1,6 @@
 ## Image Setting
 * [Image Size](#Image Size)
+* [Sampler](#Sampler)
 * [Anti-Aliasing](#Anti-Aliasing)
 * [Depth of Field](#Depth of Field)
 
@@ -27,11 +28,11 @@ Sets output image size as a multiple of the sketch size. This determines the siz
 * `jr.setSampler(String sampler);`
 
 Sets the sampler for rendering. **"ipr"** or **"bucket"** can be used. Default sampler is **"bucket"**.  
-With **"ipr"**, you get crisp & pixelated image, which can be desirable sometimes. You need **"bucket"** for anti-aliasing and depth of field.
+With **"ipr"**, you get crisp & pixelated image, which can be desirable. You need **"bucket"** for anti-aliasing and depth of field.
 
-_Left: **"bucket"**, Right: **"ipr"**._  
-![](https://lh3.googleusercontent.com/-Wr-uV7VBQUc/UccxuwkOBjI/AAAAAAAACsw/ilj2iAQiqqs/w400-h300-no/sampler2.png)
+_Left: **"ipr"**, Right: **"bucket"**._  
 ![](https://lh5.googleusercontent.com/-DXhVsd1qi1w/Uccxuvq9TcI/AAAAAAAACss/7j92w13IWmk/w400-h300-no/Sampler1.png)
+![](https://lh3.googleusercontent.com/-Wr-uV7VBQUc/UccxuwkOBjI/AAAAAAAACsw/ilj2iAQiqqs/w400-h300-no/sampler2.png)
 
 <a name="Anti-Aliasing"/>
 ### Anti-Aliasing
