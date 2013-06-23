@@ -1,3 +1,9 @@
+* [Image Setting](#Image Setting)
+  * [Image Size](#Image Size)
+  * [Sampler](#Sampler)
+  * [Anti-Aliasing](#Anti-Aliasing)
+  * [Depth of Field](#Depth of Field)
+
 <a name="Image Setting"/>
 ## Image Setting
 * [Image Size](#Image Size)
