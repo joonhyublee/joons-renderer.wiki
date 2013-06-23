@@ -17,7 +17,7 @@ Before render
 After render  
 ![After](https://lh3.googleusercontent.com/-HYIzTDxz2Rs/Uca_sGrX7OI/AAAAAAAACnM/wXTVoFpZZtU/w800-h600-no/rendered.png)
 
-Code  
+Code
 ```java
 import joons.JoonsRenderer;
 
