@@ -60,7 +60,7 @@
 |align="center"|<code>fill()</code>
 |Affected geometry is shaded with ambient occlusion.
 |-
-|rowspan="3" align="center" style="background-color:#ffffcc;" | '''''Light'''''
+|rowspan="3" align="center"| '''''Light'''''
 |''Area Light''
 |align="center"|<code>fill()</code>
 |Fills positive normal side with light.
