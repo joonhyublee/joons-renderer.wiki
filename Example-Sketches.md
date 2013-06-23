@@ -1,5 +1,12 @@
+* [Basic Example](#Basic Example)
+* [Fill Example](#Fill Example)
+
 ## Basic Example
-![Basic Exmaple](https://lh3.googleusercontent.com/-HYIzTDxz2Rs/Uca_sGrX7OI/AAAAAAAACnM/wXTVoFpZZtU/w800-h600-no/rendered.png)
+_Before_  
+![Basic example before](https://lh3.googleusercontent.com/-9dIoLmyoXaA/Uca_rJxfWGI/AAAAAAAACnE/ACVNU_heHUg/w800-h600-no/captured.png)
+
+_After_  
+![Basic exmaple after](https://lh3.googleusercontent.com/-HYIzTDxz2Rs/Uca_sGrX7OI/AAAAAAAACnM/wXTVoFpZZtU/w800-h600-no/rendered.png)
 ```java
 import joons.JoonsRenderer;
 
@@ -49,7 +56,11 @@ void keyPressed() {
 }
 ```
 ##Fill Example
-![Fill Example](https://lh3.googleusercontent.com/--0HchVqN3Bs/UcbNYVERC1I/AAAAAAAACnk/JucBd7sQFBU/w1167-h875-no/rendered.png)
+_Before_  
+![Fill example before](https://lh5.googleusercontent.com/-TZOqvnUHeRA/UcbN8uE7QsI/AAAAAAAACn0/5IN-9FjxD2Q/w712-h534-no/captured.png)
+
+_After_  
+![Fill example after](https://lh3.googleusercontent.com/--0HchVqN3Bs/UcbNYVERC1I/AAAAAAAACnk/JucBd7sQFBU/w1167-h875-no/rendered.png)
 ```java
 import joons.JoonsRenderer;
 
