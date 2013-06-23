@@ -73,7 +73,7 @@
 |align="center"|<code>cornellBox()</code>
 |Loads a cornell box, a quick & useful lighting condition.
 |-
-|rowspan="3" align="center"| '''''Global Illumination'''''
+|rowspan="2" align="center"| '''''Global Illumination'''''
 |''GI Instant''
 |align="center"|<code>background()</code>
 |Quick & trouble-free setting for GI.
@@ -82,5 +82,21 @@
 |align="center"|<code>background()</code>
 |Renders ambient-occlusion GI on top of shaded rendering.
 |-
+|rowspan="4" align="center"| '''''Primitives'''''
+|''Background''
+|align="center"|<code>background()</code>
+|Colors the scene's background with constant color. Does not emit light & does not get reflected.
+|-
+|''Box''
+|align="center"|<code>box()</code>
+|Simple Processing 3D box, with positive normals facing outward.
+|-
+|''Sphere''
+|align="center"|<code>sphere()</code>
+|Simple Processing 3D sphere, with positive normals facing outward.
+|-
+|''Vertex''
+|align="center"|<code>beginShape()</code>, <code>vertex()</code>, <code>endShape()</code>
+|Simple Processing vertices. Only TRIANGLES and QUADS are supported.
 |}
 ===Unsupported===
