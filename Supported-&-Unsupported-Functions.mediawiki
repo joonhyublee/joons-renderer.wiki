@@ -89,11 +89,11 @@
 |-
 |''Box''
 |align="center"|<code>box()</code>
-|Simple Processing 3D box, with positive normals facing outward.
+|Simple Processing 3D box, with outward positive normals.
 |-
 |''Sphere''
 |align="center"|<code>sphere()</code>
-|Simple Processing 3D sphere, with positive normals facing outward.
+|Simple Processing 3D sphere, with outward positive normals.
 |-
 |''Vertex''
 |align="center"|<code>vertex()</code>
