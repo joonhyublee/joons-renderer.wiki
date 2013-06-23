@@ -1,6 +1,6 @@
 |Date|Version|Link|
 |:-:|:-:|:-:|
-|Jun 23, 2013|v0.99|[Download][99]|
+|Jun 23, 2013|v0.99|_[Download][99]_|
 |Jun 20, 2013|v0.98|
 
 [99]: https://googledrive.com/host/0B0PZaIELbMjpOUY4S1lCSDJzd3c/joons099.zip
