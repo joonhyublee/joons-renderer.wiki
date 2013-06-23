@@ -11,6 +11,7 @@ Coming soon.
 1. Run and press _'R'_ to start rendering.
 1. See the console for render progress.
 1. Check out your sketch folder, as it now contains the original and rendered image files.
+
 * Before render  
 ![Before](https://lh3.googleusercontent.com/-9dIoLmyoXaA/Uca_rJxfWGI/AAAAAAAACnE/ACVNU_heHUg/w800-h600-no/captured.png)
 * After render  
