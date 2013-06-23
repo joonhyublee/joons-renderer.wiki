@@ -2,15 +2,14 @@
 Coming soon.  
 
 ### Installation - Manual
-1. [Download][1] the library.
-1. Unzip it.
-1. Copy & paste _'joonsrenderer'_ folder to your Processing's _'libraries'_ folder (located at Documents/Processing/).
+1. [Download][1] the library & unzip it.
+1. Copy & paste **'joonsrenderer'** folder to your Processing's **'libraries'** folder, located at Documents/Processing/.
 
 [1]: https://github.com/joonhyublee/joons-renderer/wiki/Download
 
 ### Basic Example
 1. Copy and paste the code below to a new Processing sketch.  
-1. Run and press _'R'_ to start rendering. The console displays render progress.
+1. Run and press **'R'** to start rendering. The console displays render progress.
 1. Check out your sketch folder, as it now contains the original and rendered image files.
 
 _Before render_  
