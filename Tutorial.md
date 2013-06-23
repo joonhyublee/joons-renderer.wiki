@@ -8,13 +8,21 @@ void setup() {
   jr = new JoonsRenderer(this);
   jr.setSizeMultiplier(1);
   jr.setAA(-2, 0);
+  jr.setDOF(120, 3);
 }
 ```
+* [Image Size](#Image Size)
+* [Anti-Aliasing](#Anti-Aliasing)
+* [Depth of Field](#Depth of Field)
+
+<a name="Image Size"/>
 ### Image Size
 * `jr.setSizeMultiplier(int multiplier);`
 
 Sets output image size as a multiple of the sketch size. This determines the size of the rendered PNG file in your sketch folder.  
 **multiplier** can be **.. 0.1, 0.5, 1, 2 ..** and so on.
+
+<a name="Anti-Aliasing"/>
 ### Anti-Aliasing
 * `jr.setAA(int minAA, int maxAA);`  
 * `jr.setAA(int minAA, int maxAA, int AASamples);`
@@ -37,6 +45,7 @@ _From left to right, **minAA = 0, maxAA = 2, AASamples = 1, 2, 4, 8.**_
 ![](https://lh6.googleusercontent.com/-PPwS8zi_bZE/Uccg9nG0xAI/AAAAAAAACrE/Gsr7VjFrLtE/w400-h300-no/AA4.png)
 ![](https://lh3.googleusercontent.com/-PRyX46Fs-Ms/Uccg-LWduJI/AAAAAAAACrY/zaqCZL2IelQ/w400-h300-no/AA5.png)
 
+<a name="Depth of Field"/>
 ###Depth of Field
 * `jr.setDOF(float focusDepth);`
 * `jr.setDOF(float focusDepth, float lensRadius);`
