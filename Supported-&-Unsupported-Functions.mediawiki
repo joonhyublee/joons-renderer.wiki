@@ -100,9 +100,10 @@
 |Simple Processing 3D vertices. Use with beginShape() & endShape(). Only TRIANGLES and QUADS are supported.
 |}
 ===Unsupported===
+==== Shaders
 *  Diffuse - Textured
 *  Shiny - Textured
 *  Phong - Textured
 *  Ambient Occlusion - Textured
 *  Ward, Ward - Textured
-*  
+*  Uber
