@@ -8,7 +8,7 @@
 * Animated examples, [depth-of-field enabled](http://www.youtube.com/watch?v=g9GZM1pmrl4) and [disabled](http://www.youtube.com/watch?v=06qPq-v1zZI)
 
 ### Features
-_Left: Original [Processing](http://processing.org) sketch, Right: Rendered using **joons-renderer**_.
+_Left: Original [Processing](http://processing.org) sketch, Right: Rendered using **joons-renderer**._  
 ![Example](https://lh4.googleusercontent.com/-2woCXjooM04/UccR69anPII/AAAAAAAACqE/BoXGT_jI-OY/w1600-h600-no/frontpage.png)
 
 Code as usual in [Processing](http://processing.org), and make small additions to render it realistically.  
