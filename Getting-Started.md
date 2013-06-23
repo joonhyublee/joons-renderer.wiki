@@ -7,8 +7,9 @@ Coming soon.
 [1]: https://github.com/joonhyublee/joons-renderer/wiki/Download
 
 ### Basic Example
-Copy and paste the code below to a new Processing sketch.  
-Run and press _'R'_ to start rendering.
+* Copy and paste the code below to a new Processing sketch.  
+* Run and press _'R'_ to start rendering.
+* See the console for render progress.
 ```java
 import joons.JoonsRenderer;
 
