@@ -67,7 +67,7 @@
 |-
 |''Spherical Light''
 |align="center"|<code>fill()</code>
-|Fills a sphere with light.
+|Fills affected spheres with light.
 |-
 |''Cornell Box''
 |align="center"|<code>cornellBox()</code>
