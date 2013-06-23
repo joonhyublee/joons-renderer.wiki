@@ -96,7 +96,7 @@
 |Simple Processing 3D sphere, with positive normals facing outward.
 |-
 |''Vertex''
-|align="center"|<code>beginShape()</code>, <code>vertex()</code>, <code>endShape()</code>
+|align="center"|<code>beginShape()</code><code>vertex()</code><code>endShape()</code>
 |Simple Processing vertices. Only TRIANGLES and QUADS are supported.
 |}
 ===Unsupported===
