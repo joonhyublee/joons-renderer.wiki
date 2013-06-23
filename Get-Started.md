@@ -35,7 +35,7 @@ void setup() {
 }
 
 void draw() {
-  jr.beginRecord(); //Make sure to include methods you want rendered.
+  jr.beginRecord(); //Make sure to include geometries you want rendered.
 
   camera(eyeX, eyeY, eyeZ, centerX, centerY, centerZ, upX, upY, upZ);
   perspective(fov, aspect, zNear, zFar);
