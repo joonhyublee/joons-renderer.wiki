@@ -10,7 +10,7 @@ Coming soon.
 ### Basic Example
 * Copy and paste the code below to a new Processing sketch.  
 * Run and press **'R'** to start rendering. The console displays render progress.
-* Check out your sketch folder. It should contain the original and rendered image files.
+* Check your sketch folder. It should contain the original and rendered image files.
 
 _Before render_  
 ![Before](https://lh3.googleusercontent.com/-9dIoLmyoXaA/Uca_rJxfWGI/AAAAAAAACnE/ACVNU_heHUg/w800-h600-no/captured.png)
