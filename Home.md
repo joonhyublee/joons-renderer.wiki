@@ -1,6 +1,6 @@
 ### joons-renderer brings Sunflow's ray-tracing to Processing.
 * **[Download](https://github.com/joonhyublee/joons-renderer/wiki/Download)**
-* **[Get Started](https://github.com/joonhyublee/joons-renderer/wiki/Get-Started)**
+* **[Getting Started](https://github.com/joonhyublee/joons-renderer/wiki/Getting-Started)**
 * **[Tutorial] (https://github.com/joonhyublee/joons-renderer/wiki/Tutorial)**
 * **[Supported & Unsupported Functions](https://github.com/joonhyublee/joons-renderer/wiki/Supported%20&%20Unsupported%20Functions)**
 * **[Example Sketches](https://github.com/joonhyublee/joons-renderer/wiki/Example-Sketches)**
