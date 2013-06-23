@@ -97,6 +97,12 @@
 |-
 |''Vertex''
 |align="center"|<code>vertex()</code>
-|Simple Processing vertices. Use with beginShape() & endShape(). Only TRIANGLES and QUADS are supported.
+|Simple Processing 3D vertices. Use with beginShape() & endShape(). Only TRIANGLES and QUADS are supported.
 |}
 ===Unsupported===
+*  Diffuse - Textured
+*  Shiny - Textured
+*  Phong - Textured
+*  Ambient Occlusion - Textured
+*  Ward, Ward - Textured
+*  
