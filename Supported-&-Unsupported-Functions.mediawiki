@@ -85,7 +85,7 @@
 |rowspan="4" align="center"| '''''Primitives'''''
 |''Background''
 |align="center"|<code>background()</code>
-|Colors the scene's background with constant color. Does not emit light & does not get reflected.
+|Renders a constant color as background. Does not emit light & get reflected.
 |-
 |''Box''
 |align="center"|<code>box()</code>
