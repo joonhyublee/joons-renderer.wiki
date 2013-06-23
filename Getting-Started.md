@@ -6,7 +6,7 @@ Coming soon.
 
 [1]: https://github.com/joonhyublee/joons-renderer/wiki/Download
 
-### Run
+### Basic Example
 Copy and paste the code below to a new Processing sketch.  
 Run and press _'R'_ to start rendering.
 ```java
@@ -32,10 +32,11 @@ float zFar = 10000;
 void setup() {
   size(800, 600, P3D);
   jr = new JoonsRenderer(this);
+  jr.setTraceDepth(2,4,4);
 }
 
 void draw() {
-  jr.beginRecord(); //Make sure to include geometries you want rendered.
+  jr.beginRecord(); //Make sure to include methods you want rendered.
 
   camera(eyeX, eyeY, eyeZ, centerX, centerY, centerZ, upX, upY, upZ);
   perspective(fov, aspect, zNear, zFar);
@@ -43,11 +44,11 @@ void draw() {
   jr.cornellBox(100, 100, 100); //cornellBox(width, height, depth);
   jr.background("gi_instant"); //Global illumination.
 
-  translate(0, 20, 0);
-  rotateX(-PI/8);
+  translate(0,10,-10);
   rotateY(-PI/8);
-  jr.fill("diffuse", 255, 255, 255); //fill("diffuse", R, G, B);
-  box(15);
+  rotateX(-PI/8);
+  jr.fill("diffuse", 255, 255, 255);
+  box(20);
 
   jr.endRecord(); //Make sure to end record.
   jr.displayRendered(true); //Display rendered image if rendering completed, and the argument is true.
