@@ -1,3 +1,4 @@
+<a name="Image Setting"/>
 ## Image Setting
 * [Image Size](#Image Size)
 * [Sampler](#Sampler)
@@ -23,7 +24,7 @@ void setup() {
 Sets output image size as a multiple of the sketch size. This determines the size of the rendered PNG file in your sketch folder.  
 **multiplier** can be **.. 0.1, 0.5, 1, 2 ..** and so on.
 
-<a nmae="Sampler"/>
+<a name="Sampler"/>
 ### Sampler
 * `jr.setSampler(String sampler);`
 
