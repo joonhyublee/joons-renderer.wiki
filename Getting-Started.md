@@ -8,8 +8,7 @@ Coming soon.
 
 ### Basic Example
 1. Copy and paste the code below to a new Processing sketch.  
-1. Run and press _'R'_ to start rendering.
-1. See the console for render progress.
+1. Run and press _'R'_ to start rendering. The console displays render progress.
 1. Check out your sketch folder, as it now contains the original and rendered image files.
 
 Before render  
