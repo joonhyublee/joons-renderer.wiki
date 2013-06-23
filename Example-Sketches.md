@@ -266,3 +266,65 @@ void keyPressed() {
   if (key=='r' || key=='R') jr.render(); //Press 'r' key to start rendering.
 }
 ```
+## Animation Example
+```java
+import joons.JoonsRenderer;
+
+JoonsRenderer jr;
+
+//camera declarations
+float eyeX = 0;
+float eyeY = 0;
+float eyeZ = 120;
+float centerX = 0;
+float centerY = 0;
+float centerZ = -1;
+float upX = 0;
+float upY = 1;
+float upZ = 0;
+float fov = PI / 4; 
+float aspect = 4/3f;  
+float zNear = 5;
+float zFar = 10000;
+
+int i=0;
+float r = 35;
+String fileName;
+
+void setup() {
+  size(800, 600, P3D);
+  jr = new JoonsRenderer(this);
+}
+
+void draw() {
+  jr.render(); //The draw() loop right after this method is called is rendered.
+  jr.beginRecord(); //Make sure to include methods you want rendered.
+
+  camera(eyeX, eyeY, eyeZ, centerX, centerY, centerZ, upX, upY, upZ);
+  perspective(fov, aspect, zNear, zFar);
+
+  jr.cornellBox(100, 100, 100); //cornellBox(width, height, depth);
+  jr.background("gi_ambient_occlusion"); //Global illumination.
+  
+  //sun
+  translate(0, -15, 0);
+  jr.fill("light", 1, 60, 60);
+  sphere(5);
+  
+  //planet
+  translate(r*cos(i*3*2*PI/360f), 0, r*sin(i*3*2*PI/360f));
+  jr.fill("mirror");
+  sphere(5);
+
+  jr.endRecord(); //Make sure to end record.
+  jr.displayRendered(true); //Display rendered image if rendering completed, and the argument is true.
+  
+  if(i<10) fileName = "00"+i;
+  if(i>=10 && i<100) fileName = "0"+i;
+  if(i>=100 && i<1000) fileName = ""+i;
+  saveFrame(fileName+".PNG");
+  
+  i++;
+  if(i==121) exit();  
+}
+```
