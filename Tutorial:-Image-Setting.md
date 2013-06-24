@@ -39,7 +39,7 @@ _Left: **"ipr"**, Right: **"bucket"**._
 * `jr.setAA(int minAA, int maxAA);`  
 * `jr.setAA(int minAA, int maxAA, int AASamples);`
 
-Sets the extent of anti-aliasing(AA).  AA is effective only with **"bucket" sampler.**  
+Sets the extent of anti-aliasing (AA).  AA is effective only with **"bucket" sampler.**  
 **minAA** and **maxAA** can be **.. -2, -1, 0, 1, 2 ..** and so on, and **maxAA** must be equal to or greater than **minAA**.  
 **minAA** applies to featureless parts (e.g. area), and **maxAA** applies to feature parts of image (e.g. edge).  
 I recommend **(-2, 0)** for rough and **(0, 2)** for high-quality rendering. Higher quality will take more time.
@@ -48,7 +48,7 @@ _Left: **(-2, 0)**, Right: **(0, 2)**._
 ![](https://lh6.googleusercontent.com/-jzkzU4Rwb30/Uccab08HcEI/AAAAAAAACqk/dkSHBqyPoBA/w400-h300-no/AA1.png)
 ![](https://lh5.googleusercontent.com/-vNdDg4dDMH8/Uccab444JGI/AAAAAAAACqo/6wZWZrgp0GQ/w400-h300-no/AA2.png)
 
-**AASamples** determines quality of blur when depth of field(DOF) is enabled. It can be **1, 2, 3, 4 ..** and so on.  
+**AASamples** determines quality of blur when depth of field (DOF) is enabled. It can be **1, 2, 3, 4 ..** and so on.  
 If you're not using DOF, which is disabled by default, set it to **1** or just don't set it.
 
 _From left to right, **minAA = 0, maxAA = 2, AASamples = 1, 2, 4, 8.**_  
@@ -58,7 +58,7 @@ _From left to right, **minAA = 0, maxAA = 2, AASamples = 1, 2, 4, 8.**_
 ![](https://lh3.googleusercontent.com/-PRyX46Fs-Ms/Uccg-LWduJI/AAAAAAAACrY/zaqCZL2IelQ/w400-h300-no/AA5.png)
 
 <a name="Depth of Field"/>
-## Depth of Field(DOF)
+## Depth of Field (DOF)
 * `jr.setDOF(float focusDepth, float lensRadius);`
 
 Without this, everything is focused by default. Use `setSampler()` and **"bucket" sampler**, and `setAA()` to control render quality.  
