@@ -11,8 +11,7 @@
 _Left: Original [Processing](http://processing.org) sketch, Right: Rendered using **joons-renderer**._  
 ![Example](https://lh4.googleusercontent.com/-2woCXjooM04/UccR69anPII/AAAAAAAACqE/BoXGT_jI-OY/w1600-h600-no/frontpage.png)
 
-Code as usual in [Processing](http://processing.org), and make small additions to render it realistically.  
-The code can be as simple as:
+Code as usual in [Processing](http://processing.org), and make small & simple additions to render it realistically:
 ```java
 fill("glass");
 sphere(15);
