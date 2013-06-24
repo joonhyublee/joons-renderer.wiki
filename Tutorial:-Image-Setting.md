@@ -67,7 +67,7 @@ If you don't call this method, a pinhole camera will be used by default, with wh
 You can also call `setDOF()` inside `draw()` to dynamically change your depth of field.  
 **focusDepth** is the distance from the camera at which the image will be focused.  
 Bigger the **lensRadius**, blurrier the image. You can use **.. 0.1, 0.5, 1, 2, 5, 10 ..** and so on.  
-**lensSides** determines the shape of the bokeh, and **lensRotation** rotates the bokeh, in **degrees**. Default shape is circle.
+**lensSides** determines the shape of the bokeh, and **lensRotation** rotates it in **degrees**. Default shape is circle.
 
 _Left: **lensRadius** of **5**, Right: **10**._  
 ![](https://lh6.googleusercontent.com/-2JL_fHU-B_o/UccnZWY7lAI/AAAAAAAACsM/CU8w66HlyjU/w400-h300-no/DOF1.png)
