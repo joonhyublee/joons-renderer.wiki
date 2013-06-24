@@ -63,8 +63,8 @@ _From left to right, **minAA = 0, maxAA = 2, AASamples = 1, 2, 4, 8.**_
 * `jr.setDOF(float focusDepth, float lensRadius);`
 * `jr.setDOF(float focusDepth, float lensRadius, int lensSides, int lensRotation);`
 
-Without `setDOF()`, a pinhole camera is used by default and everything is focused.  
-Use **"bucket" sampler**, and to control quality of rendering, use `setAA()`.  
+Without `setDOF()`, pinhole camera is used by default and everything is focused.  
+Use `setSampler()` to set sampler as **"bucket", and use `setAA()` to control rendering quality.  
 You can also use `setDOF()` inside `draw()` to dynamically change DOF.
 
 **focusDepth** is the distance from the camera at which the image is focused.  
