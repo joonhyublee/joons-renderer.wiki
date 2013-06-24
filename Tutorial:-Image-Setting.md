@@ -39,9 +39,9 @@ _Left: **"ipr"**, Right: **"bucket"**._
 * `jr.setAA(int minAA, int maxAA);`  
 * `jr.setAA(int minAA, int maxAA, int AASamples);`
 
-Sets the extent of anti-aliasing(AA).  AA is effective only with **"bucket"** sampler.  
+Sets the extent of anti-aliasing(AA).  AA is effective only with **"bucket" sampler.**  
 **minAA** and **maxAA** can be **.. -2, -1, 0, 1, 2 ..** and so on, and **maxAA** must be equal to or greater than **minAA**.  
-**minAA** level applies to featureless parts of image (e.g. area), and **maxAA** level applies to feature parts of image (e.g. edge).  
+**minAA** applies to featureless parts (e.g. area), and **maxAA** applies to feature parts of image (e.g. edge).  
 I recommend **(-2, 0)** for rough and **(0, 2)** for high-quality rendering. Higher quality will take more time.
 
 _Left: **(-2, 0)**, Right: **(0, 2)**._  
@@ -61,8 +61,7 @@ _From left to right, **minAA = 0, maxAA = 2, AASamples = 1, 2, 4, 8.**_
 ## Depth of Field(DOF)
 * `jr.setDOF(float focusDepth, float lensRadius);`
 
-Without `setDOF()`, everything is focused by default.  
-Use `setSampler()` and **"bucket" sampler**, and `setAA()` to control render quality.  
+Without `setDOF()`, everything is focused by default. Use `setSampler()` and **"bucket" sampler**, and `setAA()` to control render quality.  
 You can also use `setDOF()` inside `draw()` to dynamically change DOF.
 
 **focusDepth** is the distance from the camera at which the image is focused.  
