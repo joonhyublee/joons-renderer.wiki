@@ -61,7 +61,7 @@ _From left to right, **minAA = 0, maxAA = 2, AASamples = 1, 2, 4, 8.**_
 ## Depth of Field(DOF)
 * `jr.setDOF(float focusDepth, float lensRadius);`
 
-Without `setDOF()`, everything is focused by default. Use `setSampler()` and **"bucket" sampler**, and `setAA()` to control render quality.  
+Without this, everything is focused by default. Use `setSampler()` and **"bucket" sampler**, and `setAA()` to control render quality.  
 You can also use `setDOF()` inside `draw()` to dynamically change DOF.
 
 **focusDepth** is the distance from the camera at which the image is focused.  
