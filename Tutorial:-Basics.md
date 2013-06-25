@@ -92,7 +92,26 @@ float zFar = 10000;
 ```
 These are a numbers needed for:
 ```java
-camera(eyeX, eyeY, eyeZ, centerX, centerY, centerZ, upX, upY, upZ);
-perspective(fov, aspect, zNear, zFar);
+  camera(eyeX, eyeY, eyeZ, centerX, centerY, centerZ, upX, upY, upZ);
+  perspective(fov, aspect, zNear, zFar);
 ```
 which are the stock Processing methods for [perspective](http://processing.org/reference/perspective_.html) and [camera](http://processing.org/reference/camera_.html). Use them anywhere, in any order. **joons-renderer** will duplicate the sketch as displayed by Processing.
+## Stuff to be Rendered
+**joons-renderer** will only render geometry written in between `jr.beginRecord()` and `jr.endRecord()`:
+```java
+  jr.beginRecord(); //Make sure to include methods you want rendered.
+
+  camera(eyeX, eyeY, eyeZ, centerX, centerY, centerZ, upX, upY, upZ);
+  perspective(fov, aspect, zNear, zFar);
+
+  jr.cornellBox(100, 100, 100); //cornellBox(width, height, depth);
+  jr.background("gi_instant"); //Global illumination.
+
+  translate(0,10,-10);
+  rotateY(-PI/8);
+  rotateX(-PI/8);
+  jr.fill("diffuse", 255, 255, 255);
+  box(20);
+
+  jr.endRecord(); //Make sure to end record.
+```
