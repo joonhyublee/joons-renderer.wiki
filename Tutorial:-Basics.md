@@ -1,1 +1,75 @@
-basics
+<a name="Basic Example"/>
+## Basic Example
+_Before_  
+![Basic example before](https://lh3.googleusercontent.com/-9dIoLmyoXaA/Uca_rJxfWGI/AAAAAAAACnE/ACVNU_heHUg/w800-h600-no/captured.png)
+
+_After_  
+![Basic exmaple after](https://lh3.googleusercontent.com/-HYIzTDxz2Rs/Uca_sGrX7OI/AAAAAAAACnM/wXTVoFpZZtU/w800-h600-no/rendered.png)
+```java
+import joons.JoonsRenderer;
+
+JoonsRenderer jr;
+
+//camera declarations
+float eyeX = 0;
+float eyeY = 0;
+float eyeZ = 120;
+float centerX = 0;
+float centerY = 0;
+float centerZ = -1;
+float upX = 0;
+float upY = 1;
+float upZ = 0;
+float fov = PI / 4; 
+float aspect = 4/3f;  
+float zNear = 5;
+float zFar = 10000;
+
+void setup() {
+  size(800, 600, P3D);
+  jr = new JoonsRenderer(this);
+}
+
+void draw() {
+  jr.beginRecord(); //Make sure to include methods you want rendered.
+
+  camera(eyeX, eyeY, eyeZ, centerX, centerY, centerZ, upX, upY, upZ);
+  perspective(fov, aspect, zNear, zFar);
+
+  jr.cornellBox(100, 100, 100); //cornellBox(width, height, depth);
+  jr.background("gi_instant"); //Global illumination.
+
+  translate(0,10,-10);
+  rotateY(-PI/8);
+  rotateX(-PI/8);
+  jr.fill("diffuse", 255, 255, 255);
+  box(20);
+
+  jr.endRecord(); //Make sure to end record.
+  jr.displayRendered(true); //Display rendered image if rendering is completed, and the argument is true.
+}
+
+void keyPressed() {
+  if (key=='r' || key=='R') jr.render(); //Press 'r' key to start rendering.
+}
+```
+### Create
+This declaration should be outside `setup()` and `draw()`, so that it can be called from anywhere.
+```java
+JoonsRenderer jr;
+```
+Make sure to use P3D mode.  
+To construct the renderer, simply use `jr = new JoonsRenderer(this);`.
+```java
+void setup() {
+  size(800, 600, P3D);
+  jr = new JoonsRenderer(this);
+}
+```
+```java
+  jr = new JoonsRenderer(this);
+  jr.setSizeMultiplier(1);
+  jr.setSampler("bucket");
+  jr.setAA(-2,0);
+  jr.setCaustics(1);
+```
