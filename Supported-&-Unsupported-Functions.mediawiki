@@ -91,11 +91,11 @@
 |-
 |''Triangles''
 |align="center"|<code>vertex()</code>
-|Identical to Processing's vertices. Use with beginShape(TRIANGLES) & endShape().
+|Identical to Processing's vertices.<br>Use with beginShape(TRIANGLES) & endShape().
 |-
 |''Quads''
 |align="center"|<code>vertex()</code>
-|Identical to Processing's vertices. Use with beginShape(QUADS) & endShape().
+|Identical to Processing's vertices.<br>Use with beginShape(QUADS) & endShape().
 |}
 ===Unsupported===
 My selection of unsupported functions that I plan to implement. Refer to [http://sfwiki.geneome.net/index.php5?title=Main_Page Sunflow Wiki] to see what they are.<br>
