@@ -30,7 +30,7 @@
 |align="center"|<code>setDOF()</code>
 |Focusing and out-focusing effect.
 |-
-|rowspan="8" align="center"|'''''Shader'''''
+|rowspan="8" align="center"|'''''Fill'''''
 |''Constant''
 |align="center"|<code>fill()</code>
 |Affected geometry is colored flat without shading.
@@ -63,7 +63,7 @@
 |align="center"|<code>fill()</code>
 |Fills positive normal side with light.
 |-
-|rowspan="4" align="center"| '''''Global Illumination'''''
+|rowspan="4" align="center"| '''''Background'''''
 |''Background Color''
 |align="center"|<code>background()</code>
 |Renders a constant color as background. Does not emit light & get reflected.
