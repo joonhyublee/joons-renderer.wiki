@@ -4,7 +4,6 @@
 * [Stuff to be Rendered](#Stuff to be Rendered)
 * [Rendered](#Rendered)
 * [Display Rendered Result](#Display Rendered Result)
-
 <a name="Basic Example"/>
 ## Basic Example
 _Before_  
