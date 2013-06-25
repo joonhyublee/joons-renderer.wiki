@@ -85,6 +85,7 @@
 |''Box''
 |align="center"|<code>box()</code>
 |Identical to Processing's 3D box, with outward positive normals.
+|-
 |''Sphere''
 |align="center"|<code>sphere()</code>
 |Identical to Processing's  sphere, with outward positive normals.
