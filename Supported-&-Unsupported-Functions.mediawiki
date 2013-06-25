@@ -81,7 +81,6 @@
 |Renders a constant color as background. Does not emit light & get reflected.
 |-
 |rowspan="4" align="center"| '''''Primitive'''''
-|-
 |''Box''
 |align="center"|<code>box()</code>
 |Identical to Processing's 3D box, with outward positive normals.
