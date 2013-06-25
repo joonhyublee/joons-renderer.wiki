@@ -65,7 +65,7 @@ void setup() {
   jr = new JoonsRenderer(this);
 }
 ```
-You may also use image setting methods in `setup()`. Actually you can use them anywhere e.g. inside `draw()`, as all the parameters are collected right before the actual render no matter where you declare them, but keeping them in `setup()` keep things organized.
+You may also use image setting methods in `setup()`. Actually you can use them anywhere, as all parameters are collected right before the actual render anyway, e.g. inside `draw()` to dynamically change parameters,  but keeping them in `setup()` keeps things organized.
 ```java
   jr = new JoonsRenderer(this);
   jr.setSizeMultiplier(1);
@@ -73,3 +73,5 @@ You may also use image setting methods in `setup()`. Actually you can use them a
   jr.setAA(-2,0);
   jr.setCaustics(1);
 ```
+For more about image setting.
+## Camera
