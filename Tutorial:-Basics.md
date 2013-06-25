@@ -115,4 +115,4 @@ which are the stock Processing methods for [perspective](http://processing.org/r
 
   jr.endRecord(); //Make sure to end record.
 ```
-Note that Processing's 3D methods like `box()`, `sphere()`, `beginShape()`, `vertex()` and `endShape()` are used without a prefix, whereas `jr.background()`, `jr.fill()` and `jr.cornellBox()` that sets rendering properties are used in reference to the renderer you created.
+Use Processing's 3D methods like `box()`, `sphere()`, `beginShape()`, `vertex()` and `endShape()` as usual, but use `jr.background()`, `jr.fill()` and `jr.cornellBox()` that set rendering properties in reference to the `jr` renderer you created.
