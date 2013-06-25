@@ -81,7 +81,7 @@ You may also use image setting methods here. Actually you can use them anywhere 
   jr.setAA(-2,0);
   jr.setCaustics(1);
 ```
-Find more about image setting.
+Find out more about **[Image Setting](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting)**.
 <a name="Camera Setting"/>
 ## Camera Setting
 ```java
