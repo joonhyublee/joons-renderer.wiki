@@ -65,7 +65,7 @@ void setup() {
   jr = new JoonsRenderer(this);
 }
 ```
-You may also use image setting methods here. Actually you can use them anywhere (perhaps inside `draw()` to dynamically change parameters). Parameters are collected just before the actual render anyway. But keeping them in `setup()` helps to organize things.
+You may also use image setting methods here. Actually you can use them anywhere (perhaps inside `draw()` to dynamically change parameters). Parameters are collected just before the actual render anyway. But keep them in `setup()` to organize things.
 ```java
   jr = new JoonsRenderer(this);
   jr.setSizeMultiplier(1);
