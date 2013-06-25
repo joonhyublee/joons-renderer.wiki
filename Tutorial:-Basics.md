@@ -123,8 +123,8 @@ jr.render();
 ```
 The `draw()` loop right after this method is called is rendered.
 ## Display the Result
-Use `jr.displayRendered(boolean displaySwitch)` at the end of your `draw()` loop:
+Use `jr.displayRendered(boolean displaySwitch)` at the end of `draw()`:
 ```java
 jr.displayRendered(true);
 ```
-This displays the rendered image if there is something to display, meaning that render was completed at least once, and if **displaySwitch** is set **true**.
+This displays the rendered result if render was completed at least once, and if **displaySwitch** is set **true**.
