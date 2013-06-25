@@ -49,7 +49,7 @@
 |-
 |''Glass''
 |align="center"|<code>fill()</code>
-|Transparent glass material on positive normal side,<br>reflective material on negative normal side.
+|Transparent on positive, reflective on negative normal sides.
 |-
 |''Phong''
 |align="center"|<code>fill()</code>
