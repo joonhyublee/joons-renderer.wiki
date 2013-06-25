@@ -97,7 +97,7 @@ These are a numbers needed for:
 ```
 which are the stock Processing methods for [perspective](http://processing.org/reference/perspective_.html) and [camera](http://processing.org/reference/camera_.html). Use them anywhere, in any order. **joons-renderer** will duplicate the sketch as displayed by Processing.
 ## Stuff to be Rendered
-**joons-renderer** will only render geometry written in between `jr.beginRecord()` and `jr.endRecord()`:
+**joons-renderer** will only render geometry written in between `jr.beginRecord()` and `jr.endRecord()` inside `draw()`.
 ```java
   jr.beginRecord(); //Make sure to include methods you want rendered.
 
@@ -115,3 +115,4 @@ which are the stock Processing methods for [perspective](http://processing.org/r
 
   jr.endRecord(); //Make sure to end record.
 ```
+Note that Processing's 3D methods like `box()`, `sphere()`, `beginShape()`, `vertex()` and `endShape()` are used without a prefix, whereas `jr.background()`, `jr.fill()` and `jr.cornellBox()` that sets rendering properties are used in reference to the renderer you created.
