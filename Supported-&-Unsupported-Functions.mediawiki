@@ -57,7 +57,7 @@
 |-
 |''Ambient Occl. (Shader)''
 |align="center"|<code>fill()</code>
-|Shade with ambient occlusion. Uuninfluenced by lightings.
+|Ambient occlusion shading. Uuninfluenced by lightings.
 |-
 |''Light''
 |align="center"|<code>fill()</code>
@@ -91,7 +91,7 @@
 |-
 |''Triangles''
 |align="center"|<code>vertex()</code>
-|Identical to Processing's vertices.<br>Use with beginShape(TRIANGLES) & endShape().
+|Identical to Processing's. <code>beginShape(TRIANGLES)</code> & <code>endShape()</code>.
 |-
 |''Quads''
 |align="center"|<code>vertex()</code>
