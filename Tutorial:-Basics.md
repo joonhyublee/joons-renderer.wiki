@@ -58,14 +58,14 @@ This declaration should be outside `setup()` and `draw()`, so that it can be cal
 ```java
 JoonsRenderer jr;
 ```
-Make sure to use P3D mode.  
-To construct the renderer, simply use `jr = new JoonsRenderer(this);`.
+Construct as below. Make sure to use **P3D** mode for Processing.
 ```java
 void setup() {
   size(800, 600, P3D);
   jr = new JoonsRenderer(this);
 }
 ```
+Additionally, you may use image setting methods in `setup()`. Actually you can use them anywhere e.g. inside `draw()`, as all the parameters are collected right before the actual render no matter where you declare them, but keeping them in `seup()` makes it easy to organize.
 ```java
   jr = new JoonsRenderer(this);
   jr.setSizeMultiplier(1);
