@@ -2,7 +2,7 @@
 * [Create Renderer](#Create Renderer)
 * [Camera Setting](#Camera Setting)
 * [Stuff to be Rendered](#Stuff to be Rendered)
-* [Rendered](#Rendered)
+* [Render](#Render)
 * [Display Rendered Result](#Display Rendered Result)
 
 <a name="Basic Example"/>
