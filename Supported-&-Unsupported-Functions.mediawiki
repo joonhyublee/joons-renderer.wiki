@@ -64,6 +64,10 @@
 |Fills positive normal side with light.
 |-
 |rowspan="4" align="center"| '''''Global Illumination'''''
+|''Background Color''
+|align="center"|<code>background()</code>
+|Renders a constant color as background. Does not emit light & get reflected.
+|-
 |''Instant GI''
 |align="center"|<code>background()</code>
 |Quick & trouble-free GI.
@@ -75,10 +79,6 @@
 |''Cornell Box''
 |align="center"|<code>cornellBox()</code>
 |Loads a cornell box, a quick & useful lighting condition.
-|-
-|''Background''
-|align="center"|<code>background()</code>
-|Renders a constant color as background. Does not emit light & get reflected.
 |-
 |rowspan="4" align="center"| '''''Primitive'''''
 |''Box''
