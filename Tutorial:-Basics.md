@@ -1,3 +1,10 @@
+* [Basic Example](#Basic Example)
+* [Create Renderer](#Create Renderer)
+* [Camera Setting](#Camera Setting)
+* [Stuff to be Rendered](#Stuff to be Rendered)
+* [Rendered](#Rendered)
+* [Display Rendered Result](#Display Rendered Result)
+
 <a name="Basic Example"/>
 ## Basic Example
 _Before_  
@@ -53,6 +60,7 @@ void keyPressed() {
   if (key=='r' || key=='R') jr.render(); //Press 'r' key to start rendering.
 }
 ```
+<a name="Create Renderer"/>
 ## Create Renderer
 This declaration should be outside `setup()` and `draw()`, so that it can be called from anywhere.
 ```java
@@ -74,6 +82,7 @@ You may also use image setting methods here. Actually you can use them anywhere 
   jr.setCaustics(1);
 ```
 Find more about image setting.
+<a name="Camera Setting"/>
 ## Camera Setting
 ```java
 float eyeX = 0;
@@ -96,6 +105,7 @@ These are a numbers needed for:
   perspective(fov, aspect, zNear, zFar);
 ```
 which are the stock Processing methods for [perspective](http://processing.org/reference/perspective_.html) and [camera](http://processing.org/reference/camera_.html). Use them anywhere, in any order. **joons-renderer** will duplicate the sketch as displayed by Processing.
+<a name="Stuff to be Rendered"/>
 ## Stuff to be Rendered
 **joons-renderer** will only render geometry in between `jr.beginRecord()` and `jr.endRecord()` inside `draw()`.
 ```java
@@ -116,13 +126,15 @@ which are the stock Processing methods for [perspective](http://processing.org/r
   jr.endRecord(); //Make sure to end record.
 ```
 Use Processing's 3D methods like `box()`, `sphere()`, and etc. as usual, but use `jr.background()`, `jr.fill()`, `jr.cornellBox()` and etc. that set rendering properties in reference to the `jr` renderer you created.
+<a name="Render"/>
 ## Render
 Simply use:
 ```java
 jr.render();
 ```
 The `draw()` loop that comes right after this method is called is rendered.
-## Display the Rendered Result
+<a name="Display the Rendered Result"/>
+## Display Rendered Result
 Use `jr.displayRendered(boolean displaySwitch)` at the end of `draw()`:
 ```java
 jr.displayRendered(true);
