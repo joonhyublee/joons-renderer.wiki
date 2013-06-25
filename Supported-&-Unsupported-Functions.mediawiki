@@ -5,6 +5,24 @@
 !Method
 !Detail
 |-
+|rowspan="4" align="center"|'''''<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial#wiki-Image%20Setting">Interface</a>'''''
+|''Begin Record''
+|align="center"|<code>setSizeMultiplier()</code>
+|Set output image size as a multiple of sketch size.
+|-
+|''End Record''
+|align="center"|<code>setSampler()</code>
+|Choose between "ipr" and "bucket" rendering samplers.
+|-
+|''Render''
+|align="center"|<code>setAA()</code>
+|Settings for adaptive anti-aliasing.
+|-
+|-
+|''Display''
+|align="center"|<code>setAA()</code>
+|Settings for adaptive anti-aliasing.
+|-
 |rowspan="6" align="center"|'''''<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial#wiki-Image%20Setting">Image Setting</a>'''''
 |''Resolution''
 |align="center"|<code>setSizeMultiplier()</code>
