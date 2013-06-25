@@ -53,7 +53,7 @@ void keyPressed() {
   if (key=='r' || key=='R') jr.render(); //Press 'r' key to start rendering.
 }
 ```
-### Create
+## Create Renderer
 This declaration should be outside `setup()` and `draw()`, so that it can be called from anywhere.
 ```java
 JoonsRenderer jr;
