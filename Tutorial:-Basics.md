@@ -95,3 +95,4 @@ These are a numbers needed for:
 camera(eyeX, eyeY, eyeZ, centerX, centerY, centerZ, upX, upY, upZ);
 perspective(fov, aspect, zNear, zFar);
 ```
+which are the stock Processing methods for [perspective](http://processing.org/reference/perspective_.html) and [camera](http://processing.org/reference/camera_.html). Use them anywhere in any order, **joons-renderer** will duplicate the sketch as displayed by Processing.
