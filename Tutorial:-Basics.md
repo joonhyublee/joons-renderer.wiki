@@ -121,4 +121,9 @@ Simply use:
 ```java
 jr.render();
 ```
-Note that the `draw()` loop right after this method is called is rendered.
+The `draw()` loop right after this method is called is rendered.
+## Display the Result
+Simply use `jr.displayRendered(boolean isDisplayed)`:
+```java
+jr.displayRendered(true);
+```
