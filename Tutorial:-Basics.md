@@ -117,7 +117,8 @@ which are the stock Processing methods for [perspective](http://processing.org/r
 ```
 Use Processing's 3D methods like `box()`, `sphere()`, and etc. as usual, but use `jr.background()`, `jr.fill()`, `jr.cornellBox()` and etc. that set rendering properties in reference to the `jr` renderer you created.
 ## Render
-Rendering is simple. Simply use:
+Simply use:
 ```java
 jr.render();
 ```
+Note that the `draw()` loop right after this method is called is rendered.
