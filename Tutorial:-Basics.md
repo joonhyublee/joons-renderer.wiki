@@ -121,7 +121,7 @@ Simply use:
 ```java
 jr.render();
 ```
-The `draw()` loop right after this method is called is rendered.
+The `draw()` loop that comes right after this method is called is rendered.
 ## Display the Rendered Result
 Use `jr.displayRendered(boolean displaySwitch)` at the end of `draw()`:
 ```java
