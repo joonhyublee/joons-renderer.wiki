@@ -133,7 +133,7 @@ Simply use:
 jr.render();
 ```
 The `draw()` loop that comes right after this method is called is rendered.
-<a name="Display the Rendered Result"/>
+<a name="Display Rendered Result"/>
 ## Display Rendered Result
 Use `jr.displayRendered(boolean displaySwitch)` at the end of `draw()`:
 ```java
