@@ -73,7 +73,7 @@ void setup() {
   jr = new JoonsRenderer(this);
 }
 ```
-You may also use image setting methods here. Actually you can use them anywhere (perhaps inside `draw()` to dynamically change parameters). Parameters are collected just before the actual render anyway. But keep them in `setup()` to organize things.
+You may also use image setting methods here. Actually you can use them anywhere (e.g. inside `draw()` to dynamically change parameters). Parameters are collected just before the actual render anyway. But keep them in `setup()` to organize things.
 ```java
   jr = new JoonsRenderer(this);
   jr.setSizeMultiplier(1);
@@ -104,7 +104,8 @@ These are a numbers needed for:
   camera(eyeX, eyeY, eyeZ, centerX, centerY, centerZ, upX, upY, upZ);
   perspective(fov, aspect, zNear, zFar);
 ```
-which are the stock Processing methods for [perspective](http://processing.org/reference/perspective_.html) and [camera](http://processing.org/reference/camera_.html). Use them anywhere, in any order. **joons-renderer** will duplicate the sketch as displayed by Processing.
+which are the stock Processing methods for [perspective](http://processing.org/reference/perspective_.html) and [camera](http://processing.org/reference/camera_.html). Use them anywhere, in any order.  
+**joons-renderer** will duplicate the sketch as displayed by Processing.
 <a name="Stuff to be Rendered"/>
 ## Stuff to be Rendered
 **joons-renderer** will only render geometry in between `jr.beginRecord()` and `jr.endRecord()` inside `draw()`.
