@@ -30,7 +30,7 @@
 |align="center"|<code>setDOF()</code>
 |Focusing and out-focusing effect.
 |-
-|rowspan="7" align="center"|'''''Shader'''''
+|rowspan="8" align="center"|'''''Shader'''''
 |''Constant''
 |align="center"|<code>fill()</code>
 |Affected geometry is colored flat without shading.
@@ -59,20 +59,11 @@
 |align="center"|<code>fill()</code>
 |Affected geometry is shaded with ambient occlusion & uninfluenced by other lighting conditions.
 |-
-|rowspan="3" align="center"| '''''Light'''''
-|''Area Light''
+|''Light''
 |align="center"|<code>fill()</code>
 |Fills positive normal side with light.
 |-
-|''Spherical Light''
-|align="center"|<code>fill()</code>
-|Fills affected spheres with light.
-|-
-|''Cornell Box''
-|align="center"|<code>cornellBox()</code>
-|Loads a cornell box, a quick & useful lighting condition.
-|-
-|rowspan="2" align="center"| '''''Global Illumination'''''
+|rowspan="4" align="center"| '''''Global Illumination'''''
 |''Instant GI''
 |align="center"|<code>background()</code>
 |Quick & trouble-free GI.
@@ -81,22 +72,30 @@
 |align="center"|<code>background()</code>
 |Renders ambient-occlusion GI on top of shaded rendering.
 |-
-|rowspan="4" align="center"| '''''Primitive'''''
+|''Cornell Box''
+|align="center"|<code>cornellBox()</code>
+|Loads a cornell box, a quick & useful lighting condition.
+|-
 |''Background''
 |align="center"|<code>background()</code>
 |Renders a constant color as background. Does not emit light & get reflected.
 |-
+|rowspan="4" align="center"| '''''Primitive'''''
+|-
 |''Box''
 |align="center"|<code>box()</code>
-|Simple Processing 3D box, with outward positive normals.
-|-
+|Identical to Processing's 3D box, with outward positive normals.
 |''Sphere''
 |align="center"|<code>sphere()</code>
-|Simple Processing 3D sphere, with outward positive normals.
+|Identical to Processing's  sphere, with outward positive normals.
 |-
-|''Vertex''
+|''Triangles''
 |align="center"|<code>vertex()</code>
-|Simple Processing 3D vertices. Use with beginShape() & endShape(). Only TRIANGLES and QUADS are supported.
+|Identical to Processing's 3D vertices. Use with beginShape(TRIANGLES) & endShape().
+|-
+|''Quads''
+|align="center"|<code>vertex()</code>
+|Identical to Processing's 3D vertices. Use with beginShape(QUADS) & endShape().
 |}
 ===Unsupported===
 My selection of unsupported functions that I plan to implement. Refer to [http://sfwiki.geneome.net/index.php5?title=Main_Page Sunflow Wiki] to see what they are.<br>
