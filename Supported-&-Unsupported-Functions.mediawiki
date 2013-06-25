@@ -57,7 +57,7 @@
 |-
 |''Ambient Occl. (Shader)''
 |align="center"|<code>fill()</code>
-|Affected geometry is shaded with ambient occlusion &<br>uninfluenced by other lighting conditions.
+|Shade with ambient occlusion. Uuninfluenced by lightings.
 |-
 |''Light''
 |align="center"|<code>fill()</code>
