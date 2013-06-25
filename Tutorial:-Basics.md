@@ -65,7 +65,7 @@ void setup() {
   jr = new JoonsRenderer(this);
 }
 ```
-You may also use image setting methods in `setup()`. Actually you can use them anywhere, as all parameters are collected right before the actual render anyway, e.g. inside `draw()` to dynamically change parameters,  but keeping them in `setup()` keeps things organized.
+You may also use image setting methods here. Actually you can use them anywhere, as all parameters are collected just before the actual render anyway, perhaps inside `draw()` to dynamically change parameters,  but keeping them in `setup()` keeps things organized.
 ```java
   jr = new JoonsRenderer(this);
   jr.setSizeMultiplier(1);
@@ -73,5 +73,25 @@ You may also use image setting methods in `setup()`. Actually you can use them a
   jr.setAA(-2,0);
   jr.setCaustics(1);
 ```
-For more about image setting.
-## Camera
+Find more about image setting.
+## Camera Setting
+```java
+float eyeX = 0;
+float eyeY = 0;
+float eyeZ = 120;
+float centerX = 0;
+float centerY = 0;
+float centerZ = -1;
+float upX = 0;
+float upY = 1;
+float upZ = 0;
+float fov = PI / 4; 
+float aspect = 4/3f;  
+float zNear = 5;
+float zFar = 10000;
+```
+These are a numbers needed for:
+```java
+camera(eyeX, eyeY, eyeZ, centerX, centerY, centerZ, upX, upY, upZ);
+perspective(fov, aspect, zNear, zFar);
+```
