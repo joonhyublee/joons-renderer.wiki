@@ -49,7 +49,7 @@
 |-
 |''Glass''
 |align="center"|<code>fill()</code>
-|Transparent glass material on positive normal side, reflective material on negative normal side.
+|Transparent glass material on positive normal side,<br>reflective material on negative normal side.
 |-
 |''Phong''
 |align="center"|<code>fill()</code>
@@ -57,7 +57,7 @@
 |-
 |''Ambient Occl. (Shader)''
 |align="center"|<code>fill()</code>
-|Affected geometry is shaded with ambient occlusion & uninfluenced by other lighting conditions.
+|Affected geometry is shaded with ambient occlusion &<br>uninfluenced by other lighting conditions.
 |-
 |''Light''
 |align="center"|<code>fill()</code>
@@ -66,7 +66,7 @@
 |rowspan="4" align="center"| '''''Background'''''
 |''Background Color''
 |align="center"|<code>background()</code>
-|Renders a constant color as background. Does not emit light & get reflected.
+|Renders a constant color as background.<br>Does not emit light & get reflected.
 |-
 |''Instant GI''
 |align="center"|<code>background()</code>
@@ -91,11 +91,11 @@
 |-
 |''Triangles''
 |align="center"|<code>vertex()</code>
-|Identical to Processing's 3D vertices. Use with beginShape(TRIANGLES) & endShape().
+|Identical to Processing's 3D vertices.<br>Use with beginShape(TRIANGLES) & endShape().
 |-
 |''Quads''
 |align="center"|<code>vertex()</code>
-|Identical to Processing's 3D vertices. Use with beginShape(QUADS) & endShape().
+|Identical to Processing's 3D vertices.<br>Use with beginShape(QUADS) & endShape().
 |}
 ===Unsupported===
 My selection of unsupported functions that I plan to implement. Refer to [http://sfwiki.geneome.net/index.php5?title=Main_Page Sunflow Wiki] to see what they are.<br>
