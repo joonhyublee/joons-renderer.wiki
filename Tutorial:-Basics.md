@@ -99,12 +99,12 @@ float aspect = 4/3f;
 float zNear = 5;
 float zFar = 10000;
 ```
-These are a numbers needed for:
+These are the numbers needed for:
 ```java
   camera(eyeX, eyeY, eyeZ, centerX, centerY, centerZ, upX, upY, upZ);
   perspective(fov, aspect, zNear, zFar);
 ```
-which are the stock Processing methods for [perspective](http://processing.org/reference/perspective_.html) and [camera](http://processing.org/reference/camera_.html). Use them anywhere, in any order.  
+which are stock Processing methods for [perspective](http://processing.org/reference/perspective_.html) and [camera](http://processing.org/reference/camera_.html). Use them anywhere, in any order.  
 **joons-renderer** will duplicate the sketch as displayed by Processing.
 <a name="Stuff to be Rendered"/>
 ## Stuff to be Rendered
