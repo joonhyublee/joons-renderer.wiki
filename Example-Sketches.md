@@ -1,6 +1,6 @@
 * [Basic Example](#Basic Example)
 * [Fill Example](#Fill Example)
-* [Depth of Field Example](#Depth-of-Field Example)
+* [Depth of Field Example](#Depth of Field Example)
 * [Animation Example](#Animation Example)
 
 <a name="Basic Example"/>
