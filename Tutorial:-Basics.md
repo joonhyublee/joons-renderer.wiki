@@ -126,7 +126,7 @@ which are stock Processing methods for [perspective](http://processing.org/refer
 
   jr.endRecord(); //Make sure to end record.
 ```
-Use Processing's 3D methods like `box()`, `sphere()`, and etc. as usual, but use `jr.background()`, `jr.fill()`, `jr.cornellBox()` and etc. that set rendering properties in reference to the `jr` renderer you created.
+Use Processing's 3D methods like `box()`, `sphere()` as usual, but use `jr.background()`, `jr.fill()`, `jr.cornellBox()` and etc. that set rendering properties in reference to the `jr` renderer you created.
 <a name="Render"/>
 ## Render
 Simply use:
