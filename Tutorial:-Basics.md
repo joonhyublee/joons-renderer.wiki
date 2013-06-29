@@ -62,7 +62,7 @@ void keyPressed() {
 ```
 <a name="Create Renderer"/>
 ## Create Renderer
-This declaration should be outside `setup()` and `draw()`, so that it can be called from anywhere.
+This declaration should be outside `setup()` and `draw()`, so that it can be referenced from anywhere.
 ```java
 JoonsRenderer jr;
 ```
