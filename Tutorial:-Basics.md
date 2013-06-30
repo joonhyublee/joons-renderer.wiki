@@ -126,7 +126,7 @@ which are stock Processing methods for [perspective](http://processing.org/refer
 
   jr.endRecord(); //Make sure to end record.
 ```
-Use Processing's 3D methods like `box()` and `sphere()` as usual, but use `jr.background()`, `jr.fill()`, `jr.cornellBox()` and others that set rendering properties in reference to the `JoonsRenderer` you created.
+Use Processing's 3D methods like `box()` and `sphere()` as usual, but use `jr.background()`, `jr.fill()` and others that set rendering properties in reference to the `JoonsRenderer` you created.
 <a name="Render"/>
 ## Render
 Simply use:
