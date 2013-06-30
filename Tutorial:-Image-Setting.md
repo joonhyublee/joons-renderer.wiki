@@ -1,6 +1,8 @@
 * [Image Size](#Image Size)
 * [Sampler](#Sampler)
 * [Anti-Aliasing](#Anti-Aliasing)
+* [Caustics](#Caustics)
+* [Trace Depth](#Trace Depth)
 * [Depth of Field](#Depth of Field)
 
 ```java
@@ -57,6 +59,12 @@ _From left to right, **minAA = 0, maxAA = 2, AASamples = 1, 2, 4, 8.**_
 ![](https://lh6.googleusercontent.com/-PPwS8zi_bZE/Uccg9nG0xAI/AAAAAAAACrE/Gsr7VjFrLtE/w400-h300-no/AA4.png)
 ![](https://lh3.googleusercontent.com/-PRyX46Fs-Ms/Uccg-LWduJI/AAAAAAAACrY/zaqCZL2IelQ/w400-h300-no/AA5.png)
 
+<a name="Caustics"/>
+## Caustics
+
+<a name="Trace Depth"/>
+## Trace Depth
+
 <a name="Depth of Field"/>
 ## Depth of Field (DOF)
 * `jr.setDOF(float focusDepth, float lensRadius);`
@@ -70,9 +78,3 @@ Bigger the **lensRadius**, which can be **.. 0.1, 0.5, 1, 2, 5, 10 ..** and so o
 _Left: **lensRadius** of **5**, Right: **10**._  
 ![](https://lh6.googleusercontent.com/-2JL_fHU-B_o/UccnZWY7lAI/AAAAAAAACsM/CU8w66HlyjU/w400-h300-no/DOF1.png)
 ![](https://lh5.googleusercontent.com/-qMO5VOTtKLU/UccnZnxdlVI/AAAAAAAACsQ/BoroRlbiRU8/w400-h300-no/DOF2.png)
-
-<a name="Caustics"/>
-## Caustics
-
-<a name="Trace Depth"/>
-## Trace Depth
