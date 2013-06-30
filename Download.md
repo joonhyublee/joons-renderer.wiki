@@ -6,6 +6,16 @@
 [99]: https://googledrive.com/host/0B0PZaIELbMjpOUY4S1lCSDJzd3c/joons099.zip
 [98]: https://googledrive.com/host/0B0PZaIELbMjpOUY4S1lCSDJzd3c/joons_098.zip
 
+**v1.01**
+- Removed unnecessary methods from JRImagePanel. (Jul 1, 2013)
+- Removed bokeh shape function, use only setDOF(focusDistance, lensRadius). (Jul 1, 2013)
+- Removed cornellBox(). Use background("cornell_box", params) instead. (Jul 1, 2013)
+- Made error texts less verbose. (Jul 1, 2013)
+
+**v1.00**
+- Removed -2 ~ 2 restriction on minAA and maxAA. (Jun 24, 2013)
+- Added fill, DOF and animation examples to the library ZIP. (Jun 24, 2013)
+
 **v0.99**
 - Updated some constants. (Jun 23, 2013)
 - Internalized image flipping process. Uninversed PNG file is no longer generated. (Jun 23, 2013)
