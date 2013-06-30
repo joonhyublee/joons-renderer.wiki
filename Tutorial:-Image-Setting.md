@@ -71,7 +71,7 @@ _From left to right, **minAA = 0, maxAA = 2, AASamples = 1, 2, 4, 8.**_
 
 Without this, everything is focused by default. Use **"bucket" sampler** for `setSampler()`. You may use `setDOF()` inside `draw()` to dynamically change DOF. Use `setAA()` to control **AASamples**, which determines render quality.
 
-**focusDepth** is focus distance from the camera.  
+**focusDepth** is focal distance from the camera.  
 Bigger the **lensRadius**, which can be **.. 0.1, 0.5, 1, 2, 5, 10 ..** and so on, blurrier the image.  
 
 _Left: **lensRadius** of **5**, Right: **10**._  
