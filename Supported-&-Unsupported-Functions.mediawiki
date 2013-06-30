@@ -95,7 +95,7 @@
 |Renders ambient-occlusion GI on top of shaded rendering.
 |-
 |''Cornell Box''
-|align="center"|<code>cornellBox()</code>
+|align="center"|<code>background()</code>
 |Loads a cornell box, a quick & useful lighting condition.
 |-
 |rowspan="4" align="center"| '''''Primitive'''''
