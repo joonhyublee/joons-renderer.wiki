@@ -69,10 +69,8 @@ Caustics determine the quality of reflected and refracted light projected onto s
 
 
 **gather** decides the way photons are gathered, processed and rendered. Low **gather** sometimes causes burning.  
-**gather** should be around **100 + 10 * (emitInMillions - 5)**. This calculation is used by default, but try bigger **gather** if burning persists.  
+**gather** should be around **50 + 10 * emitInMillions**. This calculation is used by default, but try bigger **gather** if burning persists.  
 **radius** determines the size of area within which to gather photons from. **0.5** should do.
-
-
 
 <a name="Trace Depth"/>
 ## Trace Depth
