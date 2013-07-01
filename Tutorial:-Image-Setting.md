@@ -65,11 +65,11 @@ _From left to right, **minAA = 0, maxAA = 2, AASamples = 1, 2, 4, 8.**_
 * `jr.setCaustics(int emitInMillions, int gather, float radius)`
 
 Caustics determine the quality of reflected and refracted light projected onto surfaces.  
-**emitInMillions** is the number of photons used to render caustic in millions, and can be **1, 2, .. ,10, 30, 100.** and so on.
+**emitInMillions** is the number of photons used to render caustic in millions, and can be **1, 2, 10, 30, 100** and so on.
 
 
 **gather** determines the way photons are gathered, processed and rendered. Low **gather** sometimes causes black burning.  
-Appropriate **gather** is around **100 + 10 * (emitInMillions - 5)**. This calculation is used as default, but try bigger **gather** if the burning problem persists.  
+**gather** should be around **100 + 10 * (emitInMillions - 5)**. This calculation is used by default, but try bigger **gather** if burning persists.  
 **radius** is the radius within which photons are gathered. **0.5** usually does the job.
 
 
