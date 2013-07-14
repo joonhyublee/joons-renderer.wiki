@@ -73,7 +73,7 @@ void setup() {
   jr = new JoonsRenderer(this);
 }
 ```
-You can use image setting methods here. Find out more about **[Image Setting](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting)**.
+You can use **[Image Setting](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting)** methods here.
 ```java
   jr = new JoonsRenderer(this);
   jr.setSizeMultiplier(1);
