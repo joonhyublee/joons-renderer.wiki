@@ -41,8 +41,7 @@ _Left: **"ipr"**, Right: **"bucket"**._
 * `jr.setAA(int minAA, int maxAA);`  
 * `jr.setAA(int minAA, int maxAA, int AASamples);`
 
-Sets anti aliasing (AA).  AA is effective only with **"bucket"** sampler.  
-**minAA** and **maxAA** can be **.. -2, -1, 0, 1, 2 ..** and so on, and **maxAA** must be equal to or greater than **minAA**.  
+AA is effective only with **"bucket"** sampler. **minAA** and **maxAA** can be **.. -2, -1, 0, 1, 2 ..** and so on, and **maxAA** must be equal to or greater than **minAA**.  
 **minAA** applies to featureless (e.g. area), and **maxAA** to feature parts of image (e.g. edge).  
 I recommend **(-2, 0)** for rough and **(0, 2)** for high quality rendering. Higher quality will take more time.
 
