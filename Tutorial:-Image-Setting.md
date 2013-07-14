@@ -79,10 +79,8 @@ Caustics determine the quality of reflected and refracted light projected onto s
 ## Depth of Field (DOF)
 * `jr.setDOF(float focusDepth, float lensRadius);`
 
-Without this method, everything is focused by default. Use **"bucket"** sampler and change **AASamples**, to determine render quality.  
-You can use `setDOF()` inside `draw()` to dynamically change DOF. 
-
-**focusDepth** is focal distance from the camera.  
+Without this method, everything is focused by default. Use [**"bucket"** sampler](#Sampler), and change [**AASamples**](#Anti Aliasing) to determine render quality.  
+**focusDepth** is focal distance from camera.  
 Bigger the **lensRadius**, which can be **.. 0.1, 0.5, 1, 2, 5, 10 ..** and so on, blurrier the image.  
 
 _Left: **lensRadius** of **5**, Right: **10**._  
