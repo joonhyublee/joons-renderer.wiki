@@ -1,4 +1,4 @@
-===Supported===
+==Supported==
 {| class="wikitable"
 !Category
 !Function
@@ -115,7 +115,7 @@
 |align="center"|<code>vertex()</code>
 |Use with <code>beginShape(QUADS)</code> & <code>endShape()</code>.
 |}
-===Unsupported===
+==Unsupported==
 My selection of unsupported functions that I plan to implement. Refer to [http://sfwiki.geneome.net/index.php5?title=Main_Page Sunflow Wiki] to see what they are.<br>
 Your contribution is highly appreciated!
 
