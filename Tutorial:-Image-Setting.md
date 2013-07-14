@@ -29,8 +29,8 @@ Sets size of output PNG file as a multiple of the sketch size.
 ## Sampler
 * `jr.setSampler(String sampler);`
 
-Sets the **sampler** for rendering, to either **"ipr"** or **"bucket"**. Default is **"bucket"**.  
-With **"ipr"**, you get crisp & pixelated image. Use **"bucket"** for [anti-aliasing](#Anti-Aliasing) and [depth of field](#Depth of Field).
+Sets sampler for rendering, to either **"ipr"** or **"bucket"**. Default is **"bucket"**.  
+Use **"ipr"** for crisp & pixelated image, and **"bucket"** for [anti-aliasing](#Anti-Aliasing) and [depth of field](#Depth of Field).
 
 _Left: **"ipr"**, Right: **"bucket"**._  
 ![](https://lh5.googleusercontent.com/-DXhVsd1qi1w/Uccxuvq9TcI/AAAAAAAACss/7j92w13IWmk/w400-h300-no/Sampler1.png)
