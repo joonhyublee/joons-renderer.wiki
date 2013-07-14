@@ -3,7 +3,7 @@
 * [Camera Setting](#Camera Setting)
 * [Stuff to be Rendered](#Stuff to be Rendered)
 * [Render](#Render)
-* [Display Rendered Result](#Display Rendered Result)
+* [Display Rendered Image](#Display Rendered Image)
 
 <a name="Basic Example"/>
 ## Basic Example
@@ -138,8 +138,8 @@ jr.render();
 ```
 The `draw()` loop that comes right after this method is called is rendered.
 
-<a name="Display Rendered Result"/>
-## Display Rendered Result
+<a name="Display Rendered Image"/>
+## Display Rendered Image
 Use `jr.displayRendered(boolean displaySwitch)` at the end of `draw()`:
 ```java
 jr.displayRendered(true);
