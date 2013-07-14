@@ -64,9 +64,9 @@ _From left to right, **minAA = 0, maxAA = 2, AASamples = 1, 2, 4, 8.**_
 * `jr.setCaustics(int emitInMillions, int gather, float radius)`
 
 Caustics determine quality of reflected and refracted light projected onto surfaces.  
-**emitInMillions** is number of photons used in millions, and can be **1, 2, 10, 30, 100** and so on.
+**emitInMillions** is number of photons used in millions, and can be **.. 1, 2, 10, 30 ..** and so on.
 
-**gather** decides the way photons are gathered, processed and rendered. Low **gather** sometimes causes burning.  
+**gather** determines the way photons are gathered, processed and rendered. Low **gather** sometimes causes burning.  
 It should be around **50 + 10 * emitInMillions**, but try bigger numbers if burning persists.  
 **radius** determines the size of photon gathering area. **0.5** should do.
 
