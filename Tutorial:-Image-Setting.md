@@ -51,7 +51,7 @@ _Left: **(-2, 0)**, Right: **(0, 2)**._
 
 **AASamples** determines quality of blur when [depth of field (DOF)](#Depth of Field) is enabled. It can be **1, 2, 3, 4 ..** and so on. It is **1** by default.
 
-_From left to right, **minAA = 0, maxAA = 2, AASamples = 1, 2, 4, 8.**_  
+_From left to right, **AASamples** of **1, 2, 4, 8.**_  
 ![](https://lh5.googleusercontent.com/-PKmFXfVZivY/Uccg9ppVsyI/AAAAAAAACrU/DM2z5n4Y6mA/w400-h300-no/AA3.png)
 ![](https://lh3.googleusercontent.com/-TTMYoFH71hc/Uccg9dOMMiI/AAAAAAAACrM/7FpLggJMIBc/w400-h300-no/AA3-2.png)
 ![](https://lh6.googleusercontent.com/-PPwS8zi_bZE/Uccg9nG0xAI/AAAAAAAACrE/Gsr7VjFrLtE/w400-h300-no/AA4.png)
