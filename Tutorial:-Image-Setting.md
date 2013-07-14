@@ -1,6 +1,6 @@
 * [Image Size](#Image Size)
 * [Sampler](#Sampler)
-* [Anti-Aliasing](#Anti-Aliasing)
+* [Anti Aliasing](#Anti Aliasing)
 * [Caustics](#Caustics)
 * [Trace Depth](#Trace Depth)
 * [Depth of Field](#Depth of Field)
@@ -30,21 +30,21 @@ Sets size of output PNG file as a multiple of the sketch size.
 * `jr.setSampler(String sampler);`
 
 Sets rendering sampler to either **"ipr"** or **"bucket"**. Default is **"bucket"**.  
-Use **"ipr"** for crisp & pixelated image, and **"bucket"** for [anti-aliasing](#Anti-Aliasing) and [depth of field](#Depth of Field).
+Use **"ipr"** for crisp & pixelated image, and **"bucket"** for [anti aliasing](#Anti Aliasing) and [depth of field](#Depth of Field).
 
 _Left: **"ipr"**, Right: **"bucket"**._  
 ![](https://lh5.googleusercontent.com/-DXhVsd1qi1w/Uccxuvq9TcI/AAAAAAAACss/7j92w13IWmk/w400-h300-no/Sampler1.png)
 ![](https://lh3.googleusercontent.com/-Wr-uV7VBQUc/UccxuwkOBjI/AAAAAAAACsw/ilj2iAQiqqs/w400-h300-no/sampler2.png)
 
-<a name="Anti-Aliasing"/>
-## Anti-Aliasing
+<a name="Anti Aliasing"/>
+## Anti Aliasing
 * `jr.setAA(int minAA, int maxAA);`  
 * `jr.setAA(int minAA, int maxAA, int AASamples);`
 
-Sets the extent of anti-aliasing (AA).  AA is effective only with **"bucket" sampler.**  
+Sets anti aliasing (AA).  AA is effective only with **"bucket" sampler.**  
 **minAA** and **maxAA** can be **.. -2, -1, 0, 1, 2 ..** and so on, and **maxAA** must be equal to or greater than **minAA**.  
-**minAA** applies to featureless parts (e.g. area), and **maxAA** applies to feature parts of image (e.g. edge).  
-I recommend **(-2, 0)** for rough and **(0, 2)** for high-quality rendering. Higher quality will take more time.
+**minAA** applies to featureless parts (e.g. area), and **maxAA** to feature parts of image (e.g. edge).  
+I recommend **(-2, 0)** for rough and **(0, 2)** for high quality rendering. Higher quality will take more time.
 
 _Left: **(-2, 0)**, Right: **(0, 2)**._  
 ![](https://lh6.googleusercontent.com/-jzkzU4Rwb30/Uccab08HcEI/AAAAAAAACqk/dkSHBqyPoBA/w400-h300-no/AA1.png)
