@@ -43,7 +43,7 @@ _Left: **"ipr"**, Right: **"bucket"**._
 
 AA is effective only with [**"bucket"** sampler](#Sampler). **minAA** applies to featureless (e.g. area), and **maxAA** to feature parts of image (e.g. edge).  
 **minAA** and **maxAA** can be **.. -2, -1, 0, 1, 2 ..** and so on, and **maxAA** must be equal to or greater than **minAA**.  
-I recommend **(-2, 0)** for rough and **(0, 2)** for high quality rendering. Higher quality will take more time.
+I recommend **(-2, 0)** for rough and **(0, 2)** for high quality rendering.
 
 _Left: **(-2, 0)**, Right: **(0, 2)**._  
 ![](https://lh6.googleusercontent.com/-jzkzU4Rwb30/Uccab08HcEI/AAAAAAAACqk/dkSHBqyPoBA/w400-h300-no/AA1.png)
