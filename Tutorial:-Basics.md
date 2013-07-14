@@ -73,7 +73,7 @@ void setup() {
   jr = new JoonsRenderer(this);
 }
 ```
-You can use image setting methods here.
+You can use image setting methods here. Find out more about **[Image Setting](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting)**.
 ```java
   jr = new JoonsRenderer(this);
   jr.setSizeMultiplier(1);
@@ -81,7 +81,6 @@ You can use image setting methods here.
   jr.setAA(-2,0);
   jr.setCaustics(1);
 ```
-Find out more about **[Image Setting](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting)**.
 <a name="Camera Setting"/>
 ## Camera Setting
 ```java
@@ -104,7 +103,7 @@ These are the numbers needed for:
   camera(eyeX, eyeY, eyeZ, centerX, centerY, centerZ, upX, upY, upZ);
   perspective(fov, aspect, zNear, zFar);
 ```
-which are stock Processing methods for [perspective](http://processing.org/reference/perspective_.html) and [camera](http://processing.org/reference/camera_.html). Use them anywhere, in any order.  
+which are Processing methods for [perspective](http://processing.org/reference/perspective_.html) and [camera](http://processing.org/reference/camera_.html). Use them anywhere, in any order.  
 **joons-renderer** will duplicate the sketch as displayed by Processing.
 <a name="Stuff to be Rendered"/>
 ## Stuff to be Rendered
@@ -126,7 +125,7 @@ which are stock Processing methods for [perspective](http://processing.org/refer
 
   jr.endRecord(); //Make sure to end record.
 ```
-Use Processing's 3D methods like `box()` and `sphere()` as usual, but use `jr.background()`, `jr.fill()` and others that set rendering properties in reference to the `JoonsRenderer` you created.
+Use Processing's 3D methods like `box()` and `sphere()` as usual, but use `jr.background()`, `jr.fill()` and others related to rendering in reference to the `JoonsRenderer` you created.
 <a name="Render"/>
 ## Render
 Simply use:
