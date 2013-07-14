@@ -109,13 +109,13 @@ which are Processing methods for [perspective](http://processing.org/reference/p
 ## Stuff to be Rendered
 **joons-renderer** will only render geometry in between `jr.beginRecord()` and `jr.endRecord()` inside `draw()`.
 ```java
-  jr.beginRecord(); //Make sure to include methods you want rendered.
+  jr.beginRecord();
 
   camera(eyeX, eyeY, eyeZ, centerX, centerY, centerZ, upX, upY, upZ);
   perspective(fov, aspect, zNear, zFar);
 
-  jr.cornellBox(100, 100, 100); //cornellBox(width, height, depth);
-  jr.background("gi_instant"); //Global illumination.
+  jr.cornellBox(100, 100, 100);
+  jr.background("gi_instant");
 
   translate(0,10,-10);
   rotateY(-PI/8);
@@ -123,7 +123,7 @@ which are Processing methods for [perspective](http://processing.org/reference/p
   jr.fill("diffuse", 255, 255, 255);
   box(20);
 
-  jr.endRecord(); //Make sure to end record.
+  jr.endRecord();
 ```
 Use Processing's 3D methods like `box()` and `sphere()` as usual, but use `jr.background()`, `jr.fill()` and others related to rendering in reference to the `JoonsRenderer` you created.
 <a name="Render"/>
