@@ -57,7 +57,7 @@ void draw() {
 }
 
 void keyPressed() {
-  if (key=='r' || key=='R') jr.render(); //Press 'r' key to start rendering.
+  if (key == 'r' || key == 'R') jr.render(); //Press 'r' key to start rendering.
 }
 ```
 <a name="Create Renderer"/>
