@@ -22,7 +22,7 @@ void setup() {
 ## Image Size
 * `jr.setSizeMultiplier(int multiplier);`
 
-Sets size of output PNG file as a multiple of the sketch size.
+Sets size of output PNG file as a multiple of the sketch size. 
 **multiplier** can be **.. 0.1, 0.5, 1, 2 ..** and so on.
 
 <a name="Sampler"/>
