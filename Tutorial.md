@@ -4,6 +4,6 @@
  * [Camera Setting](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics#wiki-Camera%20Setting)
  * [Stuff to be Rendered](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics#wiki-Stuff%20to%20be%20Rendered)
  * [Render](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics#wiki-Render)
- * [Display Rendered Result](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics#wiki-Display%20Rendered%20Result)
+ * [Display Rendered Result](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics#wiki-Display%20Rendered%20Image)
 
 * **[Image Setting](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting)**
