@@ -139,4 +139,6 @@ Use `jr.displayRendered(boolean displaySwitch)` at the end of `draw()`:
 ```java
 jr.displayRendered(true);
 ```
-This displays the rendered result if render was completed at least once, and if **displaySwitch** is **true**.
+This displays the rendered result if:
+* render was completed at least once, and 
+* **displaySwitch** is **true**.
