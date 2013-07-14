@@ -105,6 +105,7 @@ These are the numbers needed for:
 ```
 which are Processing methods for [perspective](http://processing.org/reference/perspective_.html) and [camera](http://processing.org/reference/camera_.html). Use them anywhere, in any order.  
 **joons-renderer** will duplicate the sketch as displayed by Processing.
+
 <a name="Stuff to be Rendered"/>
 ## Stuff to be Rendered
 **joons-renderer** will only render geometry in between `jr.beginRecord()` and `jr.endRecord()` inside `draw()`.
