@@ -60,6 +60,7 @@ void keyPressed() {
   if (key == 'r' || key == 'R') jr.render(); //Press 'r' key to start rendering.
 }
 ```
+
 <a name="Create Renderer"/>
 ## Create Renderer
 This declaration should be outside `setup()` and `draw()`, so that it can be referenced from anywhere.
@@ -81,6 +82,7 @@ You can use **[Image Setting](https://github.com/joonhyublee/joons-renderer/wiki
   jr.setAA(-2,0);
   jr.setCaustics(1);
 ```
+
 <a name="Camera Setting"/>
 ## Camera Setting
 ```java
@@ -127,6 +129,7 @@ which are Processing methods for [perspective](http://processing.org/reference/p
   jr.endRecord();
 ```
 Use Processing's 3D methods like `box()` and `sphere()` as usual, but use `jr.background()`, `jr.fill()` and others related to rendering in reference to the `JoonsRenderer` you created.
+
 <a name="Render"/>
 ## Render
 Simply use:
@@ -134,6 +137,7 @@ Simply use:
 jr.render();
 ```
 The `draw()` loop that comes right after this method is called is rendered.
+
 <a name="Display Rendered Result"/>
 ## Display Rendered Result
 Use `jr.displayRendered(boolean displaySwitch)` at the end of `draw()`:
