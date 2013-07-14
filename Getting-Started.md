@@ -1,13 +1,13 @@
-### Installation - Processing IDE
+## Installation - Processing IDE
 Coming soon.  
 
-### Installation - Manual
+## Installation - Manual
 * [Download][1] the library & unzip.
 * Copy & paste **'joonsrenderer'** folder to Processing's **'libraries'** folder, located in Documents/Processing/ for Windows.
 
 [1]: https://github.com/joonhyublee/joons-renderer/wiki/Download
 
-### Basic Example
+## Basic Example
 * Copy and paste the code below to a new Processing sketch.  
 * Run and press **'R'** to start rendering. The console displays render progress.
 * Check your sketch folder. It should contain the original and rendered image files.
