@@ -20,14 +20,14 @@ void setup() {
 ```
 <a name="Image Size"/>
 ## Image Size
-* `jr.setSizeMultiplier(int multiplier);`
+* `jr.setSizeMultiplier(int multiplier)`
 
 Sets size of output PNG file as a multiple of the sketch size.  
 **multiplier** can be **.. 0.1, 0.5, 1, 2 ..** and so on.
 
 <a name="Sampler"/>
 ## Sampler
-* `jr.setSampler(String sampler);`
+* `jr.setSampler(String sampler)`
 
 Sets rendering sampler to either **"ipr"** or **"bucket"**. Default is **"bucket"**.  
 Use **"ipr"** for crisp & pixelated image, and **"bucket"** for [anti aliasing](#Anti Aliasing) and [depth of field](#Depth of Field).
@@ -38,8 +38,8 @@ _Left: **"ipr"**, Right: **"bucket"**._
 
 <a name="Anti Aliasing"/>
 ## Anti Aliasing
-* `jr.setAA(int minAA, int maxAA);`  
-* `jr.setAA(int minAA, int maxAA, int AASamples);`
+* `jr.setAA(int minAA, int maxAA)`  
+* `jr.setAA(int minAA, int maxAA, int AASamples)`
 
 AA is effective only with [**"bucket"** sampler](#Sampler). **minAA** applies to featureless (e.g. area), and **maxAA** to feature parts of image (e.g. edge).  
 **minAA** and **maxAA** can be **.. -2, -1, 0, 1, 2 ..** and so on, and **maxAA** must be equal to or greater than **minAA**.  
@@ -74,7 +74,7 @@ It should be around **50 + 10 * emitInMillions**, but try bigger numbers if burn
 
 <a name="Depth of Field"/>
 ## Depth of Field (DOF)
-* `jr.setDOF(float focusDepth, float lensRadius);`
+* `jr.setDOF(float focusDepth, float lensRadius)`
 
 Use [**"bucket"** sampler](#Sampler), and change [**AASamples**](#Anti Aliasing) to determine render quality. **focusDepth** is focal distance from camera.  
 Bigger the **lensRadius**, which can be **.. 0.1, 0.5, 1, 2, 5, 10 ..** and so on, blurrier the image.  
