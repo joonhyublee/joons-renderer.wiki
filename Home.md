@@ -22,7 +22,7 @@ and returns the rendered image from the exact same viewpoint. It supports:
 * _Light_
 * _Depth-of-field_
 
-.. and more. Check out the [full list of supported & unsupported functions](https://github.com/joonhyublee/joons-renderer/wiki/Supported-&-Unsupported-Functions).
+.. and more. Check out the full list of [supported & unsupported functions](https://github.com/joonhyublee/joons-renderer/wiki/Supported-&-Unsupported-Functions).
 
 ### License
 joons-renderer written by **Joon Hyub Lee**, joonhyub.lee@kaist.ac.kr.   
