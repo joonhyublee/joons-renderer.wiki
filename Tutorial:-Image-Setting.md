@@ -38,18 +38,18 @@ _Left: **"ipr"**, Right: **"bucket"**._
 
 <a name="Anti Aliasing"/>
 ## Anti Aliasing
-* `jr.setAA(int minAA, int maxAA)`  
-* `jr.setAA(int minAA, int maxAA, int AASamples)`
+* `jr.setAA(int aaMin, int aaMax)`  
+* `jr.setAA(int aaMin, int aaMax, int aaSamples)`
 
-AA is effective only with [**"bucket"** sampler](#Sampler). **minAA** applies to featureless (e.g. area), and **maxAA** to feature parts of image (e.g. edge).  
-**minAA** and **maxAA** can be **.. -2, -1, 0, 1, 2 ..** and so on, and **maxAA** must be equal to or greater than **minAA**.  
+AA is effective only with [**"bucket"** sampler](#Sampler). **aaMin** applies to featureless (e.g. area), and **aaMax** to feature parts of image (e.g. edge).  
+**aaMin** and **aaMax** can be **.. -2, -1, 0, 1, 2 ..** and so on, and **aaMax** must be equal to or greater than **aaMin**.  
 I recommend **(-2, 0)** for rough and **(0, 2)** for high quality rendering.
 
 _Left: **(-2, 0)**, Right: **(0, 2)**._  
 ![](https://lh6.googleusercontent.com/-jzkzU4Rwb30/Uccab08HcEI/AAAAAAAACqk/dkSHBqyPoBA/w400-h300-no/AA1.png)
 ![](https://lh5.googleusercontent.com/-vNdDg4dDMH8/Uccab444JGI/AAAAAAAACqo/6wZWZrgp0GQ/w400-h300-no/AA2.png)
 
-**AASamples** determines quality of blur when [depth of field (DOF)](#Depth of Field) is enabled. It can be **1, 2, 3, 4 ..** and so on. It is **1** by default.
+**aaSamples** determines quality of blur when [depth of field (DOF)](#Depth of Field) is enabled. It can be **1, 2, 3, 4 ..** and so on. It is **1** by default.
 
 _From left to right, **AASamples** of **1, 2, 4, 8.**_  
 ![](https://lh5.googleusercontent.com/-PKmFXfVZivY/Uccg9ppVsyI/AAAAAAAACrU/DM2z5n4Y6mA/w400-h300-no/AA3.png)
