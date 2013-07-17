@@ -1,7 +1,7 @@
 **[Home](https://github.com/joonhyublee/joons-renderer/wiki) > 
 Tutorial**
 
-**[Basics](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics)**
+* **[Basics](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics)**
  * [Basic Example](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics#wiki-Basic%20Example)
  * [Create Renderer](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics#wiki-Create%20Renderer)
  * [Camera Setting](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics#wiki-Camera%20Setting)
