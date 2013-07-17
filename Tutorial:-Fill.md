@@ -22,10 +22,14 @@ Tutorial: Fill**
 * `jr.fill("glass", float R, G, B, float indexOfRefraction, float absorptionDistance, float apsorption R, G, B)`
 
 ## Phong
-* `jr.fill("float", float diffuse R, G, B)`
-* `jr.fill("float", float diffuse R, G, B, float specular R, G, B)`
-* `jr.fill("float", float diffuse R, G, B, float specular R, G, B, float specularityHardness, float reflectionBluriness)`
+* `jr.fill("phong", float diffuse R, G, B)`
+* `jr.fill("phong", float diffuse R, G, B, float specular R, G, B)`
+* `jr.fill("phong", float diffuse R, G, B, float specular R, G, B, float specularityHardness, float reflectionBluriness)`
 
 ## Ambient Occlusion
+* `jr.fill("ambient_occlusion", float bright R, G, B)`
+* `jr.fill("ambient_occlusion", float bright R, G, B, dark R, G, B, float maxDistance, int samples)`
 
 ## Light
+* `jr.fill("light", float R, G, B)`
+* `jr.fill("light", float radiance R, G, B, int samples)`
