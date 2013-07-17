@@ -4,14 +4,14 @@
 Tutorial: Fill**
 
 ## Constant
-* `jr.fill("constant", float r, g, b)`
+* `jr.fill("constant", float R, G, B)`
 
 ## Diffuse
-* `jr.fill("diffuse", float r, g, b)`
+* `jr.fill("diffuse", float R, G, B)`
 
 ## Shiny
-* `jr.fill("shiny", float r, g, b)`
-* `jr.fill("shiny", float r, g, b, float shininess)`
+* `jr.fill("shiny", float R, G, B)`
+* `jr.fill("shiny", float R, G, B, float shininess)`
 
 ## Mirror
 
