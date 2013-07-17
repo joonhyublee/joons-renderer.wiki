@@ -2,6 +2,7 @@
 **[Home](https://github.com/joonhyublee/joons-renderer/wiki) > 
 [Tutorial](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial) > 
 Tutorial: Image Setting**
+
 * [Image Size](#Image Size)
 * [Sampler](#Sampler)
 * [Anti Aliasing](#Anti Aliasing)
