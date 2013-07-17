@@ -1,5 +1,5 @@
 <a name="top"/>
-**[Home](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial) > 
+**[Home](https://github.com/joonhyublee/joons-renderer/wiki) > 
 [Tutorial](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial) > 
 Tutorial: Basics**
 * [Basic Example](#Basic Example)
