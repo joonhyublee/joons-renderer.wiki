@@ -29,90 +29,90 @@
 |Set output image size as a multiple of sketch size.
 |-
 |<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting#wiki-Sampler">''Sampler''</a>
-|align="center"|<code>setSampler()</code>
+|align="center"|<code>setSampler(..)</code>
 |Choose between "ipr" and "bucket" rendering samplers.
 |-
 |<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting#wiki-Anti%20Aliasing">''Anti Aliasing''</a>
-|align="center"|<code>setAA()</code>
+|align="center"|<code>setAA(..)</code>
 |Settings for anti aliasing.
 |-
 |<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting#wiki-Caustics">''Caustics''</a>
-|align="center"|<code>setCaustics()</code>
+|align="center"|<code>setCaustics(..)</code>
 |Settings for photons moving through glass materials.
 |-
 |<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting#wiki-Trace%20Depths">''Trace Depths''</a>
-|align="center"|<code>SetTraceDepths()</code>
+|align="center"|<code>SetTraceDepths(..)</code>
 |Set diffraction, reflection, refraction of light.
 |-
 |<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting#wiki-Depth%20of%20Field">''Depth of Field''</a>
-|align="center"|<code>setDOF()</code>
+|align="center"|<code>setDOF(..)</code>
 |Focusing and out-focusing effect.
 |-
 |rowspan="8" align="center"|'''''Fill'''''
 |''Light''
-|align="center"|<code>fill()</code>
+|align="center"|<code>fill(..)</code>
 |Fills positive normal side with light.
 |-
 |''Constant''
-|align="center"|<code>fill()</code>
+|align="center"|<code>fill(..)</code>
 |Affected geometry is colored flat without shading.
 |-
 |''Diffuse''
-|align="center"|<code>fill()</code>
+|align="center"|<code>fill(..)</code>
 |Matte shading.
 |-
 |''Shiny''
-|align="center"|<code>fill()</code>
+|align="center"|<code>fill(..)</code>
 |Glossy shading.
 |-
 |''Mirror''
-|align="center"|<code>fill()</code>
+|align="center"|<code>fill(..)</code>
 |Mirror shading.
 |-
 |''Glass''
-|align="center"|<code>fill()</code>
+|align="center"|<code>fill(..)</code>
 |Transparent on positive, reflective on negative normal sides.
 |-
 |''Phong''
-|align="center"|<code>fill()</code>
+|align="center"|<code>fill(..)</code>
 |Phong shading.
 |-
 |''Ambient Occl. (Shader)''
-|align="center"|<code>fill()</code>
+|align="center"|<code>fill(..)</code>
 |Ambient occlusion shading. Uuninfluenced by lightings.
 |-
 |rowspan="4" align="center"| '''''Background'''''
 |''Background Color''
-|align="center"|<code>background()</code>
+|align="center"|<code>background(..)</code>
 |Constant color background. Doesn't emit light & isn't reflected.
 |-
 |''Instant GI''
-|align="center"|<code>background()</code>
+|align="center"|<code>background(..)</code>
 |Quick & trouble-free GI.
 |-
 |''Ambient Occl. (GI)''
-|align="center"|<code>background()</code>
+|align="center"|<code>background(..)</code>
 |Renders ambient-occlusion GI on top of shaded rendering.
 |-
 |''Cornell Box''
-|align="center"|<code>background()</code>
+|align="center"|<code>background(..)</code>
 |Loads a cornell box, a quick & useful lighting condition.
 |-
 |rowspan="4" align="center"| '''''Geometry'''''
 |''Box''
-|align="center"|<code>box()</code>
+|align="center"|<code>box(..)</code>
 |Box with outward positive normals.
 |-
 |''Sphere''
-|align="center"|<code>sphere()</code>
+|align="center"|<code>sphere(..)</code>
 |Sphere with outward positive normals.
 |-
 |''Triangles''
-|align="center"|<code>vertex()</code>
+|align="center"|<code>vertex(..)</code>
 |Use with <code>beginShape(TRIANGLES)</code> & <code>endShape()</code>.
 |-
 |''Quads''
-|align="center"|<code>vertex()</code>
+|align="center"|<code>vertex(..)</code>
 |Use with <code>beginShape(QUADS)</code> & <code>endShape()</code>.
 |}
 ==Unsupported==
