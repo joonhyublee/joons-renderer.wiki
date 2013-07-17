@@ -322,6 +322,6 @@ void draw() {
   saveFrame(fileName+".PNG");
 
   i++;
-  if (i == 5) exit();
+  if (i == 120) exit();
 }
 ```
