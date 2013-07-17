@@ -1,0 +1,149 @@
+== Supported ==
+{| class="wikitable"
+!Category
+!Function
+!Method
+!Detail
+|-
+|rowspan="4" align="center"|'''''<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics">Basics</a>'''''
+|<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics#wiki-Stuff%20to%20be%20Rendered">''Begin Record''</a>
+|align="center"|<code>beginRecord()</code>
+|Include things to be rendered.
+|-
+|<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics#wiki-Stuff%20to%20be%20Rendered">''End Record''</a>
+|align="center"|<code>endRecord()</code>
+|Include things to be rendered.
+|-
+|<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics#wiki-Render">''Render''</a>
+|align="center"|<code>render()</code>
+|The <code>draw()</code> loop that comes right after is rendered.
+|-
+|-
+|<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics#wiki-Display%20Rendered%20Image">''Display''</a>
+|align="center"|<code>displayRendered()</code>
+|Displays the rendered result.
+|-
+|rowspan="6" align="center"|'''''<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting">Image Setting</a>'''''
+|<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting#wiki-Image%20Size">''Image Size''</a>
+|align="center"|<code>setSizeMultiplier()</code>
+|Set output image size as a multiple of sketch size.
+|-
+|<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting#wiki-Sampler">''Sampler''</a>
+|align="center"|<code>setSampler()</code>
+|Choose between "ipr" and "bucket" rendering samplers.
+|-
+|<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting#wiki-Anti%20Aliasing">''Anti Aliasing''</a>
+|align="center"|<code>setAA()</code>
+|Settings for anti aliasing.
+|-
+|<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting#wiki-Caustics">''Caustics''</a>
+|align="center"|<code>setCaustics()</code>
+|Settings for photons moving through glass materials.
+|-
+|<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting#wiki-Trace%20Depths">''Trace Depths''</a>
+|align="center"|<code>SetTraceDepths()</code>
+|Set diffraction, reflection, refraction of light.
+|-
+|<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting#wiki-Depth%20of%20Field">''Depth of Field''</a>
+|align="center"|<code>setDOF()</code>
+|Focusing and out-focusing effect.
+|-
+|rowspan="8" align="center"|'''''Fill'''''
+|''Constant''
+|align="center"|<code>fill()</code>
+|Affected geometry is colored flat without shading.
+|-
+|''Diffuse''
+|align="center"|<code>fill()</code>
+|Matte shading.
+|-
+|''Shiny''
+|align="center"|<code>fill()</code>
+|Glossy shading.
+|-
+|''Mirror''
+|align="center"|<code>fill()</code>
+|Mirror shading.
+|-
+|''Glass''
+|align="center"|<code>fill()</code>
+|Transparent on positive, reflective on negative normal sides.
+|-
+|''Phong''
+|align="center"|<code>fill()</code>
+|Phong shading.
+|-
+|''Ambient Occl. (Shader)''
+|align="center"|<code>fill()</code>
+|Ambient occlusion shading. Uuninfluenced by lightings.
+|-
+|''Light''
+|align="center"|<code>fill()</code>
+|Fills positive normal side with light.
+|-
+|rowspan="4" align="center"| '''''Background'''''
+|''Background Color''
+|align="center"|<code>background()</code>
+|Constant color background. Doesn't emit light & isn't reflected.
+|-
+|''Instant GI''
+|align="center"|<code>background()</code>
+|Quick & trouble-free GI.
+|-
+|''Ambient Occl. (GI)''
+|align="center"|<code>background()</code>
+|Renders ambient-occlusion GI on top of shaded rendering.
+|-
+|''Cornell Box''
+|align="center"|<code>background()</code>
+|Loads a cornell box, a quick & useful lighting condition.
+|-
+|rowspan="4" align="center"| '''''Primitive'''''
+|''Box''
+|align="center"|<code>box()</code>
+|Box with outward positive normals.
+|-
+|''Sphere''
+|align="center"|<code>sphere()</code>
+|Sphere with outward positive normals.
+|-
+|''Triangles''
+|align="center"|<code>vertex()</code>
+|Use with <code>beginShape(TRIANGLES)</code> & <code>endShape()</code>.
+|-
+|''Quads''
+|align="center"|<code>vertex()</code>
+|Use with <code>beginShape(QUADS)</code> & <code>endShape()</code>.
+|}
+==Unsupported==
+My selection of unsupported functions that I plan to implement. Refer to [http://sfwiki.geneome.net/index.php5?title=Main_Page Sunflow Wiki] to see what they are.<br>
+Your contribution is highly appreciated!
+
+'''''Shader'''''
+* Textured diffuse
+* Textured shiny
+* Textured phong
+* Textured ambient occlusion
+* Ward & textured ward
+* Uber
+* Custom defined shaders
+
+'''''Light'''''
+* Point light ''(substitute for small box & sphere lights?)''
+* Image-based light
+* Sunsky
+
+'''''Global Illumination'''''
+* Fake ambient occlusion GI
+
+'''''Primitive'''''
+* Particles ''(substitute for small & numerous spheres?)''
+
+'''''Modifier'''''
+* Bump map
+* Normal map
+
+'''''Command Line Flag'''''
+* Gray diffuse render
+* Primitive render
+* Wireframe render
