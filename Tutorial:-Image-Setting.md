@@ -82,10 +82,10 @@ Learn more about [caustics.](http://sfwiki.geneome.net/index.php5?title=Shaders#
 
 <a name="Trace Depths"/>
 ## Trace Depths
-* `jr.setCaustics(int diff, int refl, int refr)`
+* `jr.setTraceDepths(int diff, int refl, int refr)`
 
-Sets diffusive bounces, reflection and refraction properties. By default: **diff** is **1**; **refl** is **4**; and **refr** is **4**.  
-Typically you won't need to change them. Learn more about [trace depths.](http://sfwiki.geneome.net/index.php5?title=Shaders#Trace_Depths)
+Sets numbers of diffusive, reflective and refractive bounces. By default: **diff** is **1**; **refl** is **4**; and **refr** is **4**.  
+Learn more about [trace depths.](http://sfwiki.geneome.net/index.php5?title=Shaders#Trace_Depths)
 
 <a name="Depth of Field"/>
 ## Depth of Field
