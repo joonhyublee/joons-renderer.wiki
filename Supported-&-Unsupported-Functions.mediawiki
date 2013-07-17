@@ -84,7 +84,7 @@
 |rowspan="4" align="center"| '''''Background'''''
 |''Background Color''
 |align="center"|<code>background(..)</code>
-|Constant color background. Doesn't emit light & isn't reflected.
+|Color background. Doesn't emit light & isn't reflected.
 |-
 |''Instant GI''
 |align="center"|<code>background(..)</code>
