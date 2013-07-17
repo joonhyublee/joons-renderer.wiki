@@ -64,7 +64,7 @@ _Before_
 ![Fill example before](https://lh5.googleusercontent.com/-TZOqvnUHeRA/UcbN8uE7QsI/AAAAAAAACn0/5IN-9FjxD2Q/w800-h600-no/captured.png)
 
 _After_  
-![Fill example after](https://lh5.googleusercontent.com/--0HchVqN3Bs/UcbNYVERC1I/AAAAAAAACnk/JucBd7sQFBU/w1600-h1200-no/rendered.png)
+![Fill example after](https://lh5.googleusercontent.com/--0HchVqN3Bs/UcbNYVERC1I/AAAAAAAACnk/JucBd7sQFBU/w800-h600-no/rendered.png)
 ```java
 import joons.JoonsRenderer;
 
