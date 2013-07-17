@@ -78,14 +78,14 @@ _Left: insufficient, Right: sufficient **gather**._
 ![](https://lh3.googleusercontent.com/-bSj2bz-y9MI/UeYPV7VRAAI/AAAAAAAAC6w/h-tNpCkwJ2Q/w400-h300-no/sufficient+gather.png)
 
 **radius** determines size of arbitrary spheres from which photons are gathered. It is **0.5** by default.  
-Learn more about **[caustics.](http://sfwiki.geneome.net/index.php5?title=Shaders#Caustics)**
+Learn more about [caustics.](http://sfwiki.geneome.net/index.php5?title=Shaders#Caustics)
 
 <a name="Trace Depths"/>
 ## Trace Depths
 * `jr.setCaustics(int diff, int refl, int refr)`
 
 Sets diffusive bounces, reflection and refraction properties. By default: **diff** is **1**; **refl** is **4**; and **refr** is **4**.  
-Typically you won't need to change them. Learn more about **[trace depths](http://sfwiki.geneome.net/index.php5?title=Shaders#Trace_Depths)**.
+Typically you won't need to change them. Learn more about [trace depths.](http://sfwiki.geneome.net/index.php5?title=Shaders#Trace_Depths)
 
 <a name="Depth of Field"/>
 ## Depth of Field (DOF)
