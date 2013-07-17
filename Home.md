@@ -1,5 +1,5 @@
 <a name="top"/>
-### joons-renderer brings Sunflow's ray-tracing to Processing.
+## joons-renderer brings Sunflow's ray-tracing to Processing.
 * **[Download](https://github.com/joonhyublee/joons-renderer/wiki/Download)**
 * **[Getting Started](https://github.com/joonhyublee/joons-renderer/wiki/Getting-Started)**
 * **[Tutorial] (https://github.com/joonhyublee/joons-renderer/wiki/Tutorial)**
