@@ -10,7 +10,8 @@
 
 ## Features
 _Left: Original [Processing](http://processing.org) sketch, Right: Rendered using **joons-renderer**._  
-![Example](https://lh4.googleusercontent.com/-2woCXjooM04/UccR69anPII/AAAAAAAACqE/BoXGT_jI-OY/w1600-h600-no/frontpage.png)
+![](https://lh6.googleusercontent.com/-WhMal68IAyk/Ucbj_7TrdRI/AAAAAAAACo0/uZAyhRGK7X8/w400-h300-no/captured.png)
+![](https://lh4.googleusercontent.com/-xhHVTVq6-1E/UcbkAZ5D5SI/AAAAAAAACo8/LGfbYbo3oZU/w400-h300-no/rendered.png)
 
 Code as usual in [Processing](http://processing.org), and make small & simple additions to render it realistically:
 ```java
