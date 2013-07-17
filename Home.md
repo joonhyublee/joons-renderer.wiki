@@ -21,10 +21,6 @@ JoonsRenderer jr;
 jr.fill("glass");
 sphere(15);
 ```
-...
-```java
-jr.render();
-```
 **joons-renderer** reads geometry from [Processing](http://processing.org), applies [Sunflow](http://sunflow.sourceforge.net/index.php?pg=gall) ray-tracer engine to it,  
 and returns the rendered image from the exact same viewpoint. It supports:
 * _Texture_
