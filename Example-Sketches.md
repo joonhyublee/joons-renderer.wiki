@@ -15,7 +15,7 @@ import joons.JoonsRenderer;
 
 JoonsRenderer jr;
 
-//camera declarations
+//Camera Setting.
 float eyeX = 0;
 float eyeY = 0;
 float eyeZ = 120;
@@ -36,12 +36,12 @@ void setup() {
 }
 
 void draw() {
-  jr.beginRecord(); //Make sure to include methods you want rendered.
+  jr.beginRecord(); //Make sure to include things you want rendered.
 
   camera(eyeX, eyeY, eyeZ, centerX, centerY, centerZ, upX, upY, upZ);
   perspective(fov, aspect, zNear, zFar);
 
-  jr.cornellBox(100, 100, 100); //cornellBox(width, height, depth);
+  jr.background("cornell_box", 100, 100, 100); //Cornell Box: width, height, depth.
   jr.background("gi_instant"); //Global illumination.
 
   translate(0,10,-10);
@@ -51,7 +51,7 @@ void draw() {
   box(20);
 
   jr.endRecord(); //Make sure to end record.
-  jr.displayRendered(true); //Display rendered image if rendering is completed, and the argument is true.
+  jr.displayRendered(true); //Display rendered image if render is completed, and the argument is true.
 }
 
 void keyPressed() {
@@ -70,7 +70,7 @@ import joons.JoonsRenderer;
 
 JoonsRenderer jr;
 
-//camera declarations
+//Camera Setting.
 float eyeX = 0;
 float eyeY = 0;
 float eyeZ = 120;
@@ -89,51 +89,43 @@ void setup() {
   size(800, 600, P3D);
   jr = new JoonsRenderer(this);
   jr.setSampler("ipr"); //Rendering mode, either "ipr" or "bucket".
-  jr.setSizeMultiplier(2); //Set size of the .PNG file as a multiple of the Processing sketch size.
-  jr.setAA(-2, 0, 1); //Set anti-aliasing, (min, max, samples). -2 < min, max < 2, samples = 1,2,3,4..
-  jr.setCaustics(10); //Set caustics. 1 ~ 100. affects quality of light scattered through glass.
-  //jr.setTraceDepth(2,4,4); //Set trace depth, (diffraction, reflection, refraction). Affects glass. (2,4,4) is good.
-  //jr.setDOF(170, 5); //Set depth of field of camera, (focus distance, lens radius). Larger radius => more blurry.
+  jr.setSizeMultiplier(2); //Set size of PNG file as a multiple of Processing sketch size.
+  jr.setAA(-2, 0); //Set anti aliasing, (aaMin, aaMax, aaSamples). aaMin & aaMax = .. -2, -1, .. , 1, 2 ..; aaMin < aaMax.
+  jr.setCaustics(10); //Set caustics. 1, 5, 10 .., affects quality of light reflected & refracted through glass.
 }
 
 void draw() {
-  jr.beginRecord(); //Make sure to include methods you want rendered.
+  jr.beginRecord(); //Make sure to include things you want rendered.
   camera(eyeX, eyeY, eyeZ, centerX, centerY, centerZ, upX, upY, upZ);
   perspective(fov, aspect, zNear, zFar);
 
-  jr.background(0, 255, 255); //background(gray), or (r, g, b), like Processing.
-  jr.background("gi_instant"); //Global illumination, normal mode.
+  jr.background(0, 255, 255); //(gray), or (r, g, b), like Processing.
+  jr.background("gi_instant"); //Global illumination.
   //jr.background("gi_ambient_occlusion"); //Global illumination, ambient occlusion mode.
 
-  jr.cornellBox(100, 100, 100); //cornellBox(width, height, depth);
+  jr.background("cornell_box", 100, 100, 100); //Cornell box, width, height, depth.
 
   pushMatrix();
   translate(-40, 20, -20);
   pushMatrix();
   rotateY(-PI/8);
 
-  //jr.fill("light"); or
-  //jr.fill("light", r, g, b); or
-  //jr.fill("light", r, g, b, int samples);
+  //jr.fill("light", r, g, b);
   jr.fill("light", 5, 5, 5);
   sphere(13);
   translate(27, 0, 0);
 
-  //jr.fill("mirror"); or
   //jr.fill("mirror", r, g, b);    
   jr.fill("mirror", 255, 255, 255);
   sphere(13);
   translate(27, 0, 0);
 
-  //jr.fill("diffuse"); or
   //jr.fill("diffuse", r, g, b);
   jr.fill("diffuse", 150, 255, 255);
   sphere(13);
   translate(27, 0, 0);
 
-  //jr.fill("shiny"); or
-  //jr.fill("shiny", r, g, b);  or
-  //jr.fill("shiny", r, g, b, shininess);  or
+  //jr.fill("shiny", r, g, b, shininess);
   jr.fill("shiny", 150, 255, 255, 0.1f);
   sphere(13);
   translate(27, 0, 0);
@@ -141,9 +133,7 @@ void draw() {
   rotateY(PI/8);
   translate(-10, -27, 30);
 
-  //jr.fill("ambient_occlusion"); or
-  //jr.fill("ambient_occlusion", bright r, bright g, bright b); or
-  //jr.fill("ambient occlusion", bright r, bright g, bright b, dark r, dark g, dark b, maximum distance, int samples);
+  //jr.fill("ambient occlusion", bright r, g, b, dark r, g, b, maximum distance, int samples);
   jr.fill("ambient_occlusion", 150, 255, 255, 0, 0, 255, 50, 16);
   sphere(13);
   translate(27, 0, 0);
@@ -164,7 +154,7 @@ void draw() {
   popMatrix();
 
   jr.endRecord(); //Make sure to end record.
-  jr.displayRendered(true); //Display rendered image if rendering is completed, and the argument is true.
+  jr.displayRendered(true); //Display rendered image if render is completed, and the argument is true.
 }
 
 void keyPressed() {
@@ -184,7 +174,7 @@ import joons.JoonsRenderer;
 JoonsRenderer jr;
 ArrayList<Float> boxes = new ArrayList<Float> ();
 
-//camera declarations
+//Camera Setting.
 float eyeX = 0;
 float eyeY = 120;
 float eyeZ = 80;
@@ -206,7 +196,7 @@ void setup() {
   jr.setSizeMultiplier(1);
   jr.setAA(0, 2, 4); //setAA(minAA, maxAA, AASamples), increase AASamples to increase blur fidelity.
   jr.setCaustics(20);
-  jr.setDOF(130, 3); //setDOF(focusDepth, lensRadius), bigger the lens radius, the blurrier the out-of-focus objects.
+  jr.setDOF(130, 3); //setDOF(focusDepth, lensRadius), bigger the lens radius, the blurrier the unfocused objects.
 
   for (int i=0; i<200; i++) {
     boxes.add(random(150)-75);
@@ -216,13 +206,13 @@ void setup() {
 }
 
 void draw() {
-  jr.beginRecord(); //Make sure to include methods you want rendered.
+  jr.beginRecord(); //Make sure to include things you want rendered.
 
   jr.background(0);
   camera(eyeX, eyeY, eyeZ, centerX, centerY, centerZ, upX, upY, upZ);
   perspective(fov, aspect, zNear, zFar);
 
-  //floor
+  //Floor.
   jr.fill("diffuse", 100, 100, 100);
   int w=10000;
   beginShape(QUADS);
@@ -232,7 +222,7 @@ void draw() {
   vertex(w, w, 0);
   endShape();
 
-  //lighting
+  //Lighting.
   jr.fill("light", 30, 30, 30, 64);
   int z = 50;
   beginShape(QUADS);
@@ -242,7 +232,7 @@ void draw() {
   vertex(z, -z, 150);
   endShape();
 
-  //random boxes
+  //Random Boxes.
   jr.fill("diffuse", 255, 255, 255);
   for (int i=0; i<boxes.size()/3; i++) {
     translate(boxes.get(i*3), boxes.get(i*3+1), boxes.get(i*3+2));
@@ -260,7 +250,7 @@ void draw() {
   endShape();
 
   jr.endRecord(); //Make sure to end record.
-  jr.displayRendered(true); //Display rendered image if rendering is completed, and the argument is true.
+  jr.displayRendered(true); //Display rendered image if render is completed, and the argument is true.
 }
 
 void keyPressed() {
@@ -278,7 +268,7 @@ import joons.JoonsRenderer;
 
 JoonsRenderer jr;
 
-//camera declarations
+//Camera Setting.
 float eyeX = 0;
 float eyeY = 0;
 float eyeZ = 120;
@@ -303,27 +293,27 @@ void setup() {
 }
 
 void draw() {
-  jr.render(); //The draw() loop right after this method is called is rendered.
-  jr.beginRecord(); //Make sure to include methods you want rendered.
+  jr.render(); //The draw() loop that comes right after this method is called is rendered.
+  jr.beginRecord(); //Make sure to include things you want rendered.
 
   camera(eyeX, eyeY, eyeZ, centerX, centerY, centerZ, upX, upY, upZ);
   perspective(fov, aspect, zNear, zFar);
 
-  jr.cornellBox(100, 100, 100); //cornellBox(width, height, depth);
+  jr.background("cornell_box", 100, 100, 100); //Cornell Box: width, height, depth.
   jr.background("gi_ambient_occlusion"); //Global illumination.
 
-  //sun
+  //Sun.
   translate(0, -15, 0);
   jr.fill("light", 1, 60, 60);
   sphere(5);
 
-  //planet, revolving at +3 degrees per frame.
+  //Planet, revolving at +3 degrees per frame.
   translate(r*cos(i*3*2*PI/360f), 0, r*sin(i*3*2*PI/360f));
   jr.fill("mirror");
   sphere(5);
 
   jr.endRecord(); //Make sure to end record.
-  jr.displayRendered(true); //Display rendered image if rendering is completed, and the argument is true.
+  jr.displayRendered(true); //Display rendered image if render is completed, and the argument is true.
 
   if (i < 10) fileName = "00"+i;
   if (i >= 10 && i < 100) fileName = "0"+i;
@@ -331,6 +321,6 @@ void draw() {
   saveFrame(fileName+".PNG");
 
   i++;
-  if (i == 120) exit();
+  if (i == 5) exit();
 }
 ```
