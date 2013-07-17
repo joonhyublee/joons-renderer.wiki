@@ -12,5 +12,7 @@ Tutorial: Background**
 * `jr.background("gi_instant", int samples, int sets, float c, float biasSamples)`
 
 ## Global Illumination - Ambient Occlusion
+* `jr.background("gi_ambient_occlusion")`
+* `jr.background("gi_ambient_occlusion", float bright r, g, b, dark r, g, b, float maxDist, int samples)`
 
 ## Cornell Box
