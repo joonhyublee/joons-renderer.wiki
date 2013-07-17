@@ -43,6 +43,6 @@ Your contribution is highly appreciated!
 * [Processing Source](https://github.com/processing/processing)
 * [Sunflow](http://sunflow.sourceforge.net/index.php?pg=gall)
 * [Sunflow Wiki](http://sfwiki.geneome.net/index.php5?title=Main_Page)
-* [Monkstone's version of Sunflow 0.07.3](https://github.com/monkstone/sunflow)
+* [Monkstone's flavor of Sunflow 0.07.3](https://github.com/monkstone/sunflow)
 
 **[^ top](#top)**
