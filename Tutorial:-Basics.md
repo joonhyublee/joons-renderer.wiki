@@ -65,6 +65,7 @@ void keyPressed() {
 }
 ```
 **[^ top](#top)**
+
 <a name="Create Renderer"/>
 ## Create Renderer
 This declaration should be outside `setup()` and `draw()`, so that it can be referenced from anywhere.
@@ -87,6 +88,7 @@ You can use [image setting](https://github.com/joonhyublee/joons-renderer/wiki/T
   jr.setCaustics(1);
 ```
 **[^ top](#top)**
+
 <a name="Camera Setting"/>
 ## Camera Setting
 ```java
@@ -135,6 +137,7 @@ which are Processing methods for [perspective](http://processing.org/reference/p
 ```
 Use Processing's 3D methods like `box()` and `sphere()` as usual, but use `jr.background()`, `jr.fill()` and others related to rendering in reference to the `JoonsRenderer` you created.  
 **[^ top](#top)**
+
 <a name="Render"/>
 ## Render
 Simply use:
