@@ -91,7 +91,8 @@ Typically you won't need to change them. Learn more about [trace depths.](http:/
 ## Depth of Field
 * `jr.setDOF(float focusDepth, float lensRadius)`
 
-Without depth of field enabled, everything is focused by default.  Use [**"bucket"** sampler](#Sampler), and change [**AASamples**](#Anti Aliasing) to determine render quality. **focusDepth** is focal distance as measured from camera.  
+Without depth of field enabled, everything is focused by default.  
+Use [**"bucket"** sampler](#Sampler), and change [**AASamples**](#Anti Aliasing) to determine render quality. **focusDepth** is focal distance as measured from camera.  
 Bigger the **lensRadius**, which can be **.. 0.1, 0.5, 1, 2, 5, 10 ..** and so on, blurrier the image.  
 
 _Left: **lensRadius** of **5**, Right: **10**._  
