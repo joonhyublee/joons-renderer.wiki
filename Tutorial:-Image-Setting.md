@@ -30,6 +30,7 @@ void setup() {
 Sets size of output PNG file as a multiple of sketch size.  
 **multiplier** can be **.. 0.1, 0.5, 1, 2 ..** and so on.  
 **[^ top](#top)**
+
 <a name="Sampler"/>
 ## Sampler
 * `jr.setSampler(String sampler)`
@@ -41,6 +42,7 @@ _Left: **"ipr"**, Right: **"bucket"**._
 ![](https://lh5.googleusercontent.com/-DXhVsd1qi1w/Uccxuvq9TcI/AAAAAAAACss/7j92w13IWmk/w400-h300-no/Sampler1.png)
 ![](https://lh3.googleusercontent.com/-Wr-uV7VBQUc/UccxuwkOBjI/AAAAAAAACsw/ilj2iAQiqqs/w400-h300-no/sampler2.png)  
 **[^ top](#top)**
+
 <a name="Anti Aliasing"/>
 ## Anti Aliasing
 * `jr.setAA(int aaMin, int aaMax)`  
@@ -62,6 +64,7 @@ _From left to right, **aaSamples** of **1, 2, 4, 8.**_
 ![](https://lh6.googleusercontent.com/-PPwS8zi_bZE/Uccg9nG0xAI/AAAAAAAACrE/Gsr7VjFrLtE/w400-h300-no/AA4.png)
 ![](https://lh3.googleusercontent.com/-PRyX46Fs-Ms/Uccg-LWduJI/AAAAAAAACrY/zaqCZL2IelQ/w400-h300-no/AA5.png)  
 **[^ top](#top)**
+
 <a name="Caustics"/>
 ## Caustics
 * `jr.setCaustics(int emitInMillions)`
@@ -86,12 +89,14 @@ _Left: insufficient, Right: sufficient **gather**._
 Learn more about [caustics.](http://sfwiki.geneome.net/index.php5?title=Shaders#Caustics)  
 **[^ top](#top)**
 <a name="Trace Depths"/>
+
 ## Trace Depths
 * `jr.setTraceDepths(int diff, int refl, int refr)`
 
 Sets number of diffusive, reflective and refractive bounces of light. By default: **diff** is **2**; **refl** is **4**; and **refr** is **4**.  
 Learn more about [trace depths.](http://sfwiki.geneome.net/index.php5?title=Shaders#Trace_Depths)  
 **[^ top](#top)**
+
 <a name="Depth of Field"/>
 ## Depth of Field
 * `jr.setDOF(float focalDistance, float lensRadius)`
