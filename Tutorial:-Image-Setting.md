@@ -27,8 +27,8 @@ void setup() {
 * `jr.setSizeMultiplier(int multiplier)`
 
 Sets size of output PNG file as a multiple of sketch size.  
-**multiplier** can be **.. 0.1, 0.5, 1, 2 ..** and so on.
-
+**multiplier** can be **.. 0.1, 0.5, 1, 2 ..** and so on.  
+**[^ top](#top)**
 <a name="Sampler"/>
 ## Sampler
 * `jr.setSampler(String sampler)`
@@ -38,8 +38,8 @@ Use **"ipr"** for crisp & pixelated image, and **"bucket"** for [anti aliasing](
 
 _Left: **"ipr"**, Right: **"bucket"**._  
 ![](https://lh5.googleusercontent.com/-DXhVsd1qi1w/Uccxuvq9TcI/AAAAAAAACss/7j92w13IWmk/w400-h300-no/Sampler1.png)
-![](https://lh3.googleusercontent.com/-Wr-uV7VBQUc/UccxuwkOBjI/AAAAAAAACsw/ilj2iAQiqqs/w400-h300-no/sampler2.png)
-
+![](https://lh3.googleusercontent.com/-Wr-uV7VBQUc/UccxuwkOBjI/AAAAAAAACsw/ilj2iAQiqqs/w400-h300-no/sampler2.png)  
+**[^ top](#top)**
 <a name="Anti Aliasing"/>
 ## Anti Aliasing
 * `jr.setAA(int aaMin, int aaMax)`  
@@ -59,8 +59,8 @@ _From left to right, **aaSamples** of **1, 2, 4, 8.**_
 ![](https://lh5.googleusercontent.com/-PKmFXfVZivY/Uccg9ppVsyI/AAAAAAAACrU/DM2z5n4Y6mA/w400-h300-no/AA3.png)
 ![](https://lh3.googleusercontent.com/-TTMYoFH71hc/Uccg9dOMMiI/AAAAAAAACrM/7FpLggJMIBc/w400-h300-no/AA3-2.png)
 ![](https://lh6.googleusercontent.com/-PPwS8zi_bZE/Uccg9nG0xAI/AAAAAAAACrE/Gsr7VjFrLtE/w400-h300-no/AA4.png)
-![](https://lh3.googleusercontent.com/-PRyX46Fs-Ms/Uccg-LWduJI/AAAAAAAACrY/zaqCZL2IelQ/w400-h300-no/AA5.png)
-
+![](https://lh3.googleusercontent.com/-PRyX46Fs-Ms/Uccg-LWduJI/AAAAAAAACrY/zaqCZL2IelQ/w400-h300-no/AA5.png)  
+**[^ top](#top)**
 <a name="Caustics"/>
 ## Caustics
 * `jr.setCaustics(int emitInMillions)`
@@ -82,15 +82,15 @@ _Left: insufficient, Right: sufficient **gather**._
 ![](https://lh3.googleusercontent.com/-bSj2bz-y9MI/UeYPV7VRAAI/AAAAAAAAC6w/h-tNpCkwJ2Q/w400-h300-no/sufficient+gather.png)
 
 **radius** determines size of arbitrary spheres from which photons are gathered. It is **0.5** by default.  
-Learn more about [caustics.](http://sfwiki.geneome.net/index.php5?title=Shaders#Caustics)
-
+Learn more about [caustics.](http://sfwiki.geneome.net/index.php5?title=Shaders#Caustics)  
+**[^ top](#top)**
 <a name="Trace Depths"/>
 ## Trace Depths
 * `jr.setTraceDepths(int diff, int refl, int refr)`
 
 Sets number of diffusive, reflective and refractive bounces of light. By default: **diff** is **2**; **refl** is **4**; and **refr** is **4**.  
-Learn more about [trace depths.](http://sfwiki.geneome.net/index.php5?title=Shaders#Trace_Depths)
-
+Learn more about [trace depths.](http://sfwiki.geneome.net/index.php5?title=Shaders#Trace_Depths)  
+**[^ top](#top)**
 <a name="Depth of Field"/>
 ## Depth of Field
 * `jr.setDOF(float focalDistance, float lensRadius)`
@@ -102,3 +102,5 @@ Bigger the **lensRadius**, which can be **.. 0.1, 0.5, 1, 2, 5, 10 ..** and so o
 _Left: **lensRadius** of **5**, Right: **10**._  
 ![](https://lh6.googleusercontent.com/-2JL_fHU-B_o/UccnZWY7lAI/AAAAAAAACsM/CU8w66HlyjU/w400-h300-no/DOF1.png)
 ![](https://lh5.googleusercontent.com/-qMO5VOTtKLU/UccnZnxdlVI/AAAAAAAACsQ/BoroRlbiRU8/w400-h300-no/DOF2.png)
+
+**[^ top](#top)**
