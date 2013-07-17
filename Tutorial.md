@@ -18,3 +18,11 @@ Tutorial**
 
 * **[Background](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Background)**
 * **[Fill](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Fill)**
+ * [Light](#Light)
+ * [Constant](#Constant)
+ * [Diffuse](#Diffuse)
+ * [Shiny](#Shiny)
+ * [Mirror](#Mirror)
+ * [Glass](#Glass)
+ * [Phong](#Phong)
+ * [Ambient Occlusion](#Ambient Occlusion)
