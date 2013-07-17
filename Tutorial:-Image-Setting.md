@@ -65,9 +65,11 @@ _From left to right, **AASamples** of **1, 2, 4, 8.**_
 Caustics determine quality of reflected and refracted light projected onto surfaces.  
 **emitInMillions** is number of photons used in millions, and can be **.. 1, 2, 10, 30 ..** and so on.
 
-**gather** determines the way photons are gathered, processed and rendered. Low **gather** sometimes causes burning.  
-It should be around **50 + 10 * emitInMillions**, but try bigger numbers if burning persists.  
-**radius** determines the size of photon gathering area. **0.5** should do.
+**gather** is number of photons gathered for rendering. Low **gather** sometimes causes burning.  
+It should be around **50 + 10 * emitInMillions**, but try bigger if burning persists.  
+
+**radius** determines size of spheres from which photons are gathered. **0.5** should do.  
+Learn more about **[caustics.](http://sfwiki.geneome.net/index.php5?title=Shaders#Caustics)**
 
 <a name="Trace Depth"/>
 ## Trace Depth
