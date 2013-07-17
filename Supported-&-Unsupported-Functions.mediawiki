@@ -8,20 +8,20 @@
 |rowspan="4" align="center"|'''''<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial#wiki-Image%20Setting">Interface</a>'''''
 |''Begin Record''
 |align="center"|<code>beginRecord()</code>
-|Set output image size as a multiple of sketch size.
+|Include things to be rendered.
 |-
 |''End Record''
 |align="center"|<code>endRecord()</code>
-|Choose between "ipr" and "bucket" rendering samplers.
+|Include things to be rendered.
 |-
 |''Render''
 |align="center"|<code>render()</code>
-|Settings for adaptive anti-aliasing.
+|The 'draw()' loop that comes right after is rendered.
 |-
 |-
 |''Display''
 |align="center"|<code>displayRendered()</code>
-|Settings for adaptive anti-aliasing.
+|Displays the rendered result.
 |-
 |rowspan="6" align="center"|'''''<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial#wiki-Image%20Setting">Image Setting</a>'''''
 |''Resolution''
