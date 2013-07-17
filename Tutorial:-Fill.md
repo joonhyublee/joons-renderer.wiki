@@ -22,6 +22,9 @@ Tutorial: Fill**
 * `jr.fill("glass", float R, G, B, float indexOfRefraction, float absorptionDistance, float apsorption R, G, B)`
 
 ## Phong
+* `jr.fill("float", float diffuse R, G, B)`
+* `jr.fill("float", float diffuse R, G, B, float specular R, G, B)`
+* `jr.fill("float", float diffuse R, G, B, float specular R, G, B, float specularityHardness, float reflectionBluriness)`
 
 ## Ambient Occlusion
 
