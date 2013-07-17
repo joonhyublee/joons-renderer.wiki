@@ -14,8 +14,12 @@ Tutorial: Fill**
 * `jr.fill("shiny", float R, G, B, float shininess)`
 
 ## Mirror
+* `jr.fill("mirror", float R, G, B)`
 
 ## Glass
+* `jr.fill("glass", float R, G, B)`
+* `jr.fill("glass", float R, G, B, float indexOfRefraction)`
+* `jr.fill("glass", float R, G, B, float indexOfRefraction, float absorptionDistance, float apsorption R, G, B)`
 
 ## Phong
 
