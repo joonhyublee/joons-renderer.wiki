@@ -29,7 +29,7 @@ void setup() {
   jr = new JoonsRenderer(this);
 }
 ```
-You can use **[Image Setting](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting)** methods here.
+You can use [Image Setting](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting) methods here.
 ```java
   jr = new JoonsRenderer(this);
   jr.setSizeMultiplier(1);
@@ -72,7 +72,7 @@ which are Processing methods for [perspective](http://processing.org/reference/p
   camera(eyeX, eyeY, eyeZ, centerX, centerY, centerZ, upX, upY, upZ);
   perspective(fov, aspect, zNear, zFar);
 
-  jr.cornellBox(100, 100, 100);
+  jr.background("cornell_box", 100, 100, 100);
   jr.background("gi_instant");
 
   translate(0,10,-10);
