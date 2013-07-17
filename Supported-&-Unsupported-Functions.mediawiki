@@ -46,7 +46,7 @@
 |-
 |<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting#wiki-Depth%20of%20Field">''Depth of Field''</a>
 |align="center"|<code>setDOF(..)</code>
-|Focusing and out-focusing effect.
+|Focusing and unfocusing effect.
 |-
 |rowspan="8" align="center"|'''''Fill'''''
 |''Light''
