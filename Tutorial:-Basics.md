@@ -1,5 +1,5 @@
 <a name="top">
-**[< Move to Tutorial](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial)**
+**[< go to Tutorial](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial)**
 * [Basic Example](#Basic Example)
 * [Create Renderer](#Create Renderer)
 * [Camera Setting](#Camera Setting)
