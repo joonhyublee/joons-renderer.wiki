@@ -9,6 +9,7 @@ Tutorial: Image Setting**
 * [Trace Depths](#Trace Depths)
 * [Depth of Field](#Depth of Field)
 
+Image setting code block may look like:
 ```java
 import joons.JoonsRenderer;
 JoonsRenderer jr;
