@@ -6,7 +6,7 @@ Tutorial: Fill**
 ## Constant
 * `jr.fill("constant", float R, G, B)`
 
-**[^top](#top)**
+**[^ top](#top)**
 
 ## Diffuse
 * `jr.fill("diffuse", float R, G, B)`
