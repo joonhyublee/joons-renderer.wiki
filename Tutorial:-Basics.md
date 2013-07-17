@@ -148,5 +148,6 @@ jr.displayRendered(true);
 ```
 This displays the rendered result if:
 * render was completed at least once, and 
-* **displaySwitch** is **true**.  
+* **displaySwitch** is **true**.
+
 **[^ go to top](#top)**
