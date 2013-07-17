@@ -16,4 +16,5 @@ Tutorial**
  * [Trace Depths](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting#wiki-Trace%20Depths)
  * [Depth of Field](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting#wiki-Depth%20of%20Field)
 
+* **[Fill](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Background)**
 * **[Fill](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Fill)**
