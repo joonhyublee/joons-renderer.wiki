@@ -100,7 +100,7 @@ float aspect = 4/3f;
 float zNear = 5;
 float zFar = 10000;
 ```
-These are the numbers needed for:
+These are numbers needed for:
 ```java
   camera(eyeX, eyeY, eyeZ, centerX, centerY, centerZ, upX, upY, upZ);
   perspective(fov, aspect, zNear, zFar);
