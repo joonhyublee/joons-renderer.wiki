@@ -1,4 +1,4 @@
-'''[https://github.com/joonhyublee/joons-renderer/wiki Home] > Supported & Unsupported Functions'''
+'''<a href="https://github.com/joonhyublee/joons-renderer/wiki"> Home </a> > Supported & Unsupported Functions'''
 
 == Supported ==
 {| class="wikitable"
