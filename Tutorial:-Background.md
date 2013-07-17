@@ -13,15 +13,21 @@ Tutorial: Background**
 * `jr.background(float gray)`
 * `jr.background(float r, g, b)`
 
+**[^ top](#top)**
+
 <a name="Global Illumination - Instant"/>
 ## Global Illumination - Instant
 * `jr.background("gi_instant")`
 * `jr.background("gi_instant", int samples, int sets, float c, float biasSamples)`
 
+**[^ top](#top)**
+
 <a name="Global Illumination - Ambient Occlusion"/>
 ## Global Illumination - Ambient Occlusion
 * `jr.background("gi_ambient_occlusion")`
 * `jr.background("gi_ambient_occlusion", float bright r, g, b, dark r, g, b, float maxDist, int samples)`
+
+**[^ top](#top)**
 
 <a name="Cornell Box"/>
 ## Cornell Box
@@ -29,3 +35,5 @@ Tutorial: Background**
 * `jr.background("cornell_box", float width, height, depth, radiance R, G, B, int samples)`
 * `jr.background("cornell_box", float width, height, depth, radiance R, G, B, int samples, left R, G, B,`
 `right R, G, B, back R, G, B, top R, G, B, bottom R, G, B)`
+
+**[^ top](#top)**
