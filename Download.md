@@ -6,6 +6,9 @@
 
 [102]: https://googledrive.com/host/0B0PZaIELbMjpOUY4S1lCSDJzd3c/joons102.zip
 
+**v1.02**
+- Changed names of some methods and parameters. (Jul 17, 2013)
+
 **v1.01**
 - Removed unnecessary methods from JRImagePanel. (Jul 1, 2013)
 - Removed bokeh shape function, use only setDOF(focusDistance, lensRadius). (Jul 1, 2013)
