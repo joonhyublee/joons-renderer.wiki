@@ -42,7 +42,7 @@
 |-
 |<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting#wiki-Trace%20Depths">''Trace Depths''</a>
 |align="center"|<code>SetTraceDepths(..)</code>
-|Set diffraction, reflection, refraction of light.
+|Set diffraction, reflection, refraction depths.
 |-
 |<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting#wiki-Depth%20of%20Field">''Depth of Field''</a>
 |align="center"|<code>setDOF(..)</code>
