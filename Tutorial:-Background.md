@@ -7,6 +7,8 @@ Tutorial: Background**
 * ```jr.background(float gray)```
 * ```jr.background(float r, g, b)```
 
-## Global Illumination
+## Global Illumination - Instant
+
+## Global Illumination - Ambient Occlusion
 
 ## Cornell Box
