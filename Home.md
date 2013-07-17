@@ -14,7 +14,11 @@ _Left: Original [Processing](http://processing.org) sketch, Right: Rendered usin
 
 Code as usual in [Processing](http://processing.org), and make small & simple additions to render it realistically:
 ```java
-fill("glass");
+JoonsRenderer jr;
+```
+...
+```java
+jr.fill("glass");
 sphere(15);
 ```
 **joons-renderer** reads geometry from [Processing](http://processing.org), applies [Sunflow](http://sunflow.sourceforge.net/index.php?pg=gall) ray-tracer engine to it,  
