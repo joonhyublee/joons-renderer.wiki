@@ -6,7 +6,7 @@
 !Detail
 |-
 |rowspan="4" align="center"|'''''<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics">Basics</a>'''''
-|''Begin Record''
+|<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics#wiki-Stuff%20to%20be%20Rendered">''Begin Record''</a>
 |align="center"|<code>beginRecord()</code>
 |Include things to be rendered.
 |-
