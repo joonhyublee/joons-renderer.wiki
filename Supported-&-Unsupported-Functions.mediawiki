@@ -98,7 +98,7 @@
 |align="center"|<code>background()</code>
 |Loads a cornell box, a quick & useful lighting condition.
 |-
-|rowspan="4" align="center"| '''''Primitive'''''
+|rowspan="4" align="center"| '''''Geometry'''''
 |''Box''
 |align="center"|<code>box()</code>
 |Box with outward positive normals.
@@ -136,7 +136,7 @@ Your contribution is highly appreciated!
 '''''Global Illumination'''''
 * Fake ambient occlusion GI
 
-'''''Primitive'''''
+'''''Geometry'''''
 * Particles ''(substitute for small & numerous spheres?)''
 
 '''''Modifier'''''
