@@ -13,7 +13,52 @@ _Before_
 _After_  
 ![Basic exmaple after](https://lh3.googleusercontent.com/-HYIzTDxz2Rs/Uca_sGrX7OI/AAAAAAAACnM/wXTVoFpZZtU/w800-h600-no/rendered.png)
 ```java
-Temporarily removed.
+import joons.JoonsRenderer;
+
+JoonsRenderer jr;
+
+//Camera Setting.
+float eyeX = 0;
+float eyeY = 0;
+float eyeZ = 120;
+float centerX = 0;
+float centerY = 0;
+float centerZ = -1;
+float upX = 0;
+float upY = 1;
+float upZ = 0;
+float fov = PI / 4; 
+float aspect = 4/3f;  
+float zNear = 5;
+float zFar = 10000;
+
+void setup() {
+  size(800, 600, P3D);
+  jr = new JoonsRenderer(this);
+}
+
+void draw() {
+  jr.beginRecord(); //Make sure to include things you want rendered.
+
+  camera(eyeX, eyeY, eyeZ, centerX, centerY, centerZ, upX, upY, upZ);
+  perspective(fov, aspect, zNear, zFar);
+
+  jr.background("cornell_box", 100, 100, 100); //Cornell Box: width, height, depth.
+  jr.background("gi_instant"); //Global illumination.
+
+  translate(0,10,-10);
+  rotateY(-PI/8);
+  rotateX(-PI/8);
+  jr.fill("diffuse", 255, 255, 255);
+  box(20);
+
+  jr.endRecord(); //Make sure to end record.
+  jr.displayRendered(true); //Display rendered image if render is completed, and the argument is true.
+}
+
+void keyPressed() {
+  if (key == 'r' || key == 'R') jr.render(); //Press 'r' key to start rendering.
+}
 ```
 
 <a name="Create Renderer"/>
