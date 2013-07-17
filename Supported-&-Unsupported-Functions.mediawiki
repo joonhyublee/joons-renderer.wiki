@@ -10,16 +10,16 @@
 |align="center"|<code>beginRecord()</code>
 |Include things to be rendered.
 |-
-|''End Record''
+|<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics#wiki-Stuff%20to%20be%20Rendered">''End Record''</a>
 |align="center"|<code>endRecord()</code>
 |Include things to be rendered.
 |-
-|''Render''
+|<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics#wiki-Render">''Render''</a>
 |align="center"|<code>render()</code>
 |The <code>draw()</code> loop that comes right after is rendered.
 |-
 |-
-|''Display''
+|<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics#wiki-Display%20Rendered%20Image">''Display''</a>
 |align="center"|<code>displayRendered()</code>
 |Displays the rendered result.
 |-
