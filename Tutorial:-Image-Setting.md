@@ -65,6 +65,18 @@ _From left to right, **AASamples** of **1, 2, 4, 8.**_
 Caustics determine quality of reflected and refracted light projected onto surfaces.  
 **emitInMillions** is number of photons used in millions, and can be **.. 1, 2, 10, 30 ..** and so on.
 
+_Left: **emitInMillions** of **1**, Right: **10**._
+![](https://lh3.googleusercontent.com/-kpYs1E5mrJo/UeYPVcwlHdI/AAAAAAAAC6g/SMX_vLAkc7I/w400-h300-no/emit1.png)
+![](https://lh4.googleusercontent.com/-S6pCGATk5Ik/UeYPVU5askI/AAAAAAAAC6k/j7rbGeBM3EY/w400-h300-no/emit10.png)
+
+**gather** is number of photons gathered for rendering. Low **gather** sometimes causes burning.  
+It should be around **50 + 10 * emitInMillions**, but try bigger if burning persists.
+
+_Left: insufficient, Right: sufficient **gather**._
+
+![](https://lh6.googleusercontent.com/-1QCL4ZZ8Qvs/UeYPVXbi5PI/AAAAAAAAC6o/LHqq2xKN_mM/w400-h300-no/low+gather.png)
+![](https://lh3.googleusercontent.com/-bSj2bz-y9MI/UeYPV7VRAAI/AAAAAAAAC6w/h-tNpCkwJ2Q/w400-h300-no/sufficient+gather.png)
+
 **gather** is number of photons gathered for rendering. Low **gather** sometimes causes burning.  
 It should be around **50 + 10 * emitInMillions**, but try bigger if burning persists.  
 
