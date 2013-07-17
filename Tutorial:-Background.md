@@ -12,11 +12,15 @@ JoonsRenderer jr;
 ```java
 void draw() {
   jr.beginRecord();
-...
+
+  ...
+
   jr.background(150, 150, 200);
   jr.background("cornell_box", 100, 100, 100);
   jr.background("gi_instant");
-...
+
+  ...
+
   jr.endRecord();
   jr.displayRendered(true);
 }
