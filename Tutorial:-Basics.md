@@ -1,5 +1,5 @@
 <a name="top">
-**[< Go to Tutorial](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial)**
+**[< go to Tutorial](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial)**
 * [Basic Example](#Basic Example)
 * [Create Renderer](#Create Renderer)
 * [Camera Setting](#Camera Setting)
@@ -62,7 +62,7 @@ void keyPressed() {
   if (key == 'r' || key == 'R') jr.render(); //Press 'r' key to start rendering.
 }
 ```
-
+**[< go to top](#top)**
 <a name="Create Renderer"/>
 ## Create Renderer
 This declaration should be outside `setup()` and `draw()`, so that it can be referenced from anywhere.
