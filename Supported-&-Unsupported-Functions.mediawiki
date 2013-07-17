@@ -16,7 +16,7 @@
 |-
 |''Render''
 |align="center"|<code>render()</code>
-|The 'draw()' loop that comes right after is rendered.
+|The `draw()` loop that comes right after is rendered.
 |-
 |-
 |''Display''
