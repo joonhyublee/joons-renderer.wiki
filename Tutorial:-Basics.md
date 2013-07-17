@@ -1,4 +1,4 @@
-[< Back to Tutorial](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial)
+**[Back to Tutorial Main Page](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial)**
 * [Basic Example](#Basic Example)
 * [Create Renderer](#Create Renderer)
 * [Camera Setting](#Camera Setting)
