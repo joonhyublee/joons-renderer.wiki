@@ -102,7 +102,7 @@ Learn more about [trace depths.](http://sfwiki.geneome.net/index.php5?title=Shad
 * `jr.setDOF(float focalDistance, float lensRadius)`
 
 Without depth of field enabled, everything is focused by default.  
-Use [**"bucket"** sampler](#Sampler), and change [**AASamples**](#Anti Aliasing) to determine render quality. **focalDistance** is measured from camera.  
+Use [**"bucket"** sampler](#Sampler), and change [**aaSamples**](#Anti Aliasing) to determine render quality. **focalDistance** is measured from camera.  
 Bigger the **lensRadius**, which can be **.. 0.1, 0.5, 1, 2, 5, 10 ..** and so on, blurrier the image.  
 
 _Left: **lensRadius** of **5**, Right: **10**._  
