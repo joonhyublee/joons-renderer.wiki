@@ -4,6 +4,8 @@
 Tutorial: Background**
 
 ## Background Color
+* ```jr.background(float gray)```
+* ```jr.background(float r, g, b)```
 
 ## Global Illumination
 
