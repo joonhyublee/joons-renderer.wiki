@@ -2,7 +2,7 @@
 * [Sampler](#Sampler)
 * [Anti Aliasing](#Anti Aliasing)
 * [Caustics](#Caustics)
-* [Trace Depth](#Trace Depth)
+* [Trace Depths](#Trace Depths)
 * [Depth of Field](#Depth of Field)
 
 ```java
@@ -60,6 +60,7 @@ _From left to right, **AASamples** of **1, 2, 4, 8.**_
 <a name="Caustics"/>
 ## Caustics
 * `jr.setCaustics(int emitInMillions)`
+* `jr.setCaustics(int emitInMillions, int gather)`
 * `jr.setCaustics(int emitInMillions, int gather, float radius)`
 
 Caustics determine quality of reflected and refracted light projected onto surfaces.  
@@ -79,8 +80,12 @@ _Left: insufficient, Right: sufficient **gather**._
 **radius** determines size of arbitrary spheres from which photons are gathered. It is **0.5** by default.  
 Learn more about **[caustics.](http://sfwiki.geneome.net/index.php5?title=Shaders#Caustics)**
 
-<a name="Trace Depth"/>
-## Trace Depth
+<a name="Trace Depths"/>
+## Trace Depths
+* `jr.setCaustics(int diff, int refl, int refr)`
+
+Sets diffusive bounces, reflection and refraction properties. By default, *diff* is **1**, **refl** is **4** and **refr** is **4**.
+Typically you won't need to change them. Learn more about **[trace depths](http://sfwiki.geneome.net/index.php5?title=Shaders#Trace_Depths)**.
 
 <a name="Depth of Field"/>
 ## Depth of Field (DOF)
