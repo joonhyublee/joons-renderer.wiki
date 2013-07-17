@@ -40,8 +40,8 @@
 |align="center"|<code>setCaustics()</code>
 |Settings for photons moving through glass materials.
 |-
-|''Trace Depth''
-|align="center"|<code>SetTraceDepth()</code>
+|''Trace Depths''
+|align="center"|<code>SetTraceDepths()</code>
 |Set diffraction, reflection, refraction of light.
 |-
 |''Depth of Field''
