@@ -1,10 +1,10 @@
 |Date|Version|Link|
 |:-:|:-:|:-:|
-|Jun 23, 2013|v0.99|[Download][99]|
+|Jul 17, 2013|v1.02|[Download][102]|
+|Jun 23, 2013|v0.99|
 |Jun 20, 2013|v0.98|
 
-[99]: https://googledrive.com/host/0B0PZaIELbMjpOUY4S1lCSDJzd3c/joons_099.zip
-[98]: https://googledrive.com/host/0B0PZaIELbMjpOUY4S1lCSDJzd3c/joons_098.zip
+[102]: https://googledrive.com/host/0B0PZaIELbMjpOUY4S1lCSDJzd3c/joons102.zip
 
 **v1.01**
 - Removed unnecessary methods from JRImagePanel. (Jul 1, 2013)
