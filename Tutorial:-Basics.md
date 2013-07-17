@@ -81,11 +81,14 @@ void setup() {
 ```
 You can use [image setting](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting) methods here (and elsewhere).
 ```java
+void setup() {
+  size(800, 600, P3D);
   jr = new JoonsRenderer(this);
   jr.setSizeMultiplier(1);
   jr.setSampler("bucket");
   jr.setAA(-2,0);
   jr.setCaustics(1);
+}
 ```
 **[^ top](#top)**
 
