@@ -25,7 +25,7 @@ Tutorial: Background**
 <a name="Global Illumination - Ambient Occlusion"/>
 ## Global Illumination - Ambient Occlusion
 * `jr.background("gi_ambient_occlusion")`
-* `jr.background("gi_ambient_occlusion", float bright r, g, b, dark r, g, b, float maxDist, int samples)`
+* `jr.background("gi_ambient_occlusion", float bright r, g, b, dark r, g, b, float maxDistance, int samples)`
 
 **[^ top](#top)**
 
