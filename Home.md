@@ -1,3 +1,4 @@
+<a name="top"/>
 ### joons-renderer brings Sunflow's ray-tracing to Processing.
 * **[Download](https://github.com/joonhyublee/joons-renderer/wiki/Download)**
 * **[Getting Started](https://github.com/joonhyublee/joons-renderer/wiki/Getting-Started)**
@@ -22,13 +23,15 @@ and returns the rendered image from the exact same viewpoint. It supports:
 * _Light_
 * _Depth-of-field_
 
-.. and more. Check out the full list of [supported & unsupported functions](https://github.com/joonhyublee/joons-renderer/wiki/Supported-&-Unsupported-Functions).
+.. and more. Check out the full list of [supported & unsupported functions](https://github.com/joonhyublee/joons-renderer/wiki/Supported-&-Unsupported-Functions).  
+**[^ top](#top)**
 
 ## License
 joons-renderer written by **Joon Hyub Lee**, joonhyub.lee@kaist.ac.kr.   
 Use & modify as you want.  
 The [source code is available](https://github.com/joonhyublee/joons-renderer) on GitHub.  
-Your contribution is highly appreciated!
+Your contribution is highly appreciated!  
+**[^ top](#top)**
 
 ## Reference
 * [Processing](http://processing.org)
@@ -38,12 +41,4 @@ Your contribution is highly appreciated!
 * [Sunflow Wiki](http://sfwiki.geneome.net/index.php5?title=Main_Page)
 * [Monkstone's version of Sunflow 0.07.3](https://github.com/monkstone/sunflow)
 
-<script>
-  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-
-  ga('create', 'UA-18368258-3', 'github.com');
-  ga('send', 'pageview');
-</script>
+**[^ top](#top)**
