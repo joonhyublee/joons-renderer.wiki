@@ -88,8 +88,8 @@ _Left: insufficient, Right: sufficient **gather**._
 **radius** determines size of arbitrary spheres from which photons are gathered. It is **0.5** by default.  
 Learn more about [caustics.](http://sfwiki.geneome.net/index.php5?title=Shaders#Caustics)  
 **[^ top](#top)**
-<a name="Trace Depths"/>
 
+<a name="Trace Depths"/>
 ## Trace Depths
 * `jr.setTraceDepths(int diff, int refl, int refr)`
 
