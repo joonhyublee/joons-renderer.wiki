@@ -13,7 +13,9 @@ Image setting code block may look like:
 ```java
 import joons.JoonsRenderer;
 JoonsRenderer jr;
-
+```
+...
+```java
 void setup() {
   size(800, 600, P3D);
   jr = new JoonsRenderer(this);
