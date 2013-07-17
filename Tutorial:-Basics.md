@@ -13,8 +13,8 @@ Tutorial: Basics**
 <a name="Basic Example"/>
 ## Basic Example
 _Left: Before, Right: After render_  
-![](https://lh3.googleusercontent.com/-9dIoLmyoXaA/Uca_rJxfWGI/AAAAAAAACnE/ACVNU_heHUg/w800-h600-no/captured.png)
-![](https://lh3.googleusercontent.com/-HYIzTDxz2Rs/Uca_sGrX7OI/AAAAAAAACnM/wXTVoFpZZtU/w800-h600-no/rendered.png)
+![](https://lh3.googleusercontent.com/-9dIoLmyoXaA/Uca_rJxfWGI/AAAAAAAACnE/ACVNU_heHUg/w400-h300-no/captured.png)
+![](https://lh3.googleusercontent.com/-HYIzTDxz2Rs/Uca_sGrX7OI/AAAAAAAACnM/wXTVoFpZZtU/w400-h300-no/rendered.png)
 ```java
 import joons.JoonsRenderer;
 
