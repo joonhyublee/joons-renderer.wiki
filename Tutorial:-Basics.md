@@ -108,7 +108,7 @@ These are numbers needed for:
   perspective(fov, aspect, zNear, zFar);
 ```
 which are Processing methods for [perspective](http://processing.org/reference/perspective_.html) and [camera](http://processing.org/reference/camera_.html). Use them anywhere, in any order.  
-**joons-renderer** will duplicate sketches as displayed by Processing.
+**joons-renderer** will duplicate sketches as displayed by Processing.  
 **[^ go to top](#top)**
 <a name="Stuff to be Rendered"/>
 ## Stuff to be Rendered
@@ -130,7 +130,7 @@ which are Processing methods for [perspective](http://processing.org/reference/p
 
   jr.endRecord();
 ```
-Use Processing's 3D methods like `box()` and `sphere()` as usual, but use `jr.background()`, `jr.fill()` and others related to rendering in reference to the `JoonsRenderer` you created.
+Use Processing's 3D methods like `box()` and `sphere()` as usual, but use `jr.background()`, `jr.fill()` and others related to rendering in reference to the `JoonsRenderer` you created.  
 **[^ go to top](#top)**
 <a name="Render"/>
 ## Render
@@ -138,7 +138,7 @@ Simply use:
 ```java
 jr.render();
 ```
-The `draw()` loop that comes right after this method is called is rendered.
+The `draw()` loop that comes right after this method is called is rendered.  
 **[^ go to top](#top)**
 <a name="Display Rendered Image"/>
 ## Display Rendered Image
@@ -148,4 +148,5 @@ jr.displayRendered(true);
 ```
 This displays the rendered result if:
 * render was completed at least once, and 
-* **displaySwitch** is **true**.
+* **displaySwitch** is **true**.  
+**[^ go to top](#top)**
