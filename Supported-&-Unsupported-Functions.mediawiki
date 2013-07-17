@@ -20,7 +20,7 @@
 |-
 |-
 |<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics#wiki-Display%20Rendered%20Image">''Display''</a>
-|align="center"|<code>displayRendered()</code>
+|align="center"|<code>displayRendered(..)</code>
 |Displays the rendered result.
 |-
 |rowspan="6" align="center"|'''''<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting">Image Setting</a>'''''
