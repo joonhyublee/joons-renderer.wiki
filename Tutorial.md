@@ -1,6 +1,6 @@
 **[Home](https://github.com/joonhyublee/joons-renderer/wiki) > 
 Tutorial**
-* [Basics](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics)
+* **[Basics](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics)**
  * [Basic Example](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics#wiki-Basic%20Example)
  * [Create Renderer](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics#wiki-Create%20Renderer)
  * [Camera Setting](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics#wiki-Camera%20Setting)
@@ -18,11 +18,11 @@ Tutorial**
 
 * **[Background](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Background)**
 * **[Fill](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Fill)**
- * [Light](#Light)
- * [Constant](#Constant)
- * [Diffuse](#Diffuse)
- * [Shiny](#Shiny)
- * [Mirror](#Mirror)
- * [Glass](#Glass)
- * [Phong](#Phong)
- * [Ambient Occlusion](#Ambient Occlusion)
+ * [Light](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Fill#wiki-Light)
+ * [Constant](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Fill#wiki-Constant)
+ * [Diffuse](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Fill#wiki-Diffuse)
+ * [Shiny](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Fill#wiki-Shiny)
+ * [Mirror](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Fill#wiki-Mirror)
+ * [Glass](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Fill#wiki-Glass)
+ * [Phong](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Fill#wiki-Phong)
+ * [Ambient Occlusion](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Fill#wiki-Ambient%20Occlusion)
