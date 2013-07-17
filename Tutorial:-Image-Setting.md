@@ -76,7 +76,7 @@ _Left: insufficient, Right: sufficient **gather**._
 ![](https://lh6.googleusercontent.com/-1QCL4ZZ8Qvs/UeYPVXbi5PI/AAAAAAAAC6o/LHqq2xKN_mM/w400-h300-no/low+gather.png)
 ![](https://lh3.googleusercontent.com/-bSj2bz-y9MI/UeYPV7VRAAI/AAAAAAAAC6w/h-tNpCkwJ2Q/w400-h300-no/sufficient+gather.png)
 
-**radius** determines size of spheres from which photons are gathered. **0.5** should do.  
+**radius** determines size of arbitrary spheres from which photons are gathered. It is **0.5** by default.  
 Learn more about **[caustics.](http://sfwiki.geneome.net/index.php5?title=Shaders#Caustics)**
 
 <a name="Trace Depth"/>
