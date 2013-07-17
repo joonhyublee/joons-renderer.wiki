@@ -7,8 +7,8 @@
 * [Render](#Render)
 * [Display Rendered Image](#Display Rendered Image)
 
-<a name="Basic Example"/>
 ## Basic Example
+<a name="Basic Example"/>
 _Before_  
 ![Basic example before](https://lh3.googleusercontent.com/-9dIoLmyoXaA/Uca_rJxfWGI/AAAAAAAACnE/ACVNU_heHUg/w800-h600-no/captured.png)
 
