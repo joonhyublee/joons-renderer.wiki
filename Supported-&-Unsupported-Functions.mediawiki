@@ -5,7 +5,7 @@
 !Method
 !Detail
 |-
-|rowspan="4" align="center"|'''''<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial#wiki-Image%20Setting">Interface</a>'''''
+|rowspan="4" align="center"|'''''<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics">Basic</a>'''''
 |''Begin Record''
 |align="center"|<code>beginRecord()</code>
 |Include things to be rendered.
