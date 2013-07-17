@@ -38,7 +38,7 @@
 |-
 |<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting#wiki-Caustics">''Caustics''</a>
 |align="center"|<code>setCaustics(..)</code>
-|Settings for photons moving through glass materials.
+|Settings for reflected and refracted light.
 |-
 |<a href="https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting#wiki-Trace%20Depths">''Trace Depths''</a>
 |align="center"|<code>SetTraceDepths(..)</code>
