@@ -101,6 +101,5 @@ Bigger the **lensRadius**, which can be **.. 0.1, 0.5, 1, 2, 5, 10 ..** and so o
 
 _Left: **lensRadius** of **5**, Right: **10**._  
 ![](https://lh6.googleusercontent.com/-2JL_fHU-B_o/UccnZWY7lAI/AAAAAAAACsM/CU8w66HlyjU/w400-h300-no/DOF1.png)
-![](https://lh5.googleusercontent.com/-qMO5VOTtKLU/UccnZnxdlVI/AAAAAAAACsQ/BoroRlbiRU8/w400-h300-no/DOF2.png)
-
+![](https://lh5.googleusercontent.com/-qMO5VOTtKLU/UccnZnxdlVI/AAAAAAAACsQ/BoroRlbiRU8/w400-h300-no/DOF2.png)  
 **[^ top](#top)**
