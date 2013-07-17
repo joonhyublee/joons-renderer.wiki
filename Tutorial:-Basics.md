@@ -62,7 +62,7 @@ void keyPressed() {
   if (key == 'r' || key == 'R') jr.render(); //Press 'r' key to start rendering.
 }
 ```
-**[< go to top](#top)**
+**[^ go to top](#top)**
 <a name="Create Renderer"/>
 ## Create Renderer
 This declaration should be outside `setup()` and `draw()`, so that it can be referenced from anywhere.
@@ -84,7 +84,7 @@ You can use [image setting](https://github.com/joonhyublee/joons-renderer/wiki/T
   jr.setAA(-2,0);
   jr.setCaustics(1);
 ```
-
+**[^ go to top](#top)**
 <a name="Camera Setting"/>
 ## Camera Setting
 ```java
@@ -109,7 +109,7 @@ These are numbers needed for:
 ```
 which are Processing methods for [perspective](http://processing.org/reference/perspective_.html) and [camera](http://processing.org/reference/camera_.html). Use them anywhere, in any order.  
 **joons-renderer** will duplicate sketches as displayed by Processing.
-
+**[^ go to top](#top)**
 <a name="Stuff to be Rendered"/>
 ## Stuff to be Rendered
 **joons-renderer** will only render geometry in between `jr.beginRecord()` and `jr.endRecord()` inside `draw()`.
@@ -131,7 +131,7 @@ which are Processing methods for [perspective](http://processing.org/reference/p
   jr.endRecord();
 ```
 Use Processing's 3D methods like `box()` and `sphere()` as usual, but use `jr.background()`, `jr.fill()` and others related to rendering in reference to the `JoonsRenderer` you created.
-
+**[^ go to top](#top)**
 <a name="Render"/>
 ## Render
 Simply use:
@@ -139,7 +139,7 @@ Simply use:
 jr.render();
 ```
 The `draw()` loop that comes right after this method is called is rendered.
-
+**[^ go to top](#top)**
 <a name="Display Rendered Image"/>
 ## Display Rendered Image
 Use `jr.displayRendered(boolean displaySwitch)` at the end of `draw()`:
