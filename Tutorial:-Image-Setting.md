@@ -1,6 +1,6 @@
 <a name="top"/>
-**[< Home](https://github.com/joonhyublee/joons-renderer/wiki) 
-[< Tutorial](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial)**
+**[Home](https://github.com/joonhyublee/joons-renderer/wiki) 
+[> Tutorial](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial)**
 * [Image Size](#Image Size)
 * [Sampler](#Sampler)
 * [Anti Aliasing](#Anti Aliasing)
