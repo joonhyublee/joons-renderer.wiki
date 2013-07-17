@@ -49,6 +49,10 @@
 |Focusing and out-focusing effect.
 |-
 |rowspan="8" align="center"|'''''Fill'''''
+|''Light''
+|align="center"|<code>fill()</code>
+|Fills positive normal side with light.
+|-
 |''Constant''
 |align="center"|<code>fill()</code>
 |Affected geometry is colored flat without shading.
@@ -76,10 +80,6 @@
 |''Ambient Occl. (Shader)''
 |align="center"|<code>fill()</code>
 |Ambient occlusion shading. Uuninfluenced by lightings.
-|-
-|''Light''
-|align="center"|<code>fill()</code>
-|Fills positive normal side with light.
 |-
 |rowspan="4" align="center"| '''''Background'''''
 |''Background Color''
