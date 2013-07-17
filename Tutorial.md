@@ -7,7 +7,6 @@ Tutorial**
  * [Stuff to be Rendered](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics#wiki-Stuff%20to%20be%20Rendered)
  * [Render](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics#wiki-Render)
  * [Display Rendered Image](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Basics#wiki-Display%20Rendered%20Image)
-
 * **[Image Setting](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting)**
  * [Image Size](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting#wiki-Image%20Size)
  * [Sampler](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting#wiki-Sampler)
@@ -15,3 +14,4 @@ Tutorial**
  * [Caustics](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting#wiki-Caustics)
  * [Trace Depths](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting#wiki-Trace%20Depths)
  * [Depth of Field](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting#wiki-Depth%20of%20Field)
+* **[Fill](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Fill)**
