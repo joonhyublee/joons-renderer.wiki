@@ -55,7 +55,7 @@ void draw() {
 }
 
 void keyPressed() {
-  if (key=='r' || key=='R') jr.render(); //Press 'r' key to start rendering.
+  if (key == 'r' || key == 'R') jr.render(); //Press 'r' key to start rendering.
 }
 ```
 <a name="Fill Example"/>
@@ -128,6 +128,7 @@ void draw() {
   //jr.fill("shiny", r, g, b, shininess);
   jr.fill("shiny", 150, 255, 255, 0.1f);
   sphere(13);
+
   translate(27, 0, 0);
   popMatrix();
   rotateY(PI/8);
@@ -158,7 +159,7 @@ void draw() {
 }
 
 void keyPressed() {
-  if (key=='r' || key=='R') jr.render(); //Press 'r' key to start rendering.
+  if (key == 'r' || key == 'R') jr.render(); //Press 'r' key to start rendering.
 }
 ```
 <a name="Depth of Field Example"/>
@@ -198,7 +199,7 @@ void setup() {
   jr.setCaustics(20);
   jr.setDOF(130, 3); //setDOF(focusDepth, lensRadius), bigger the lens radius, the blurrier the unfocused objects.
 
-  for (int i=0; i<200; i++) {
+  for (int i = 0; i < 200; i++) {
     boxes.add(random(150)-75);
     boxes.add(random(150)-75);
     boxes.add(random(150)-20);
@@ -214,7 +215,7 @@ void draw() {
 
   //Floor.
   jr.fill("diffuse", 100, 100, 100);
-  int w=10000;
+  int w = 10000;
   beginShape(QUADS);
   vertex(w, -w, 0);
   vertex(-w, -w, 0);
@@ -234,7 +235,7 @@ void draw() {
 
   //Random Boxes.
   jr.fill("diffuse", 255, 255, 255);
-  for (int i=0; i<boxes.size()/3; i++) {
+  for (int i = 0; i < boxes.size()/3; i++) {
     translate(boxes.get(i*3), boxes.get(i*3+1), boxes.get(i*3+2));
     box(2);
     translate(-boxes.get(i*3), -boxes.get(i*3+1), -boxes.get(i*3+2));
@@ -254,7 +255,7 @@ void draw() {
 }
 
 void keyPressed() {
-  if (key=='r' || key=='R') jr.render(); //Press 'r' key to start rendering.
+  if (key == 'r' || key == 'R') jr.render(); //Press 'r' key to start rendering.
 }
 ```
 <a name="Animation Example"/>
