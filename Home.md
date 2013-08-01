@@ -45,4 +45,6 @@ Your contribution is highly appreciated!
 * [Sunflow Wiki](http://sfwiki.geneome.net/index.php5?title=Main_Page)
 * [Monkstone's flavor of Sunflow 0.07.3](https://github.com/monkstone/sunflow)
 
+<script src="http://craezcounter.appspot.com/agxjcmFlemNvdW50ZXJyDwsSB0NvdW50ZXIY6YQBDA/embed.js"></script>
+
 **[^ top](#top)**
