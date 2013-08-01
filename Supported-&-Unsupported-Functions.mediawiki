@@ -1,5 +1,3 @@
-<script src="http://craezcounter.appspot.com/agxjcmFlemNvdW50ZXJyDwsSB0NvdW50ZXIY6YQBDA/embed.js"></script>
-
 == Supported ==
 {| class="wikitable"
 !Category
