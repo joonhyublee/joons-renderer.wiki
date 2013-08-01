@@ -18,10 +18,10 @@ Tutorial**
  * [Depth of Field](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Image-Setting#wiki-Depth%20of%20Field)
 
 * **[Background](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Background)**
- * [Background Color](#Background Color)
- * [Global Illumination - Instant](#Global Illumination - Instant)
- * [Global Illumination - Ambient Occlusion](#Global Illumination - Ambient Occlusion)
- * [Cornell Box](#Cornell Box)
+ * [Background Color](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Background#wiki-Background%20Color)
+ * [Global Illumination - Instant](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Background#wiki-Global%20Illumination%20-%20Instant)
+ * [Global Illumination - Ambient Occlusion](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Background#wiki-Global%20Illumination%20-%20Ambient%20Occlusion)
+ * [Cornell Box](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Background#wiki-Cornell%20Box)
 
 * **[Fill](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Fill)**
  * [Light](https://github.com/joonhyublee/joons-renderer/wiki/Tutorial:-Fill#wiki-Light)
