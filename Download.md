@@ -7,7 +7,7 @@ Download**
 |Jun 23, 2013|v0.99|
 |Jun 20, 2013|v0.98|
 
-[102]: https://googledrive.com/host/0B0PZaIELbMjpOUY4S1lCSDJzd3c/joons102.zip
+[102]: http://joonsrendererdownload.appspot.com/joons102.zip
 
 **v1.02**
 - Changed names of some methods and parameters. (Jul 17, 2013)
