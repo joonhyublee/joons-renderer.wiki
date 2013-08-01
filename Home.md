@@ -45,6 +45,6 @@ Your contribution is highly appreciated!
 * [Sunflow Wiki](http://sfwiki.geneome.net/index.php5?title=Main_Page)
 * [Monkstone's flavor of Sunflow 0.07.3](https://github.com/monkstone/sunflow)
 
-![](http://joonsrendererdownload.appspot.com/visitor_counter.jpg)
+![](http://joonsrendererdownload.appspot.com/visit)
 
 **[^ top](#top)**
