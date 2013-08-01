@@ -12,6 +12,7 @@ Download**
 
 **v1.02**
 - Changed names of some methods and parameters. (Jul 17, 2013)
+- Added a download counter on the project wiki site. (Aug 1, 2013)
 
 **v1.01**
 - Removed unnecessary methods from JRImagePanel. (Jul 1, 2013)
