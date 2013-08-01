@@ -7,6 +7,7 @@ Download**
 |Jun 23, 2013|v0.99|
 |Jun 20, 2013|v0.98|
 
+[Download count](http://joonsrendererdownload.appspot.com)
 [102]: http://joonsrendererdownload.appspot.com/joons102.zip
 
 **v1.02**
