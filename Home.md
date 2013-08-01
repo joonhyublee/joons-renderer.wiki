@@ -1,4 +1,3 @@
-![](http://joonsrendererdownload.appspot.com/visitor_counter.jpg)
 <a name="top"/>
 ## joons-renderer brings Sunflow's ray-tracing to Processing.
 * **[Download](https://github.com/joonhyublee/joons-renderer/wiki/Download)**
@@ -45,5 +44,7 @@ Your contribution is highly appreciated!
 * [Sunflow](http://sunflow.sourceforge.net/index.php?pg=gall)
 * [Sunflow Wiki](http://sfwiki.geneome.net/index.php5?title=Main_Page)
 * [Monkstone's flavor of Sunflow 0.07.3](https://github.com/monkstone/sunflow)
+
+![](http://joonsrendererdownload.appspot.com/visitor_counter.jpg)
 
 **[^ top](#top)**
